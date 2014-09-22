@@ -19,7 +19,7 @@ About
 * Tyler Duffy - duffytj@
 * Carter Grove - grovecj@
 
-### Andriod
+### Android
 About
 ### QA
 About

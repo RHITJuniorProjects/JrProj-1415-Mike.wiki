@@ -26,6 +26,9 @@ About
 
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)
+
 [Release Plan and Features](releaseAndFeatures)
+
 [Project Process](projectProcess)
+
 [Knowledge Acquisition](knowledgeAcquisition)

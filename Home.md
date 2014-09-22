@@ -8,12 +8,14 @@ Desc of client
 Overview of teams
 ### Platform
 About
+
 ### Web
 * Mark Hein - heinmr@
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@
 * Dan Hanson - hansondg@
 * Michael Royappnj - royappmj@
+
 ### iOS
 About
 * Mason Schneider - schneimd@

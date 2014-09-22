@@ -29,6 +29,6 @@ About
 
 [Release Plan and Features](releaseAndFeatures)
 
-[Project Process](projectProcess)
+### Project Process
 
 [Knowledge Acquisition](knowledgeAcquisition)

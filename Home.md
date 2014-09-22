@@ -9,7 +9,11 @@ Overview of teams
 ### Platform
 About
 ### Web
-About
+* Mark Hein - heinmr@
+* David Robinson - robinsdm@
+* Jordan LaShomb - lashomjt@
+* Dan Hanson - hansondg@
+* Michael Royappnj - royappmj@
 ### iOS
 About
 * Mason Schneider - schneimd@
@@ -20,7 +24,7 @@ About
 * Carter Grove - grovecj@
 
 ### Android
-About
+
 ### QA
 About
 

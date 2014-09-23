@@ -15,6 +15,7 @@ About
 * Jordan LaShomb - lashomjt@
 * Dan Hanson - hansondg@
 * Michael Royappnj - royappmj@
+* Chris Lambert - lamberce@
 
 ### iOS
 About

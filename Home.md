@@ -31,6 +31,7 @@ About
 
 ### QA
 * Donnie Waters - watersdr@
+* Zach Hull - hullzr@
 
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)

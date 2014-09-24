@@ -5,7 +5,7 @@
 ##Web
 * Everyone on the web team completed [this](https://www.firebase.com/tutorial/#gettingstarted) tutorial
 * Familiarized ourselves with javascript [here](http://www.codecademy.com/en/tracks/javascript)
-* Familiarized ourselves with javascript [here](http://www.codecademy.com/en/tracks/jquery)
+* Familiarized ourselves with jquery [here](http://www.codecademy.com/en/tracks/jquery)
 
 ##Android
 

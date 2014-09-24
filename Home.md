@@ -8,7 +8,9 @@ Desc of client
 Overview of teams
 ### Platform
 About
+
 * Matt Rocco - roccoma@
+* Andrew Davidson - davidsac@
 
 ### Web
 About

@@ -1,6 +1,6 @@
 ##Platform
-Read [this](https://www.firebase.com/tutorial/#gettingstarted) tutorial
-Created [this](https://henry371.firebaseapp.com/)
+* Read [this](https://www.firebase.com/tutorial/#gettingstarted) tutorial
+* Created [this](https://henry371.firebaseapp.com/)
 ##Web
 
 ##Android

@@ -10,7 +10,13 @@ Overview of teams
 About
 
 * Matt Rocco - roccoma@
+* Sean Carter
 * Andrew Davidson - davidsac@
+* Jonathan Jenkins
+* Abby Mann
+* Adam Michael
+
+
 
 ### Web
 About

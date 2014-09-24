@@ -34,6 +34,7 @@ About
 * Donnie Waters - watersdr@
 * Zach Hull - hullzr@
 * Bill Mader - maderwc@
+* Asher Morgan - morganac@
 
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)

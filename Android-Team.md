@@ -1,3 +1,5 @@
+The **Android Team** is dedicated to developing the Android-side of the Henry Application for Android Phones and Tablets.
+
 ###Members
 * L.E. Davey - daveyle@
 * Ed Goldthorpe - goldthorpe.edward@gmail.com

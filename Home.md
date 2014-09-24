@@ -32,6 +32,7 @@ About
 ### QA
 * Donnie Waters - watersdr@
 * Zach Hull - hullzr@
+* Bill Mader - maderwc@
 
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)

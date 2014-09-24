@@ -3,6 +3,9 @@
 * Created [this](https://henry371.firebaseapp.com/)
 
 ##Web
+* Everyone on the web team completed [this](https://www.firebase.com/tutorial/#gettingstarted) tutorial
+* Familiarized ourselves with javascript [here](http://www.codecademy.com/en/tracks/javascript)
+* Familiarized ourselves with javascript [here](http://www.codecademy.com/en/tracks/jquery)
 
 ##Android
 

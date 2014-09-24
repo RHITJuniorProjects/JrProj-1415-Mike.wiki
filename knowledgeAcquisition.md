@@ -10,5 +10,6 @@
 
 * Did [this tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/)
 * Learned about model view controller
+* Made a connection to firebase and added an item
 
 ##QA

@@ -30,7 +30,7 @@ About
 * Tyler Duffy - duffytj@
 * Carter Grove - grovecj@
 
-### Android
+### [Android](Android Team)
 * L.E. Davey - daveyle@
 * Ed Goldthorpe - goldthorpe.edward@gmail.com
 * Adalyn Johnson - johnsoaa@

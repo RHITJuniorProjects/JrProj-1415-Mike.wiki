@@ -30,7 +30,7 @@ About
 ### Android
 
 ### QA
-About
+* Donnie Waters - watersdr@
 
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)

@@ -1,5 +1,5 @@
 # Henry
-Description of Henry here.
+Henry is a cross-platform application for project management through Git.
 
 ## Client: Mike McDonald
 Desc of client
@@ -10,6 +10,7 @@ Overview of teams
 About
 
 ### Web
+About
 * Mark Hein - heinmr@
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@

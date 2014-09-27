@@ -1,3 +1,4 @@
+# Fall Term
 ## Feature 1
 List of projects
 

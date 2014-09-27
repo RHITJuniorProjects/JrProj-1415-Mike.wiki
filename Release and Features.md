@@ -6,5 +6,5 @@ List of projects
 List of milestones
 
 ## [Feature 3 - List Tasks](List-Tasks)
-### List of Tasks
+This feature allows listing tasks for a Sprint inside of a Project
 

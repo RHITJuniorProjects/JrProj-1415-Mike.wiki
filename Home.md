@@ -52,10 +52,10 @@ About
 * Asher Morgan - morganac@
 
 ## Contents of Wiki
-[Architecture and Design](archAndDesign)
+[Architecture and Design](Architecture-and-Design)
 
 [Release Plan and Features](Release-and-Features)
 
 Project Process
 
-[Knowledge Acquisition](knowledgeAcquisition)
+[Knowledge Acquisition](Knowledge-Acquisition)

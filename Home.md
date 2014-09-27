@@ -54,7 +54,7 @@ About
 ## Contents of Wiki
 [Architecture and Design](archAndDesign)
 
-[Release Plan and Features](releaseAndFeatures)
+[Release Plan and Features](Release-and-Features)
 
 Project Process
 

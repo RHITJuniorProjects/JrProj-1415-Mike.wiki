@@ -11,3 +11,4 @@
 )
 * [ER Diagram](https://docs.google.com/drawings/d/1kGzwUfKb77hHQZC2ELcMkDEFWB-ABNBiIOhTAup5OvM)
 * Automated Tests
+    * [Test-Scripts](https://docs.google.com/document/d/1MO2Yx-ooUceI-6QL17xQ_9hMJXGefBSxWTOT_MgMQRs/edit)

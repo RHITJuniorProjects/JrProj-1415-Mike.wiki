@@ -4,4 +4,4 @@ This page contains links to the UI mockups for the Android, iOS, and Web platfor
 
 * iOS - (link here)
 
-* Web - (link here)
+* Web - http://ninjamock.com/s/jgehvy

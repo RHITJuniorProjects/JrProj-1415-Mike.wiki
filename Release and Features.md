@@ -2,7 +2,7 @@
 ## Feature 1
 List of projects
 
-## Feature 2
+## [Feature 2](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-2-Feature-2)
 List of milestones
 
 ## [Feature 3 - List Tasks](List-Tasks)

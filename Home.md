@@ -2,7 +2,7 @@
 Henry is a cross-platform application for project management through Git.
 
 ## Client: Mike McDonald
-Desc of client
+Project details can be found [here](http://moodle.rose-hulman.edu/mod/resource/view.php?id=118857)
 
 ## Component Teams
 Overview of teams
@@ -28,7 +28,7 @@ About
 * Chris Lambert - lamberce@
 
 ### iOS
-About
+The iOS team will provide iOS native apps for phones and tablets. The design of these apps should correlate to the Android apps.
 * Mason Schneider - schneimd@
 * Kevin Trizna - triznajk@
 * Sam Browder - browdess@

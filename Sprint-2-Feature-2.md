@@ -5,7 +5,7 @@
 ## Details
 
 ### Feature Mock
-[Android](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/530x1010/d63036dd1794672b0625e438dd3f0b9c/Milestone_List_-_Android.png)<br> A detailed mock up of the vertical phone and tablet view of milestones. After a Project is selected, a user can navigate to a list of milestones. The user would be able to select a milestone and view relevant information about the milestone. <br>
+[Android](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/530x1010/d63036dd1794672b0625e438dd3f0b9c/Milestone_List_-_Android.png)<br> A detailed mock up of the vertical phone and tablet view of milestones. After a Project is selected, a user can navigate to a list of milestones. The user would be able to see a list of milestones under a title of the project's name. <br>
 [iOS](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/382x752/d2e14ace5556840f972f7bbe66911115/Milestone_List_-_iOS.png)<br> The design for the iOS mock up is much like that of Android. The main difference is in the use of a back button in the iOS title bar. <br>
 [Web](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/1024x768/93e623cf6e8550bb0e0400005dc8cb02/Milestone_List_-_Web.png)<br> The mock up for the Website design shows a generic page with a project name title centered up. Below that project name is a list of milestones with their respective page links. 
 ### [Domain Model](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/ae122cca01bdbfb6c85fb982aca06a36/Milestone_Domain_Model.pdf)

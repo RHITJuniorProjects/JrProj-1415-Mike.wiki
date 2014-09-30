@@ -10,16 +10,16 @@
 [Web](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/1024x768/93e623cf6e8550bb0e0400005dc8cb02/Milestone_List_-_Web.png)<br> The mock up for the Website design shows a generic page with a project name title centered up. Below that project name is a list of milestones with their respective page links. 
 ### [Domain Model](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/ae122cca01bdbfb6c85fb982aca06a36/Milestone_Domain_Model.pdf)
 ### [ER Diagram](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/3230573578629cb4c0ec10bc9ce2b666/ER_Milestone_Diagram.pdf)
-### Automated Test Scripts
-•	When project screen is displayed, make sure the return button is in the top left.
-•	Make sure there name of the project is displayed under the return button.
-•	Make sure the Milestones are in below the project name, appearing in numerical order
-    o	    Separate check for each milestone
-•	Make sure there is an info button on the top right
+### Automated Test Scripts<br>
+•	When project screen is displayed, make sure the return button is in the top left.<br>
+•	Make sure there name of the project is displayed under the return button.<br>
+•	Make sure the Milestones are in below the project name, appearing in numerical order<br>
+    o	    Separate check for each milestone<br>
+•	Make sure there is an info button on the top right<br>
 
-Skeleton Sikuli script:
-exists(return to "Projects" button in top left);
-exists(info button in top right);
-exists(large name of project on second line);
-exists(list of milestones for the project);
+Skeleton Sikuli script:<br>
+exists(return to "Projects" button in top left);<br>
+exists(info button in top right);<br>
+exists(large name of project on second line);<br>
+exists(list of milestones for the project);<br>
 

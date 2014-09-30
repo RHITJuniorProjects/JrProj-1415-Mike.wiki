@@ -14,7 +14,7 @@
 •	When project screen is displayed, make sure the return button is in the top left.<br>
 •	Make sure there name of the project is displayed under the return button.<br>
 •	Make sure the Milestones are in below the project name, appearing in numerical order<br>
-    o	    Separate check for each milestone<br>
+&nbsp&nbsp&nbsp&nbsp o	    Separate check for each milestone<br>
 •	Make sure there is an info button on the top right<br>
 
 Skeleton Sikuli script:<br>

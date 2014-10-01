@@ -1,6 +1,7 @@
 UI Mock-ups / High-fidelity Prototypes
 
    -Android: http://ninjamock.com/s/ibnhic
+   (only the first page relates to Feature 1)
 
    -iOS: http://ninjamock.com/s/stmeoy
 

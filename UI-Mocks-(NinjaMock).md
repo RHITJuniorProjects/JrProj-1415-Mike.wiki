@@ -17,6 +17,6 @@ Web
 
 <a href="http://tinypic.com?ref=33234et" target="_blank"><img src="http://i59.tinypic.com/33234et.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-![](<a href="http://tinypic.com?ref=29dz8jm" target="_blank"><img src="http://i62.tinypic.com/29dz8jm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+<a href="http://tinypic.com?ref=29dz8jm" target="_blank"><img src="http://i62.tinypic.com/29dz8jm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 <a href="http://tinypic.com?ref=213m4p2" target="_blank"><img src="http://i62.tinypic.com/213m4p2.jpg" border="0" alt="Image and video hosting by TinyPic"></a>

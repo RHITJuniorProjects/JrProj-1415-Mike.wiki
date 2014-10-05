@@ -13,6 +13,7 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 
                                                  MEMORANDUM
 TO:		Henry Project Teams
+FROM:           Adalyn Johnson
 DATE:		October 5th, 2014
 SUBJECT:	Android Component Sprint 2 Integration Meeting
 

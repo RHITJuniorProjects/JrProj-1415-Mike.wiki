@@ -10,7 +10,11 @@ To view information on available Henry commands and proper formatting:
 `henry help`
 
 
-To connect an existing Git repository to a Henry project
+To connect an existing Git repository to an existing Henry project:
 
 `henry init <projectname>`
 
+This command will pull the latest Git hook from a public-facing repository, currently https://github.com/aj-michael/Henry, and place it in the .git/hooks/ sub-directory. If this location does not exist (because the command was not called from the root of an existing Git repository) then an error will be thrown and no connection will be made.
+
+
+At this time, there are no plans to support Henry project creation from the Henry command-line executable. Projects can only be created via the web interface.

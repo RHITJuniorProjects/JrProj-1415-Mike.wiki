@@ -6,15 +6,13 @@ Project details can be found [here](http://moodle.rose-hulman.edu/mod/resource/v
 
 ## Component Teams
 Overview of teams
-### Platform
-About
-
-* Matt Rocco - roccoma@
-* Sean Carter
-* Andrew Davidson - davidsac@
-* Jonathan Jenkins
-* Abby Mann
-* Adam Michael
+### [Platform](Platform)
+* [Sean Carter](cartersm@rose-hulman.edu)
+* [Andrew Davidson](davidsac@rose-hulman.edu)
+* [Jonathan Jenkins](jenkinjk@rose-hulman.edu) (team lead)
+* [Abby Mann](mannal@rose-hulman.edu)
+* [Adam Michael](michaea1@rose-hulman.edu)
+* [Matt Rocco](roccoma@rose-hulman.edu)
 
 
 

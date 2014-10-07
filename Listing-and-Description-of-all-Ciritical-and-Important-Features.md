@@ -1,5 +1,5 @@
 Feature List
-1.	Login </br>
+1.	Login <\br>
 	When a user opens up the app they should be prompted to either log in or create a new account. When they create an account, the data for that user should be stored in the Firebase. This function should be similar across all platforms. </br>
 2.	 View Analytics </br>
 	When a user examines projects, milestones or tasks they should be presented with metrics about them. These metrics should be displayed automatically in an intuitive layout and should automatically sync with the Firebase. </br>

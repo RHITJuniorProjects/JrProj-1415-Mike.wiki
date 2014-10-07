@@ -52,7 +52,7 @@ About
 * Asher Morgan - morganac@
 
 ## Contents of Wiki
-[Architecture and Design](Architecture-and-Design)
+[System Architecture](System Architecture)
 
 [Release Plan and Features](Release-and-Features)
 

@@ -1,5 +1,5 @@
 # Fall Term
-## Feature 1
+## [Feature 1](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-2---Feature-1)
 List of projects
 
 ## [Feature 2 - List Milestone](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-2-Feature-2)

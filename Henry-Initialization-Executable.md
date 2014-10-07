@@ -19,6 +19,6 @@ This command will pull the latest [Git hook](Git Commit Message Hook) from a pub
 
 At this time, there are no plans to support Henry project creation from the Henry command-line executable. Projects can only be created via the web interface.
 
-The Henry executable is in the form of a Python script that needs to be added to a developer's path. Currently, this code lives in https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Henry
+The Henry executable is in the form of a Python script that needs to be added to a developer's path. Currently, this code lives in [/Code/Platform/Henry](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Henry)
 
 This executable will be placed in the developer's path by an installer.

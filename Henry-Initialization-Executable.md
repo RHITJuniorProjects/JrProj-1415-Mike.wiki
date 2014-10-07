@@ -18,3 +18,5 @@ This command will pull the latest Git hook from a public-facing repository, curr
 
 
 At this time, there are no plans to support Henry project creation from the Henry command-line executable. Projects can only be created via the web interface.
+
+The Henry executable is in the form of a Python script that needs to be added to a developer's path. Currently, this code lives in https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Henry

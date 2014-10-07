@@ -3,8 +3,14 @@ This page serves as a reference to find information on components of the Henry S
 ## Members
 
 * [Sean Carter](mailto:cartersm@rose-hulman.edu)
-* [Andrew Davidson](davidsac@rose-hulman.edu)
-* [Jonathan Jenkins](jenkinjk@rose-hulman.edu) (team lead)
-* [Abby Mann](mannal@rose-hulman.edu)
-* [Adam Michael](michaea1@rose-hulman.edu)
-* [Matt Rocco](roccoma@rose-hulman.edu)
+* [Andrew Davidson](mailto:davidsac@rose-hulman.edu)
+* [Jonathan Jenkins](mailto:jenkinjk@rose-hulman.edu) (team lead)
+* [Abby Mann](mailto:mannal@rose-hulman.edu)
+* [Adam Michael](mailto:michaea1@rose-hulman.edu)
+* [Matt Rocco](mailto:roccoma@rose-hulman.edu)
+
+## Components
+* [High-level System Architecture](System Architecture)
+* [Database](Database)
+* [Metric Calculation Server](Metric Calculation Server)
+* [Git Commit Message Hook](Git Commit Message Hook)

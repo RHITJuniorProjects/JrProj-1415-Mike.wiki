@@ -7,3 +7,5 @@ If you do not have access to one of these databases, contact michaea1@rose-hulma
 
 # Structure
 Under construction. In the mean-time, examine any of the databases listed above to see the structure.
+
+Page maintained by [Platform Team](Platform).

@@ -22,3 +22,5 @@ At this time, there are no plans to support Henry project creation from the Henr
 The Henry executable is in the form of a Python script that needs to be added to a developer's path. Currently, this code lives in [/Code/Platform/Henry](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Henry).
 
 This executable will be placed in the developer's path by an installer.
+
+Page maintained by [Platform Team](Platform).

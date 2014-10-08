@@ -23,6 +23,7 @@ exists(return to "Projects" button in top left);<br>
 exists(info button in top right);<br>
 exists(large name of project on second line);<br>
 exists(list of milestones for the project);<br>
+<br>
 Use Case 1:
 Name: View Project
 Description: User clicks on a milestone and a list of tasks for that milestone is displayed.

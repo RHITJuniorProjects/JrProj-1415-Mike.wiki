@@ -10,7 +10,8 @@
 [Web](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/1024x768/93e623cf6e8550bb0e0400005dc8cb02/Milestone_List_-_Web.png)<br> The mock up for the Website design shows a generic page with a project name title centered up. Below that project name is a list of milestones with their respective page links. 
 ### [Domain Model](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/ae122cca01bdbfb6c85fb982aca06a36/Milestone_Domain_Model.pdf)
 ### [ER Diagram](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/3230573578629cb4c0ec10bc9ce2b666/ER_Milestone_Diagram.pdf)
-### [Use-Case](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/1a25a75f156b3c3822cb2bd873da4660/Use-Case.pdf)
+### [Activity Diagram](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/1a25a75f156b3c3822cb2bd873da4660/Activity-Diagram.pdf)
+### [Use-Cases](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/1a25a75f156b3c3822cb2bd873da4660/Use-Cases.pdf)
 ### Automated Test Scripts<br>
 •	When project screen is displayed, make sure the return button is in the top left.<br>
 •	Make sure there name of the project is displayed under the return button.<br>

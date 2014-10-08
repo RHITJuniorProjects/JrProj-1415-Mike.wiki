@@ -24,22 +24,4 @@ exists(return to "Projects" button in top left);<br>
 exists(info button in top right);<br>
 exists(large name of project on second line);<br>
 exists(list of milestones for the project);<br>
-<br>
-Use Case 1:<br>
-Name: View Project<br>
-Description: User clicks on a milestone and a list of tasks for that milestone is displayed.<br>
-Actors: Developer<br>
-Pre-Conditions:<br>
-•	Project team has been created<br>
-•	User has an account<br>
-•	User is assigned to team<br>
-Post-Conditions:<br>
-•	List of tasks is displayed<br>
-Special Requirements: N/A<br>
-Basic Flow:<br>
-1.	List of milestones for a project is displayed<br>
-2.	User clicks on a milestone<br>
-3.	Milestone page is displayed<br>
-4.	User clicks on “View Tasks” button<br>
-5.	List of tasks for the milestones is displayed<br>
-Alternate Flow: N/A
+<br>Alternate Flow: N/A

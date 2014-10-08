@@ -117,3 +117,5 @@ Images (such as buttons or clickable text) will be represented by brackets { } c
 
 ##Viewing Analytics Activity Diagram
 ![Viewing Analytics Activity Diagram](http://oi59.tinypic.com/2eoaamq.jpg)
+
+##[Use-Case](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422150f20fb7f115c7ed02a/9f71bb85f68d8881a6500b82c15e21bc/Use_Case_2.pdf)

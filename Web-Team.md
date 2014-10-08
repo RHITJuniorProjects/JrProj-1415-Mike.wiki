@@ -73,7 +73,8 @@ For feature 2 we design an static web page which displays a list of tasks.  In t
 
 ### Feature 2
 <a href="http://tinypic.com?ref=2efj52c" target="_blank"><img src="http://i62.tinypic.com/2efj52c.png" border="0" alt="Image and video hosting by TinyPic"></a>
-### Feature 3
 
+### Feature 3
+<a href="http://tinypic.com?ref=2lc659k" target="_blank"><img src="http://i60.tinypic.com/2lc659k.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 

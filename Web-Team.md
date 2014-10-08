@@ -35,7 +35,7 @@ For feature 1 we design an interactive web page that has closable tabs for the p
 Feature 2 - As a user, I want to be able to see a list of milestone/sprints for my project team.
 
 Design
-
+<a href="http://tinypic.com?ref=2rfbsxf" target="_blank"><img src="http://i59.tinypic.com/2rfbsxf.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 Explanation
 

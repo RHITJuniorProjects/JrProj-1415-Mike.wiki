@@ -57,7 +57,7 @@ Feature 3 - As a user, I want to be able to see a list of Task for my milestone/
 
 Design
 
-
+<a href="http://tinypic.com?ref=723pmp" target="_blank"><img src="http://i57.tinypic.com/723pmp.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 Explanation

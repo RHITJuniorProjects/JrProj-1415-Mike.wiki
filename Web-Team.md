@@ -66,11 +66,10 @@ For feature 2 we design an static web page which displays a list of tasks.  In t
 
 
 
+## **System Sequence Diagrams for the Sprint**
 
-
-
-
-
+### Feature 1
+<a href="http://tinypic.com?ref=2jfiqdc" target="_blank"><img src="http://i57.tinypic.com/2jfiqdc.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 

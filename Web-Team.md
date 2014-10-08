@@ -1,2 +1,81 @@
-[Preliminary Design and Explanation ](https://trello.com/c/9IyqBlmj/109-5-f2-user-story-4-1-2-as-a-user-i-want-to-be-able-to-see-a-list-of-milestones-sprints-for-my-project-team)
+
+
+Preliminary Design and Explaintion
+
+Web Team - Mark Hein, Jordan LaShomb, Daniel Hason, Michael Royappa, Christopher Lambert and David Robinson. 
+
+Home page/basic layout
+
+We have a top bar which has navigation links to the four pages - home, teams, milestones and tasks. Also on the top bar there is a search bar which does nothing at this time.  The home page right now is plain and just has the name of the product on the page.  
+
+Feature 1 - As a developer, I want to be able to view a list of the project teams that i have worked on and/or worked on.
+
+Design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Explanation
+
+For feature 1 we design an interactive web page that has closable tabs for the projects in production, maintenance and closed sections.  In the web page there are buttons which will redirect the user to the page of the milestones for the project, right now they are go to the one milestone page we have right now. 
+
+Feature 2 - As a user, I want to be able to see a list of milestone/sprints for my project team.
+
+Design
+
+
+Explanation
+
+For feature 2 we design an interactive web page that has closable tabs for the milestone in production, maintenance and completed sections.  In the web page there are buttons which will redirect the user to the page of the tasks for the project, right now they are go to the one tasks page we have right now. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Feature 3 - As a user, I want to be able to see a list of Task for my milestone/tasks
+
+Design
+
+
+
+
+Explanation
+
+For feature 2 we design an static web page which displays a list of tasks.  In the table the task name is displayed, the assigned user and the story points associated with it tasks.  For now we have just input data into the table not pull from the database.  
+
+
+
+
+
+
+
+
+
+
+
+
 

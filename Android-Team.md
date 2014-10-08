@@ -10,23 +10,8 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 
 
 
-
-                                                 MEMORANDUM
-TO:		Henry Project Teams
-FROM:           Adalyn Johnson
-DATE:		October 5th, 2014
-SUBJECT:	Android Component Sprint 2 Integration Meeting
-
-We met on Sunday October 5th, 2014 to talk about our integration process. We decided a plan for integration and a testing plan as well. We needed to discuss the best way to pull data from Firebase and talk about documenting necessary information.  During this meeting, we merged the three projects into one project and removed merging issues. 
-•	Plan For Integration –Merge the three feature projects into one project and link the features through communication. Pass information between features.
-•	Testing Plan –Visually verify the integration, test the User’s activities, pass dummy data between features, pass real firebase between features 
-•	Documentation – Update Sprint Backlog in component feature teams, Repository setup
-
-Integration Repository Setup
-1.	Found .gitignore for Android
-2.	Deleted current files for .gitignore
-3.	Added appropriate .jars for project 
-
+###[System Sequence Diagram] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/9f0ced349b9fc3452949c6557e07121f/SystemSequenceDiagram.pdf) <br>
+                                 
 ## Preliminary Design
 
 On Android mobile devices, developers will be able to login to Henry and view analytics relating specifically to them as a developer. These analytics can be seen at several different levels - project, milestone, and tasks. Developers will be able to update the status of their assigned tasks on their mobile devices, as well as assign unassigned tasks to themselves. They can use the mobile device development time as well.

@@ -1,4 +1,4 @@
-Preliminary Design and Explaintion
+# **Preliminary Design and Explaintion**
 
 Web Team - Mark Hein, Jordan LaShomb, Daniel Hason, Michael Royappa, Christopher Lambert and David Robinson. 
 

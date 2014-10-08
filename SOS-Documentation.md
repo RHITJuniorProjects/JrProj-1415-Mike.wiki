@@ -1,0 +1,1 @@
+###[Listing and Description of all Ciritical and Important Features ](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/530781523166b8635e9bd73682a0b09d/Feature_List.pdf)<br>

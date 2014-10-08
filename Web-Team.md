@@ -1,4 +1,3 @@
-
 Preliminary Design and Explaintion
 
 Web Team - Mark Hein, Jordan LaShomb, Daniel Hason, Michael Royappa, Christopher Lambert and David Robinson. 
@@ -11,8 +10,7 @@ Feature 1 - As a developer, I want to be able to view a list of the project team
 
 Design
 
-![]([IMG]http://i58.tinypic.com/mt8s55.png[/IMG])
-
+<a href="http://tinypic.com?ref=mt8s55" target="_blank"><img src="http://i58.tinypic.com/mt8s55.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 

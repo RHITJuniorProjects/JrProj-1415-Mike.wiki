@@ -17,7 +17,7 @@ Overview of teams
 
 
 ### [Web](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Web-Team)
-About
+We are the team responsible for the front-end website.
 * Mark Hein - heinmr@
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@

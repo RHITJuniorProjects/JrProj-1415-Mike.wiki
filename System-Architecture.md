@@ -8,6 +8,8 @@ A brief description of the components and the connections follows.
 
 2. [Git hook](Git Commit Message Hook). Git hooks are an included functionality in all versions of git. They allow for the functionality of some of the common git commands to be extended. Henry's data collection mechanism takes the form of a commit-msg hook that runs whenever the 'git commit' command is executed. Git hooks can be any kind of executable file. In Henry, this file is a Python 2.7 script. To use Henry, developers may need to downgrade to Python 2.7.
 
-3. [Firebase](Database)
+3. [Database](Database). The data is stored in [Firebase](firebase.com). Firebase is a rapid-development, NoSQL database.
 
 4. [Metric Calculation Server](Metric Calculation Server)
+
+Page maintained by [Platform Team](Platform).

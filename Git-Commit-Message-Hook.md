@@ -12,4 +12,7 @@ If fields are not included defaults will be used. If Henry detects that a commit
 
 This code lives in [/Code/Platform/Hooks/](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Hooks).
 
+The Git hook needs to be added into each Git repository that the developer would like to connect to Henry. This process is automated by the [Henry Initialization Executable](Henry Initialization Executable).
+
+
 Page Maintained by [Platform Team](Platform).

@@ -113,3 +113,7 @@ Images (such as buttons or clickable text) will be represented by brackets { } c
 14.	Click( {Milestone 2} )
 
 15.	Exists( {Milestone 2 Description Text} )
+
+
+##Viewing Analytics Activity Diagram
+![Viewing Analytics Activity Diagram](http://oi59.tinypic.com/2eoaamq.jpg)

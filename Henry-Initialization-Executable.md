@@ -1,3 +1,5 @@
+See [here](Installation Instructions) for installation instructions.
+
 The Henry executable will behave similarly to the Git shell command.
 
 To display the current version of Henry installed:

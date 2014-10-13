@@ -9,10 +9,13 @@ This page serves as a reference to find information on components of the Henry S
 * [Adam Michael](mailto:michaea1@rose-hulman.edu)
 * [Matt Rocco](mailto:roccoma@rose-hulman.edu)
 
-## Components
+## Documentation
+* [Henry Installation Instructions](Installation Instructions)
 * [High-level System Architecture](System Architecture)
 * [Database](Database)
 * [Metric Calculation Server](Metric Calculation Server)
 * [Git Commit Message Hook](Git Commit Message Hook)
 * [Henry Initialization Executable](Henry Initialization Executable)
+
+## Development Plans
 * [SSD for committing](SSD for committing)

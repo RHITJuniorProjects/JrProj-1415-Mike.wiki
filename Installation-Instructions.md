@@ -34,4 +34,4 @@ Installing Henry does not sync your local git repositories with Henry. To do tha
 
 ***
 
-Page maintained by [Platform Team](Platform Team).
+Page maintained by [Platform Team](Platform).

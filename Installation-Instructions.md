@@ -25,6 +25,8 @@ At the time of writing, the expected output is nothing because we have not yet i
 ## Windows
 Henry is not yet supported on Windows.
 
+![](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Platform/windows.jpg)
+
 ## Next Steps
 Installing Henry does not sync your local git repositories with Henry. To do that, continue reading [here](Henry Initialization Executable).
 

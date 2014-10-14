@@ -8,3 +8,5 @@ List of milestones
 ## [Feature 3 - List Tasks](List-Tasks)
 This feature allows listing tasks for a Sprint inside of a Project
 
+## [Feature 5,6,7 - Login](Login-Feature)
+This feature allows users to login on all devices and remain login through navigation

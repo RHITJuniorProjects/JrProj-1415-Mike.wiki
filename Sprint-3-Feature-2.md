@@ -6,3 +6,8 @@ Sprint 3 Feature 2
      * [Milestone Status Mock-up](http://ninjamock.com/s/ohssae)
      * [Task Status Mock-up](http://ninjamock.com/s/ccqtxa)
     
+2. Android Mock-up
+     * http://ninjamock.com/s/ibnhic
+
+3. iOS Mock-up
+     * http://ninjamock.com/s/stmeoy

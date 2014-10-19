@@ -17,3 +17,4 @@ When these are called, you will receive a JSON object, which I will refer to  as
 
 ### SSD - Web
 ![Successful Login](http://i58.tinypic.com/2ch50sj.png)
+![Unsuccessful Login](http://i58.tinypic.com/9k9gk4.png)

@@ -16,3 +16,4 @@ Use the following Firebase API call when trying to authenticate a user
 When these are called, you will receive a JSON object, which I will refer to  as authData. Each authData has a authData.uid field. This unique id is visible in our /users/ node and is how you can get information about who just logged in.
 
 ### SSD - Web
+[Successful Login](http://i58.tinypic.com/2ch50sj.png)

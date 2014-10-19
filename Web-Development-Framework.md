@@ -1,6 +1,5 @@
 ###Framework
-The current systems we are considering are jQuery and Angular.
-We are obviously going to use HTML, Javascript, and CSS.
+Currently, we are using HTML, Javascript with [JQuery](http://jquery.com/), CSS, [Foundation](http://foundation.zurb.com/), and [Highcharts](http://www.highcharts.com/).
 
 ###Usage
 About

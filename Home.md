@@ -42,7 +42,7 @@ The iOS team will provide iOS native apps for phones and tablets. The design of 
 * Tyler Rockwood - rockwotj@
 * Austin Willis - willisaj@
 
-### QA
+### [QA](QA Team)
 About
 * Donnie Waters - watersdr@
 * Zach Hull - hullzr@

@@ -32,3 +32,6 @@
 * Is the code clearly and adequately documented with an easy-to-maintain commenting style?
 * Are all comments consistent with the code?
 * Does the code avoid comparing floating-point numbers for equality?
+
+## Automated Testing Tool
+[Sikuli](docs.sikuli.org)

@@ -4,11 +4,7 @@ Git hooks are a built-in feature of Git that very few people take advantage of (
 ## Henry's Hook
 Henry communicates with the [database](Database) through a `commit-msg` hook. This hook is a Python script that pulls information from the commit message and residual Git data, parses it and sends the results to Firebase. No calls to `henry` need to be made, it is all handled behind the scenes.
 
-The commit message is expected to store meta-data regarding project milestones, hours worked, etc. An example Henry commit has the form:
-
-`git commit -m "Added login functionality [hours:2] [milestone:1] [task:4]"`
-
-If fields are not included defaults will be used. If Henry detects that a commit message has a formatting error, such as an unmatched bracket, it will prompt the user to cancel the commit but will give the user the option to proceed anyways if they so choose.
+The official format for Henry commit messages can be found [here](Commit Message Format).
 
 This code lives in [/Code/Platform/Hooks/](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Hooks).
 

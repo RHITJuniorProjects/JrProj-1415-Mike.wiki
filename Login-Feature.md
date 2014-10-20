@@ -18,3 +18,10 @@ When these are called, you will receive a JSON object, which I will refer to  as
 ### SSD - Web
 ![Successful Login](http://i58.tinypic.com/2ch50sj.png)
 ![Unsuccessful Login](http://i58.tinypic.com/9k9gk4.png)
+
+### Automated Testing Plan
+* Enter in an email and password for a user that has already been registered
+* Make sure that the log in was successful
+* Restart the app
+* Enter in a valid email with an invalid password to make sure that doesn't log in successfully
+* Enter in an invalid email and invalid password to make sure that doesn't log in successfully

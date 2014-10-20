@@ -10,6 +10,8 @@ This page serves as a reference to find information on components of the Henry S
 * [Matt Rocco](mailto:roccoma@rose-hulman.edu)
 
 ## Documentation
+* [API](API)
+* [Commit Message Format](Commit Message Format)
 * [Henry Installation Instructions](Installation Instructions)
 * [High-level System Architecture](System Architecture)
 * [Database](Database)

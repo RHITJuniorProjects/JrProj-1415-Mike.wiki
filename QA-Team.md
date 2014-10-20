@@ -1,8 +1,8 @@
 ## Team Members
-* Donnie Waters
-* Zach Hull
-* Asher Morgan
-* William Mader
+* [Donnie Waters](mailto:watersdr@rose-hulman.edu)
+* [Zach Hull](mailto:hullzr@rose-hulman.edu)
+* [Asher Morgan](mailto:morganac@rose-hulman.edu)
+* [William Mader](mailto:maderwc@rose-hulman.edu)
 
 ## Code Review Checklist
 ### Structure

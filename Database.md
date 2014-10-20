@@ -1,7 +1,11 @@
 # Locations
 * Production: https://henry-production.firebaseio.com/ 
+   * Write to this firebase once your code has been reviewed and tested by QA
 * Staging:    https://henry-staging.firebaseio.com/
+   * Write to this firebase once you have tested it on the Test Server.
 * Test:       https://henry-test.firebaseio.com/
+   * Write to this firebase while you are writing and testing your code
+
 
 If you do not have access to one of these databases, please contact michaea1@rose-hulman.edu as I most likely spelled your email address wrong.
 

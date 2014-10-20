@@ -22,7 +22,7 @@ We are the team responsible for the front-end website.
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@
 * Dan Hanson - hansondg@
-* Michael Royappnj - royappmj@
+* Michael Royappa - royappmj@rose-hulman.edu
 * Chris Lambert - lamberce@
 
 ### iOS

@@ -11,3 +11,12 @@ Sprint 3 Feature 2
 
 3. iOS Mock-up
      * http://ninjamock.com/s/stmeoy
+
+### Automated Testing Plan
+     * Make sure there is a progress summary for the project
+     * Make sure the summary is correct
+     * Enter into each Milestone and task and make sure there is a progress summary
+     * Make sure progress summary is correct
+     * Attempt to update the status of a feature
+     * Restart the application and make sure update stayed and updated progress summary
+     

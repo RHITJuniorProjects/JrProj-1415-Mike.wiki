@@ -34,4 +34,4 @@
 * Does the code avoid comparing floating-point numbers for equality?
 
 ## Automated Testing Tool
-[Sikuli](docs.sikuli.org)
+[Sikuli](docs.sikuli.org) is the automated testing tool that we are using to write testing scripts.  It uses Python and has easy to use screenshot tools to let us easily select elements of a GUI, click buttons, type, or whatever else we need to do to test the GUI.

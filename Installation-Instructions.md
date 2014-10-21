@@ -23,13 +23,26 @@ At the time of writing, the expected output is nothing because we have not yet i
 
 
 ## Windows
-Henry is not yet supported on Windows.
+Preliminary Windows instructions (these are still a work in progress).
+
+1. Make sure you have Python < 3.0. Make sure that Python 2.x is in your environment variables and is the only Python in your environment variables. Start > Edit the system environment variables > Environment Variables... > Select 'Path' > Edit
+
+2. Install Pip
+
+    2.1 Download [get-pip.py](https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py).
+
+    2.2 Add the path to pip.exe (probably C:/Python27/Scripts) to system environment variables
+
+3. Open windows command prompt
+
+    3.1 pip install requests
+
+    3.2 pip install python-firebase
 
 ![](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Platform/windows.jpg)
 
 ## Next Steps
 Installing Henry does not sync your local git repositories with Henry. To do that, continue reading [here](Henry Initialization Executable).
-
 
 
 ***

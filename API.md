@@ -16,7 +16,7 @@ Path|Fields|Substructures|Description|Status
 
 Path|Fields|Substructures|Description|Status
 ---|---|---|---|---
-/users/simplelogin:ID/projects | TBD | TBD | Information about user by project | Not Implemented
+/users/simplelogin:ID/projects | TBD | TBD | Information about user by project | Under Development
 /projects/projectID/backlog | None | taskID | Contains all tasks not currently assigned to a milestone | Implemented
 /projects/projectID/backlog/taskID|category, description, name|None| Returns tasks in the project's backlog | Implemented
 /projects/projectID/commits|commitID|None| Returns a list of project commit IDs | Implemented

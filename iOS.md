@@ -23,5 +23,5 @@
 
 [UI Mock](https://www.dropbox.com/sc/oe25h1ckfcw8a81/AACCSwv783IvJkqjjQ-K1OVda)
 
-### Feature 8,9 - Project/Milestone/Task Detail Views
+### Feature 8,9,10,11 - Project/Milestone/Task Detail Views
 [UI Mock](http://ninjamock.com/s/stmeoy)

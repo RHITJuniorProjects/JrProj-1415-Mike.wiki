@@ -12,6 +12,9 @@ Sprint 3 Feature 2
 3. iOS Mock-up
      * http://ninjamock.com/s/stmeoy
 
+iOS: In this sprint iOS team got more than just our assigned features done. We also added descriptions,
+hours worked, functioning percentage bars, correct (optimal) navigation through views.
+
 ### Automated Testing Plan
      * Make sure there is a progress summary for the project
      * Make sure the summary is correct

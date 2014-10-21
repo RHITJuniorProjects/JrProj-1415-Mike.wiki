@@ -10,7 +10,7 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID | description, due_date, hours_percent, milestone_percent, name, task_percent, total_estimated_hours, total_hours, total_lines_of_code | backlog, commits, members, milestones | Project specific information | Implemented
 /commits/ | None| ProjectID | Returns a list of all projectIDs that have been committed to | Implemented
 /commits/projectID | None | CommitID | List of commits for selected project | Implemented
-/commits/projectID/commitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implememented
+/commits/projectID/commitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implemented
 
 ## Substructures
 

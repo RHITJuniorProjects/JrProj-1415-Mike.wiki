@@ -20,7 +20,10 @@ Sprint 3 Feature 2
      * Attempt to update the status of a feature
      * Restart the application and make sure update stayed and updated progress summary
 
-* Implemented Web Page
-**
+### Implemented Webpage
 <a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=sgomqw" target="_blank"><img src="http://i59.tinypic.com/sgomqw.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
      

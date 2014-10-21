@@ -1,4 +1,4 @@
-**Status:** _Doing_
+**Status:** _Done_
 
 [Trello](https://trello.com/c/RT8bPMFg/112-3-f3-user-story-4-2-2-as-a-user-i-want-to-be-able-to-see-a-list-of-tasks-for-my-sprint)
 

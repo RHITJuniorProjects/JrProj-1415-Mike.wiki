@@ -1,5 +1,3 @@
-# Web Feature 3 ninjamock
-
 # Android
 
 # iOS

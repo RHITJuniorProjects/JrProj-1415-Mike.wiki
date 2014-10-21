@@ -12,12 +12,11 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID/backlog | None | TaskID | Contains all tasks not currently assigned to a milestone | Implemented
 /projects/projectID/backlog/TaskID | category, description, name | Task specific information | Implemented
 /projects/projectID/commits | commitID | None| information about the commits for this project. Used for internal metrics. | Implemented
-/projects/projectID/members | role (stored under their UserID) | None | Contains information about the members on that team and their roles | implemented
+/projects/projectID/members | role (stored under their UserID) | None | Contains information about the members on that team and their roles | Implemented
 /projects/projectID/milestones | None | MilestoneID | List of Milestones by ID | Implemented
-/projects/projectID/milestones/MilestoneID | description, due_date, estimated_hours, hours_percent, name, task_percent, total_hours, total_lines_of_code | tasks | information about a milestone, as well as a list of tasks | implemented
+/projects/projectID/milestones/MilestoneID | description, due_date, estimated_hours, hours_percent, name, task_percent, total_hours, total_lines_of_code | tasks | information about a milestone, as well as a list of tasks | Implemented
 /projects/projectID/milestones/MilestoneID/tasks | None | taskID | a list of tasks for the milestone | Implemented
-/projects/projectID/milestones/MilestoneID/tasks/taskID | assignedTo, category, description, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, updated_time_estimate | None | a collection of information about a specific task
-
+/projects/projectID/milestones/MilestoneID/tasks/taskID | assignedTo, category, description, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, updated_time_estimate | None | a collection of information about a specific task | Implemented
 /commits/ | None| ProjectID | Returns a list of all projectIDs that have been committed to | Implemented
 /commits/ProjectID | None | CommitID | List of commits for selected project | Implemented
 /commits/ProjectID/CommitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implememented

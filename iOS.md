@@ -25,3 +25,4 @@
 
 ### Feature 8,9,10,11 - Project/Milestone/Task Detail Views
 [UI Mock](http://ninjamock.com/s/stmeoy)
+Feature Page: (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-3-Feature-2)

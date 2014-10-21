@@ -16,7 +16,9 @@
 ### Feature 3 - List Tasks
 [UI Mock](http://ninjamock.com/s/ffulfv)
 
-### Feature 5 - Login
+### Feature 5,6,7 - Login/Logout/Save Creds
 [Successful Login](http://i58.tinypic.com/2ch50sj.png)
+
 [Unsuccessful Login](http://i58.tinypic.com/9k9gk4.png)
+
 [UI Mock](https://www.dropbox.com/sc/oe25h1ckfcw8a81/AACCSwv783IvJkqjjQ-K1OVda)

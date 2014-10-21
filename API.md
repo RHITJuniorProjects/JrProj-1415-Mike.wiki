@@ -6,6 +6,7 @@ Path|Fields|Substructures|Description|Status
 ---|---|---|---|---
 /users/ | None | simplelogin:ID | Returns a list of user IDs | Implemented
 /users/simplelogin:ID | email, name, github | projects | User specific information | Implemented
+/users/simplelogin:ID/projects | TBD | TBD | Information about user by project | Not Implemented
 /projects | None | projectID | Returns a list of projects | Implemented 
 /projects/projectID | description, hours_percent, milestone_percent, task_percent, total_estimated_hours, total_hours, total_lines_of_code | backlog, commits, members, milestones | Project specific information | Implemented
 /commits/ | None | commitID | Returns a list of commit IDs | Implemented

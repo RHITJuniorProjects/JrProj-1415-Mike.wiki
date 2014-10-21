@@ -5,7 +5,6 @@ Sprint 3 Feature 2
      * [Project Status Mock-up](http://ninjamock.com/s/wvlczs)
      * [Milestone Status Mock-up](http://ninjamock.com/s/ohssae)
      * [Task Status Mock-up](http://ninjamock.com/s/ccqtxa)
-<a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>
     
 2. Android Mock-up
      * http://ninjamock.com/s/ibnhic
@@ -20,4 +19,8 @@ Sprint 3 Feature 2
      * Make sure progress summary is correct
      * Attempt to update the status of a feature
      * Restart the application and make sure update stayed and updated progress summary
+
+* Implemented Web Page
+**
+<a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>
      

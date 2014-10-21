@@ -1,0 +1,22 @@
+## Members
+* Mason Schneider - schneimd@
+* Kevin Trizna - triznajk@
+* Sam Browder - browdess@
+* Andrew Yuk - yukaj@
+* Tyler Duffy - duffytj@
+* Carter Grove - grovecj@
+
+## Features
+### Feature 1 - List Projects
+[UI Mock](http://ninjamock.com/s/stmeoy)
+
+### Feature 2 - List Milestones
+[UI Mock](https://trello-attachments.s3.amazonaws.com/5422164ad843f720eabc737b/382x752/d2e14ace5556840f972f7bbe66911115/Milestone_List_-_iOS.png)
+
+### Feature 3 - List Tasks
+[UI Mock](http://ninjamock.com/s/ffulfv)
+
+### Feature 5 - Login
+[Successful Login](http://i58.tinypic.com/2ch50sj.png)
+[Unsuccessful Login](http://i58.tinypic.com/9k9gk4.png)
+[UI Mock](https://www.dropbox.com/sc/oe25h1ckfcw8a81/AACCSwv783IvJkqjjQ-K1OVda)

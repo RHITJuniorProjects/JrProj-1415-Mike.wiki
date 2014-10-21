@@ -25,8 +25,7 @@ We are the team responsible for the front-end website.
 * Michael Royappa - royappmj@rose-hulman.edu
 * Chris Lambert - lamberce@
 
-### iOS
-The iOS team will provide iOS native apps for phones and tablets. The design of these apps should correlate to the Android apps.
+### [iOS](iOS)
 * Mason Schneider - schneimd@
 * Kevin Trizna - triznajk@
 * Sam Browder - browdess@

@@ -9,8 +9,8 @@ Path|Fields|Substructures|Description|Status
 /projects | None | projectID | Returns a list of projects | Implemented 
 /projects/projectID | description, due_date, hours_percent, milestone_percent, name, task_percent, total_estimated_hours, total_hours, total_lines_of_code | backlog, commits, members, milestones | Project specific information | Implemented
 /commits/ | None| ProjectID | Returns a list of all projectIDs that have been committed to | Implemented
-/commits/ProjectID | None | CommitID | List of commits for selected project | Implemented
-/commits/ProjectID/CommitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implememented
+/commits/projectID | None | CommitID | List of commits for selected project | Implemented
+/commits/projectID/commitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implememented
 
 ## Substructures
 
@@ -23,6 +23,6 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID/members|{simpleLogin:ID : role}|None | Returns a list of users on the project | Implemented
 /projects/projectID/milestones | None | MilestoneID | List of Milestones by ID | Implemented
 /projects/projectID/milestones/milestoneID | description, due_date, estimated_hours, hours_percent, name, task_percent, total_hours, total_lines_of_code | tasks | information about a milestone, as well as a list of tasks | Implemented
-/projects/projectID/milestones/MilestoneID/tasks | None | taskID | a list of tasks for the milestone | Implemented
-/projects/projectID/milestones/MilestoneID/tasks/taskID | assignedTo, category, description, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, updated_time_estimate | None | a collection of information about a specific task | Implemented
+/projects/projectID/milestones/milestoneID/tasks | None | taskID | a list of tasks for the milestone | Implemented
+/projects/projectID/milestones/milestoneID/tasks/taskID | assignedTo, category, description, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, updated_time_estimate | None | a collection of information about a specific task | Implemented
 Page maintained by [Platform Team](Platform).

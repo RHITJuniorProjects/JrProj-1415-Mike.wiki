@@ -22,6 +22,8 @@ When these are called, you will receive a JSON object, which I will refer to  as
 ### Automated Testing Plan
 * Enter in an email and password for a user that has already been registered
 * Make sure that the log in was successful
-* Restart the app
-* Enter in a valid email with an invalid password to make sure that doesn't log in successfully
-* Enter in an invalid email and invalid password to make sure that doesn't log in successfully
+* Click the logout interface
+* Make sure the logout brought me back to start of app
+* Make sure credentials were saved after logout
+* Enter in a invalid email and invalid password
+* Make sure that doesn't log in successfully

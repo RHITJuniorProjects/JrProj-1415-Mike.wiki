@@ -1,9 +1,3 @@
-# Android
-
-# iOS
-
-# Web
-
 **Feature 13:**
  As a project manager I need to be able to assign tasks to developers
 
@@ -15,6 +9,12 @@ As a developer, I want to be able to add myself as being responsible for a task.
 
 **Feature 17:**
 As a user, i want to see a description of the project-milestone-task I am viewing.
+
+# Android
+
+# iOS
+
+# Web
 
 **Ninja mock for the webs feature 13-15 and 17**
 

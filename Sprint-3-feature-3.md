@@ -4,6 +4,14 @@
 
 # Web
 
-http://ninjamock.com/s/pfxbfl
+## Feature 13
+ As a project manager I need to be able to assign tasks to developers
+## Feature 14
+As a project manager I need to be able to create teams and assign teams to features
+## Feature 15
+As a developer, I want to be able to add myself as being responsible for a task.
+## Feature 17
+As a user, i want to see a description of the project-milestone-task I am viewing.
 
-<a href="http://tinypic.com?ref=20a4al0" target="_blank"><img src="http://i58.tinypic.com/20a4al0.png" border="0" alt="Image and video hosting by TinyPic"></a>
+### Ninja mock for the webs feature 13-15 and 17
+http://ninjamock.com/s/pfxbfl

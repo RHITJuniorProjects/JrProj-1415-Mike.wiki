@@ -13,6 +13,9 @@ As a user, i want to see a description of the project-milestone-task I am viewin
 
 # Android
 
+Tasks 14 not for Mobile.
+
+[UI Mockup: Description & Assign Tasks](http://ninjamock.com/s/rxjens)
 # iOS
 
 Tasks 14 not for Mobile.

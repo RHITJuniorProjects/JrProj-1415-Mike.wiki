@@ -1,5 +1,15 @@
 Sprint 3 Feature 2
 
+### User Stories
+
+##(3) F8 - User Story 4-2-3 As a developer, I want to be able to see the status of milestones in the project.
+
+##(8) F9 - User Story 5-1-7 As a project manager, I need to see a summary of the progress of the project
+
+##(8) F9 - User Story 5-1-7 As a project manager, I need to see a summary of the progress of the project
+
+##(2) F11 - User Story 7-2-2 As a Project Manager, I want to be able to update the status on a feature.
+
 ### Mock-ups
 1. Web Mock-ups
      * [Project Status Mock-up](http://ninjamock.com/s/wvlczs)

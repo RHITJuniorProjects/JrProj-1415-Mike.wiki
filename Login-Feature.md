@@ -5,7 +5,7 @@
 Firebase stores a user’s username, password, and unique ID in a hidden to developers field for security [(more info here)](http://stackoverflow.com/a/14676121) Password encryption and security is handled by Firebase. When a user logs in, a JSON object, auth, is return. Each time a new user is created, their auth.uid **must** be written to /users/ with,at minimum, the uid{email:”email”}. This will allow us to identify which user is logged in.
 
 Currently, we are supporting email/password log in.
-Use the following Firebase API call when trying to authenticate a user
+How to login for each platform is documented in the Firebase API. Use the following calls when trying to authenticate a user:
 
 [Web](https://www.firebase.com/docs/web/api/firebase/authWithPassword.html)
 

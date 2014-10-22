@@ -1,14 +1,15 @@
 **Feature 13:**
  As a project manager I need to be able to assign tasks to developers
-
+### [Activity Diagram] (https://trello-attachments.s3.amazonaws.com/542218f51e77480d5c38eda4/394x387/2ba13996398020bc53315c2800943608/F13.PNG)
 **Feature 14:**
 As a project manager I need to be able to create teams and assign teams to features
-
+### [Activity Diagram]()
 **Feature 15:**
 As a developer, I want to be able to add myself as being responsible for a task.
-
+### [Activity Diagram]()
 **Feature 17:**
 As a user, i want to see a description of the project-milestone-task I am viewing.
+### [Activity Diagram]()
 
 # Android
 

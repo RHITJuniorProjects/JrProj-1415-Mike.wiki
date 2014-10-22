@@ -21,5 +21,5 @@ As a user, i want to see a description of the project-milestone-task I am viewin
 http://ninjamock.com/s/pfxbfl
 
 ## Implemented Web pages 
-[IMG]http://i61.tinypic.com/hsmlxx.png[/IMG]
+<a href="http://tinypic.com?ref=hsmlxx" target="_blank"><img src="http://i61.tinypic.com/hsmlxx.png" border="0" alt="Image and video hosting by TinyPic"></a>
 

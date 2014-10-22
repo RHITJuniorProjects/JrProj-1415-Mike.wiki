@@ -37,3 +37,5 @@ See master UI mock for 15, 17 (below)
 [Master UI Mock for Dev](http://ninjamock.com/s/milbuz)
 
 [Feature 17 UI Mock](http://ninjamock.com/s/wgsrzu)
+
+[Feature Page](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-3-feature-3)

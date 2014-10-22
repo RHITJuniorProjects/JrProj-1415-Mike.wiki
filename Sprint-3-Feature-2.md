@@ -35,7 +35,7 @@ hours worked, functioning percentage bars, correct (optimal) navigation through 
 
 ### Implemented Webpage
 
-* Projects Page - Feature 9 and 10
+* Projects Page - Features 9 and 10
 <a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 * Milestones Page - Feature 8

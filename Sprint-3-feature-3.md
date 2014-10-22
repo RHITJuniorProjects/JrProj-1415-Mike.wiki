@@ -25,3 +25,6 @@ http://ninjamock.com/s/pfxbfl
 <a href="http://tinypic.com?ref=hsmlxx" target="_blank"><img src="http://i61.tinypic.com/hsmlxx.png" border="0" alt="Image and video hosting by TinyPic"></a>
 **Milestone Page**
 <a href="http://tinypic.com?ref=2z707c1" target="_blank"><img src="http://i58.tinypic.com/2z707c1.png" border="0" alt="Image and video hosting by TinyPic"></a>
+**Adding Members to a Project**
+<a href="http://tinypic.com?ref=117qkuu" target="_blank"><img src="http://i61.tinypic.com/117qkuu.png" border="0" alt="Image and video hosting by TinyPic"></a>
+**Task Page**

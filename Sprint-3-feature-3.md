@@ -1,6 +1,7 @@
 **Feature 13:**
  As a project manager I need to be able to assign tasks to developers
 ### [Activity Diagram] (https://trello-attachments.s3.amazonaws.com/542218f51e77480d5c38eda4/394x387/2ba13996398020bc53315c2800943608/F13.PNG)
+### [System Sequence Diagram] (https://trello-attachments.s3.amazonaws.com/542218f51e77480d5c38eda4/726x688/66f13e33945788d5c4580951471a710a/F13SSD.PNG)
 **Feature 14:**
 As a project manager I need to be able to create teams and assign teams to features
 ### [Activity Diagram]()

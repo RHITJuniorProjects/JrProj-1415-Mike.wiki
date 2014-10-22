@@ -35,13 +35,13 @@ hours worked, functioning percentage bars, correct (optimal) navigation through 
 
 ### Implemented Webpage
 
-* Projects Page
+* Projects Page - Feature 9 and 10
 <a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-* Milestones Page
+* Milestones Page - Feature 8
 <a href="http://tinypic.com?ref=sgomqw" target="_blank"><img src="http://i59.tinypic.com/sgomqw.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-* Tasks Page
+* Tasks Page - Feature 11
 <a href="http://tinypic.com?ref=xfzuom" target="_blank"><img src="http://i58.tinypic.com/xfzuom.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### [Use Case F8] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/542216b282399091b66db012/033b893779f9833cfe25ead02363c435/Use_Case_8.pdf)

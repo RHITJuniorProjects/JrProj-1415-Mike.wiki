@@ -31,7 +31,7 @@ Feature 13
 
 # Web
 
-**Ninja mock for the webs feature 13-15 and 17**
+**Ninjamock for the web's features 13-15 and 17**
 
 http://ninjamock.com/s/pfxbfl
 

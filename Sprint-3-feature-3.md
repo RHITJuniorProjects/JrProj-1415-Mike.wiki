@@ -13,9 +13,16 @@ As a user, i want to see a description of the project-milestone-task I am viewin
 # Android
 
 # iOS
-[iOS UI Mockup for Feature 13/Task Description Display](http://ninjamock.com/s/wgsrzu)
 
-[iOS UI Mockup for Feature 14/Task Description Display](http://ninjamock.com/s/milbuz)
+Tasks 14 not for Mobile.
+
+Features 15 & 17 on Master UI Mockup
+
+[UI Mockup: Task Description Display](http://ninjamock.com/s/wgsrzu)
+
+Feature 13
+
+[UI Mockup: UI Mockup Assign Tasks](http://ninjamock.com/s/milbuz)
 
 # Web
 

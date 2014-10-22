@@ -6,7 +6,7 @@
 * Tyler Duffy - duffytj@
 * Carter Grove - grovecj@
 
-[Master UI Mock](http://ninjamock.com/s/milbuz)
+[Master UI Mock for Dev](http://ninjamock.com/s/milbuz)
 
 ## Features
 ### Feature 1 - List Projects
@@ -29,3 +29,10 @@
 [UI Mock](http://ninjamock.com/s/stmeoy)
 
 [Feature Page] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-3-Feature-2)
+
+### Features 13, 15, 17
+
+See master UI mock for 15, 17
+[Master UI Mock for Dev](http://ninjamock.com/s/milbuz)
+
+[Feature 17 UI Mock](http://ninjamock.com/s/wgsrzu)

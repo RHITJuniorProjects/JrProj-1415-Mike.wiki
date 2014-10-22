@@ -40,5 +40,5 @@ See master UI mock for 15, 17 (below)
 
 [Feature Page](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-3-feature-3)
 
-### Feature 1, Sprint 4 - Create projects, milestones, and tasks
+### Sprint 4 - Create projects, milestones, and tasks
 

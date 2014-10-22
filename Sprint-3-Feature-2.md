@@ -33,7 +33,7 @@ hours worked, functioning percentage bars, correct (optimal) navigation through 
      * Attempt to update the status of a feature
      * Restart the application and make sure update stayed and updated progress summary
 
-### Implemented Webpage
+### [Implemented Webpage](https://henry-test.firebaseapp.com)
 
 * Projects Page - Features 9 and 10
 <a href="http://tinypic.com?ref=s3cwwo" target="_blank"><img src="http://i58.tinypic.com/s3cwwo.png" border="0" alt="Image and video hosting by TinyPic"></a>

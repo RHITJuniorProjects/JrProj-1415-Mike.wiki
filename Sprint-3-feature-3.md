@@ -6,10 +6,10 @@ As a project manager I need to be able to create teams and assign teams to featu
 ### [Activity Diagram]()
 **Feature 15:**
 As a developer, I want to be able to add myself as being responsible for a task.
-### [Activity Diagram]()
+### [Activity Diagram](https://trello-attachments.s3.amazonaws.com/5422190bb0ab7d3483e3d961/389x387/ae0aeeb9c2804e9c78a7148ae12fd998/F15.PNG)
 **Feature 17:**
 As a user, i want to see a description of the project-milestone-task I am viewing.
-### [Activity Diagram]()
+### [Activity Diagram](https://trello-attachments.s3.amazonaws.com/54356d03e0b968f9508535cd/390x247/8336df11404b79bc6161c42c081681d5/F17.PNG)
 
 # Android
 

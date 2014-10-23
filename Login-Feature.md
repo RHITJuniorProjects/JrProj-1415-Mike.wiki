@@ -20,6 +20,7 @@ When these are called, you will receive a JSON object, which I will refer to  as
 ![Unsuccessful Login](http://i58.tinypic.com/9k9gk4.png)
 
 ### Automated Testing Plan
+Login
 * Enter in an email and password for a user that has already been registered
 * Make sure that the log in was successful
 * Click the logout interface
@@ -27,3 +28,8 @@ When these are called, you will receive a JSON object, which I will refer to  as
 * Make sure credentials were saved after logout
 * Enter in a invalid email and invalid password
 * Make sure that doesn't log in successfully
+
+Registration
+* Enter in an email and password that is not in the database.
+* Make sure the login was successful (web interface shows the current user logged in on the header)
+* Log out

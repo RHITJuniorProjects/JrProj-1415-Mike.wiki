@@ -1,5 +1,8 @@
 This document is the developer's "application developer interface" for the Henry project. The data will be accessed via the thoroughly-documented and all-encompassing Firebase API which can be found [here](https://www.firebase.com/docs/). Information on the databases you will interact with can be found [here](Database). This document serves as a description of the data format within the database (which can be viewed directly [here](https://henry-production.firebaseio.com/), [here](https://henry-staging.firebaseio.com/) or [here](https://henry-test.firebaseio.com/)).
 
+
+## Where you should write data
+All changes made in the UI, with the exception of additional users, should only write to the project node at the lowest level. The Metrics Server will repopulate the data in the users table, run calculations, and update relevant fields when the lowest element is changed. For example, if you want to change who a task is assigned to, do so at the /projects/milestones/task/assignedTo node and the metric server will remove the information from the previous user as well as add the information into the new assigned users User node. You should not write into users/project/etc, but feel free to read information about user specific statistics from those fields.
 ## Top Level
 
 Path|Fields|Substructures|Description|Status

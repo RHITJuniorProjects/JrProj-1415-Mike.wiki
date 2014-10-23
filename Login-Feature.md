@@ -33,3 +33,8 @@ Registration
 * Enter in an email and password that is not in the database.
 * Make sure the login was successful (web interface shows the current user logged in on the header)
 * Log out
+* Make sure the logout was successful
+* Log back in with the same credentials
+* Make sure the login was successful
+* Log out
+* Make sure the logout was successful

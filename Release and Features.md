@@ -13,3 +13,6 @@ This feature allows users to login on all devices and remain login through navig
 
 ## [Feature 8, 9, 10, 11] (Sprint 3 Feature 2)
 Displaying statuses of projects, milestones, and tasks
+
+## [Feature 16 - Metrics Server] (Metric Calculation Server)
+Calculation of Metrics across projects and users

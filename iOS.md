@@ -43,4 +43,5 @@ See master UI mock for 15, 17 (below)
 ### Sprint 4 - Create projects, milestones, and tasks
 [UI Mock](http://ninjamock.com/s/edfrbb)
 iPhone: Add tasks only
+
 iPad: Add Milestones and Tasks

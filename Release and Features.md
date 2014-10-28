@@ -16,3 +16,6 @@ Displaying statuses of projects, milestones, and tasks
 
 ## [Feature 16 - Metrics Server] (Metric Calculation Server)
 Calculation of Metrics across projects and users
+
+## [Sprint 4 - Feature 1] (Sprint 4 Feature 1)
+Adding projects, milestones, and tasks

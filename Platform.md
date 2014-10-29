@@ -10,7 +10,7 @@ This page serves as a reference to find information on components of the Henry S
 * [Matt Rocco](mailto:roccoma@rose-hulman.edu)
 
 ## Documentation
-* [Visual FireBase Layout][Visual FireBase Layout]
+* [Visual FireBase Layout](Visual FireBase Layout)
 * [API](API)
 * [Commit Message Format](Commit Message Format)
 * [Henry Installation Instructions](Installation Instructions)

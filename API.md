@@ -10,7 +10,7 @@ Path|Fields|Substructures|Description|Status
 /users/ | None | simplelogin:ID | Returns a list of user IDs | Implemented
 /users/simplelogin:ID | email, name, github | projects, commits | User specific information | Implemented
 /projects | None | projectID | Returns a list of projects | Implemented 
-/projects/projectID | description, due_date, hours_percent, milestone_percent, milestones_completed, name, task_percent, tasks_completed, total_estimated_hours, total_hours, total_lines_of_code, total_milestones, total_tasks | backlog, commits, members, milestones | Project specific information | Implemented
+/projects/projectID | added_lines_of_code, description, due_date, hours_percent, milestone_percent, milestones_completed, name, task_percent, tasks_completed, total_estimated_hours, total_hours, total_lines_of_code, total_milestones, total_tasks, removed_lines_of_code | backlog, commits, members, milestones | Project specific information | Implemented
 /commits/ | None| ProjectID | Returns a list of all projectIDs that have been committed to | Implemented
 /commits/projectID | None | CommitID | List of commits for selected project | Implemented
 /commits/projectID/commitID | hours, lines_of_code, message, milestone, task, timestamp, task, user | None | Commit specific information | Implemented
@@ -30,7 +30,7 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID/commits|commitID|None| Returns a list of project commit IDs | Implemented
 /projects/projectID/members|{simpleLogin:ID : role}|None | Returns a list of users on the project | Implemented
 /projects/projectID/milestones | None | MilestoneID | List of Milestones by ID | Implemented
-/projects/projectID/milestones/milestoneID | description, due_date, estimated_hours, hours_percent, name, task_percent, tasks_completed, total_hours, total_lines_of_code, total_tasks | tasks | information about a milestone, as well as a list of tasks | Implemented
+/projects/projectID/milestones/milestoneID | added_lines_of_code, description, due_date, estimated_hours, hours_percent, name, task_percent, tasks_completed, total_hours, total_lines_of_code, total_tasks, removed_lines_of_code | tasks | information about a milestone, as well as a list of tasks | Implemented
 /projects/projectID/milestones/milestoneID/tasks | None | taskID | a list of tasks for the milestone | Implemented
-/projects/projectID/milestones/milestoneID/tasks/taskID | assignedTo, category, description, due_date, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, updated_time_estimate | None | a collection of information about a specific task | Implemented
+/projects/projectID/milestones/milestoneID/tasks/taskID | added_lines_of_code, assignedTo, category, description, due_date, is_completed, name, original_time_estimate, percent_complete, status, total_hours, total_lines_of_code, removed_lines_of_code, updated_time_estimate | None | a collection of information about a specific task | Implemented
 Page maintained by [Platform Team](Platform).

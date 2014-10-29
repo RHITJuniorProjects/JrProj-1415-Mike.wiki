@@ -49,6 +49,6 @@ iPad: Add Milestones and Tasks
 
 Feature 3:
 
-[iPhone mock](http://ninjamock.com/Designer/Workplace/1041945/Tasklist)
+[iPhone mock](http://ninjamock.com/s/stmeoy)
 
-[iPad mock](http://ninjamock.com/Designer/Workplace/1184461/Page1)
+[iPad mock](http://ninjamock.com/s/cmrrnk)

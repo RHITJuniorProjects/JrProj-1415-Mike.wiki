@@ -11,3 +11,5 @@ Tasks - task name, description
 [iOS](http://ninjamock.com/s/edfrbb)
 
 [Web](http://ninjamock.com/s/xjxfte)
+
+[Drawing of requirements](https://www.dropbox.com/s/no7jftwu30yo3gw/2014-10-22%2014.25.29.jpg?dl=0)

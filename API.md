@@ -20,9 +20,9 @@ Path|Fields|Substructures|Description|Status
 Path|Fields|Substructures|Description|Status
 ---|---|---|---|---
 /users/simplelogin:ID/projects | none| projectID| list of projects the user is on | Implemented
-/users/simplelogin:ID/projects/projectID | hours_percent, loc_percent, total_hours, total_lines_of_code, role | milestones| information about the user's individual metrics for this project | Implemented
+/users/simplelogin:ID/projects/projectID | added_lines_of_code, added_loc_percent, hours_percent, loc_percent, total_hours, total_lines_of_code, removed_lines_of_code, removed_loc_percent, role | milestones| information about the user's individual metrics for this project | Implemented
 /users/simplelogin:ID/projects/projectID/milestones | none| milestoneID| list of milestones the user is on for this project | Implemented
-/users/simplelogin:ID/projects/projectID/milestones/milestoneID | hours_percent, loc_percent, total_hours, total_lines_of_code | tasks | individual metrics for this milestone | Implemented
+/users/simplelogin:ID/projects/projectID/milestones/milestoneID | added_lines_of_code, added_loc_percent, hours_percent, loc_percent, total_hours, total_lines_of_code, removed_lines_of_code, removed_loc_percent | tasks | individual metrics for this milestone | Implemented
 /users/simplelogin:ID/projects/projectID/milestones/milestoneID/tasks | none | taskID | list of tasks the user is assigned for this milestone/project | Implemented
 /users/simplelogin:ID/projects/projectID/milestones/milestoneID/tasks/taskID | total_hours, total_lines_of_code | none| individual metrics for this task | Implemented
 /projects/projectID/backlog | None | taskID | Contains all tasks not currently assigned to a milestone | Implemented

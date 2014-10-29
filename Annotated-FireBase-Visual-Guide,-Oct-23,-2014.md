@@ -1,0 +1,1 @@
+![Annotated FireBase Visual Guide, Oct 23, 2014](http://i60.tinypic.com/wipzdv.png)

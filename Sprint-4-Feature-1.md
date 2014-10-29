@@ -9,3 +9,5 @@ Tasks - task name, description
 
 ## Mocks
 [iOS](http://ninjamock.com/s/edfrbb)
+
+[Web](http://ninjamock.com/s/xjxfte)

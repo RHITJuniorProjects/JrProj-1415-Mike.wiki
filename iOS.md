@@ -46,3 +46,8 @@ See master UI mock for 15, 17 (below)
 iPhone: Add tasks only
 
 iPad: Add Milestones and Tasks
+
+Feature 3:
+[iPhone mock](http://ninjamock.com/Designer/Workplace/1041945/Tasklist)
+
+[iPad mock](http://ninjamock.com/Designer/Workplace/1184461/Page1)

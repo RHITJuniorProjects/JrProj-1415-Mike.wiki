@@ -40,14 +40,17 @@ See master UI mock for 15, 17 (below)
 
 [Feature Page](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-3-feature-3)
 
-### Sprint 4 - Create projects, milestones, and tasks
+### Sprint 4
+#### Feature 1 - Create projects, milestones, and tasks
 [UI Mock](http://ninjamock.com/s/edfrbb)
 
 iPhone: Add tasks only
 
+Completed. Error checking: If user leaves either field blank (task name or description), alert view pops up telling the user that they have empty fields. 
+
 iPad: Add Milestones and Tasks
 
-Feature 3:
+#### Feature 3:
 
 [iPhone mock](http://ninjamock.com/s/stmeoy)
 

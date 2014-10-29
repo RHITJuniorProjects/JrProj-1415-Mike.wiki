@@ -1,1 +1,1 @@
-![oooga booga booga](http://i60.tinypic.com/28jfsc5.png)
+![Unannotated FireBase Visual Guide, Oct 29, 2014](http://i60.tinypic.com/28jfsc5.png)

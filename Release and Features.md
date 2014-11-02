@@ -19,3 +19,7 @@ Calculation of Metrics across projects and users
 
 ## [Sprint 4 - Feature 1] (Sprint 4 Feature 1)
 Adding projects, milestones, and tasks
+
+
+## [Sprint 4 - Feature 4] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-4-Feature-4)
+Improve the Metrics Server

@@ -1,5 +1,7 @@
 # Continue to improve the Metrics server.
 Calculations Handled by the Metric Server
+
+[Trello Card] (https://trello.com/c/uWAV3UH9/165-5-f4-metric-enhancements-platform-only)
 * Finish the tasks in [in Sprint 3 Feature 16](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Metric%20Calculation%20Server)
 * When a task is modified, the data updates in the Users Node, and the project's metrics and milestone's metrics update according
 * When a task is created, necessary fields default to zero

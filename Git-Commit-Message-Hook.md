@@ -10,5 +10,8 @@ This code lives in [/Code/Platform/Hooks/](https://github.com/RHITJuniorProjects
 
 The Git hook needs to be added into each Git repository that the developer would like to connect to Henry. This process is automated by the [Henry Initialization Executable](Henry Initialization Executable).
 
+An example commit session where no fields were specified in the commit message is shown below.
+
+![](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Platform/wiki_images/prompt_example.png)
 
 Page Maintained by [Platform Team](Platform).

@@ -1,11 +1,11 @@
 ## Adding projects, milestones, and tasks
 
 ## Required data
-Projects - project name, description
+Projects - project name, description, members (with ID pairing lead info)
 
 Milestones - milestone name, description
 
-Tasks - task name, description
+Tasks - task name, description, category, original hour estimate
 
 ## Mocks
 [iOS](http://ninjamock.com/s/edfrbb)

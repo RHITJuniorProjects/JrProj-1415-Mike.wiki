@@ -28,3 +28,6 @@ This page serves as a reference to find information on components of the Henry S
 
 ### Feature 16
 * [Metric Calculation Server](Metric Calculation Server)
+
+### Sprint 4 Feature 4
+* [Metric Calculation Sever continued] (Sprint-4-Feature-4)

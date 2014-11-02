@@ -13,12 +13,32 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 **Updated for the user who made the commit**
 * total lines of code in the associated project
 * total lines of code in the associated milestone
+* total added lines of code on the project
+* total added lines of code on the associated milestone
+* total removed lines of code on the project
+* total removed lines of code on the associated milestone
 * total hours spent on the associated project
 * total hours spent on the associated milestone
+* hours percent on the project
+* loc percent on the project
+* removed loc percent on the project
+* addded loc percent on the project
+* hours percent on the milestone
+* loc percent on the milestone
+* removed loc percent on the milestone
+* addded loc percent on the milestone
+* added loc for the task
+* removed loc for the task
+* loc for the task
+* hours for the task
 
 **Updated for the project associated with the commit**
 * total lines of code on the project
 * total lines of code on the associated milestone
+* total removed lines of code on the project
+* total removed lines of code on the associated milestone
+* total added lines of code on the project
+* total added lines of code on the associated milestone
 * total hours spent on the project
 * total hours spent on the milestone
 * percent of estimated hours completed on the project

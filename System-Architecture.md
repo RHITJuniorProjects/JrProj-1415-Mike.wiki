@@ -12,4 +12,7 @@ A brief description of the components and the connections follows.
 
 4. [Metric Calculation Server](Metric Calculation Server)
 
+5. [API specifications](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/API)
+These are the API specifications for the database.
+
 Page maintained by [Platform Team](Platform).

@@ -4,6 +4,18 @@ Git hooks are a built-in feature of Git that very few people take advantage of (
 ## Henry's Hook
 Henry communicates with the [database](Database) through a `commit-msg` hook. This hook is a Python script that pulls information from the commit message and residual Git data, parses it and sends the results to Firebase. No calls to `henry` need to be made, it is all handled behind the scenes.
 
+### Information Retrieval
+The hook collects several pieces of information on each commit:
+* email - collected from git logs
+* added lines of code - collected from git logs
+* removed lines of code - collected from git logs
+* timestamp - collected from host system
+* project - set on Henry initialization
+* milestone - user is prompted, defaults to last value if user does not enter
+* task - user is prompted, defaults to last value if user does not enter
+* status - user is prompted, defaults to last value if user does not enter
+* hours - user is prompted and required to enter
+
 The official format for Henry commit messages can be found [here](Commit Message Format).
 
 This code lives in [/Code/Platform/Hooks/](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Hooks).

@@ -6,3 +6,8 @@ Henry Sprint 4 Feature 2
 ###[Collecting lines of code from git commit](Git Commit Message Hook)
 
 ###[API for retrieving lines of code and due dates from database](API)
+
+## Automated Testing Plan
+* Go to different projects to make sure deadlines are displaying.  Use two different users.
+* Log in to 2 different users and navigate different levels of the project to make sure lines of code are being displayed correctly
+* Make sure multiple users can sort their projects alphabetically

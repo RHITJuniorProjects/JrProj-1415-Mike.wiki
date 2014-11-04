@@ -15,4 +15,6 @@ A brief description of the components and the connections follows.
 5. [API specifications](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/API)
 These are the API specifications for the database.
 
+6. [Story map](https://trello.com/b/PSPGNqET/story-map)
+
 Page maintained by [Platform Team](Platform).

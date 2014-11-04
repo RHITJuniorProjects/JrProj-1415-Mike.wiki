@@ -50,6 +50,10 @@ Completed. Error checking: If user leaves either field blank (task name or descr
 
 iPad: Add Milestones and Tasks
 
+Completed. Error checking: same.
+
+Inputs: task or milestone name, description, the due date is entered as an empty string for milestones
+
 #### Feature 3:
 
 Re-factor existing code, ingrate UI design, port to iPad.

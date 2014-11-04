@@ -17,7 +17,7 @@ Each member of the project is on a specific component team. Each component is a 
 
 
 ### [Web](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Web-Team)
-We are the team responsible for the front-end website.
+This team is responsible for the front-end website. The website is for viewing projects, tasks, and statistics.
 * Mark Hein - heinmr@
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@

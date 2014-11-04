@@ -52,6 +52,8 @@ iPad: Add Milestones and Tasks
 
 #### Feature 3:
 
+Re-factor existing code, ingrate UI design, port to iPad.
+
 [iPhone mock](http://ninjamock.com/s/stmeoy)
 
 [iPad mock](http://ninjamock.com/s/cmrrnk)

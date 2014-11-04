@@ -1,5 +1,2 @@
 ###Framework
-Currently, we are using HTML, Javascript with [JQuery](http://jquery.com/), CSS, [Foundation](http://foundation.zurb.com/), and [Highcharts](http://www.highcharts.com/).
-
-###Usage
-About
+Currently, we are using [HTML](http://en.wikipedia.org/wiki/HTML), [Javascript](http://en.wikipedia.org/wiki/JavaScript) with [JQuery](http://jquery.com/), [CSS]http://en.wikipedia.org/wiki/Cascading_Style_Sheets), [Foundation](http://foundation.zurb.com/), and [Highcharts](http://www.highcharts.com/).

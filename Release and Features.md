@@ -20,6 +20,8 @@ Calculation of Metrics across projects and users
 ## [Sprint 4 - Feature 1] (Sprint 4 Feature 1)
 Adding projects, milestones, and tasks
 
+## [Sprint 4 - Feature 3] (Sprint 4 Feature 3)
+Re-Factoring existing code, integrating UI design, port to iPad (iOS only)
 
 ## [Sprint 4 - Feature 4] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-4-Feature-4)
 Improve the Metrics Server

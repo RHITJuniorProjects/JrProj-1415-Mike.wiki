@@ -17,4 +17,6 @@ These are the API specifications for the database.
 
 6. [Story map](https://trello.com/b/PSPGNqET/story-map)
 
+7. [Use cases](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Use-cases)
+
 Page maintained by [Platform Team](Platform).

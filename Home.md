@@ -5,7 +5,7 @@ Henry is a cross-platform application for project management through Git.
 Project details can be found [here](http://moodle.rose-hulman.edu/mod/resource/view.php?id=118857)
 
 ## Component Teams
-Overview of teams
+Each member of the project is on a specific component team. Each component is a specific area of the project that members can specialize in. The different components are Platform, Web, iOS, Android, and Quality Assurance. Members in each component team work with their own team and members from other component teams to complete features of Henry.
 ### [Platform](Platform)
 * [Sean Carter](mailto:cartersm@rose-hulman.edu)
 * [Andrew Davidson](mailto:davidsac@rose-hulman.edu)

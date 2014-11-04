@@ -7,6 +7,7 @@ Project details can be found [here](http://moodle.rose-hulman.edu/mod/resource/v
 ## Component Teams
 Each member of the project is on a specific component team. Each component is a specific area of the project that members can specialize in. The different components are Platform, Web, iOS, Android, and Quality Assurance. Members in each component team work with their own team and members from other component teams to complete features of Henry.
 ### [Platform](Platform)
+This team is responsible for the back end, which uses firebase. This includes adding or removing fields, as well as making sure that if a field is updated, all related fields are updated appropriately.
 * [Sean Carter](mailto:cartersm@rose-hulman.edu)
 * [Andrew Davidson](mailto:davidsac@rose-hulman.edu)
 * [Jonathan Jenkins](mailto:jenkinjk@rose-hulman.edu) (team lead)
@@ -22,10 +23,11 @@ This team is responsible for the front-end website. The website is for viewing p
 * David Robinson - robinsdm@
 * Jordan LaShomb - lashomjt@
 * Dan Hanson - hansondg@
-* Michael Royappa - royappmj@rose-hulman.edu
+* Michael Royappa - royappmj@
 * Chris Lambert - lamberce@
 
 ### [iOS](iOS)
+This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.
 * Mason Schneider - schneimd@
 * Kevin Trizna - triznajk@
 * Sam Browder - browdess@
@@ -34,15 +36,16 @@ This team is responsible for the front-end website. The website is for viewing p
 * Carter Grove - grovecj@
 
 ### [Android](Android Team)
+This team is responsible for the Android application. This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.
 * L.E. Davey - daveyle@
-* Ed Goldthorpe - goldthorpe.edward@gmail.com
+* Ed Goldthorpe - goldthea@
 * Adalyn Johnson - johnsoaa@
 * Noah Miller - millerna@
 * Tyler Rockwood - rockwotj@
 * Austin Willis - willisaj@
 
 ### [QA](QA Team)
-About
+This team is responsible for making sure that every aspect of Henry is thoroughly tested and proper. This can include unit tests, automated testing scripts, reviewing code for good practices, etc.
 * Donnie Waters - watersdr@
 * Zach Hull - hullzr@
 * Bill Mader - maderwc@

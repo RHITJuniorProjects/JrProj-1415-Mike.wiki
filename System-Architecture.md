@@ -19,6 +19,6 @@ These are the API specifications for the database.
 
 7. [Use cases](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Use-cases)
 
-8.  [Visual FireBase Layout]
+8.  [Visual FireBase Layout](Visual FireBase Layout)
 
 Page maintained by [Platform Team](Platform).

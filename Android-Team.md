@@ -8,6 +8,12 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 * Tyler Rockwood - rockwotj@
 * Austin Willis - willisaj@
 
+###First Usability test(11/3/2014), 5 users
+Generally went pretty well. Will link report when ready.
+A couple of changes are clearly necessary.
+* People were confused by the lack of labels. From now on, any data pulled from firebase will be labeled.
+* People couldn't find the back button very fast, and some used the android back button, which closed the app. We have not decided what to do about this yet, but generally we need to make it more obvious.
+
 ### [Link to the ninjamock page] (http://ninjamock.com/s/ibnhic)
 This is the universal User Interface mockup across all features in android.
 ###[System Sequence Diagram] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/9f0ced349b9fc3452949c6557e07121f/SystemSequenceDiagram.pdf) <br>

@@ -1,7 +1,6 @@
 ## Adding projects, milestones, and tasks
 Project Activity Diagram
 <a href="http://tinypic.com?ref=2vinref" target="_blank"><img src="http://i61.tinypic.com/2vinref.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-
 Milestone Activity Diagram
 <a href="http://tinypic.com?ref=95u8ns" target="_blank"><img src="http://i61.tinypic.com/95u8ns.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 

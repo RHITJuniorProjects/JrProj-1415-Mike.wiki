@@ -9,3 +9,14 @@ Calculations Handled by the Metric Server
 * When a project is created, necessary fields default to zero
 * When a user is added to a project or task, the information in their user node reflects that.
 * When a commit is made, the data from that commit is added to the task.
+
+# Henry Initializer
+Instead of manually adding hook files, the initializer pulls them from the Internet and puts them in the right locations
+* The initializer supports the help command
+* The initializer supports the version command
+* The initializer supports the init command
+* The initializer fails gracefully on exception
+
+ [Detailed Initializer Specifications](Henry Initialization Executable)
+
+Page maintained by [Platform Team](Platform).

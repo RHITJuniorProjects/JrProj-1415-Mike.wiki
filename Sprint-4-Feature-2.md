@@ -3,8 +3,10 @@ Henry Sprint 4 Feature 2
 ##Overview
 The goal of this feature is to get the metrics to display on the milestones and projects. The main metric in focus is the lines of code. The next goal is sorting capabilities and the ability to sort projects by name and due date. The final goal is to get due dates to display for projects and milestones.
 
+## Android
 ![](https://trello-attachments.s3.amazonaws.com/54221683db3bee5d5cd6f15d/480x578/2ee05e13067df069dd31f4d16319aecf/DeleteMe.png)
 
+For more details, check out our UI mockup [here](http://ninjamock.com/s/ibnhic)
 ## iOS
 ### Screenshot of Pie Graph
 ![Pie Chart, iOS](https://trello-attachments.s3.amazonaws.com/54221683db3bee5d5cd6f15d/750x1334/132597cfb5b98c019b8b7b5bdca2d330/iOS_Simulator_Screen_Shot_Nov_4%2C_2014%2C_11.15.15_PM.png)

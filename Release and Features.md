@@ -24,9 +24,7 @@ Assigning Task to users, assign teams to projects and see the description of pro
 Adding projects, milestones, and tasks
 
 ## [Sprint 4 - Feature 2] (Sprint 4 Feature 2)
-Due date of projects/milestones
-Sorting projects by name/due date
-Displaying metrics on projects/milestones in a graph
+Due date of projects/milestones, sorting projects by name/due date, and displaying dev metrics on projects/milestones.
 
 ## [Sprint 4 - Feature 3] (Sprint 4 Feature 3)
 Re-Factoring existing code, integrating UI design, port to iPad (iOS only)

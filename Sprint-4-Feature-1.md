@@ -1,4 +1,5 @@
 ## Adding projects, milestones, and tasks
+Project Activity diagram
 
 ## Required data
 Projects - project name, description, members (with ID pairing lead info)

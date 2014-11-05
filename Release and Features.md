@@ -31,3 +31,5 @@ Re-Factoring existing code, integrating UI design, port to iPad (iOS only)
 
 ## [Sprint 4 - Feature 4] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-4-Feature-4)
 Improve the Metrics Server
+
+Create Henry initializer shell executable

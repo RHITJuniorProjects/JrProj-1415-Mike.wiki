@@ -10,8 +10,8 @@
 ##Android
 * [Installed Android for eclipse](http://developer.android.com/sdk/installing/installing-adt.html)
 * [Made test app for firebase integration](https://www.firebase.com/docs/android/quickstart.html)
-##iOS
 
+##iOS
 * Did [this tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/)
 * Learned about model view controller
 * Made a connection to firebase and added an item

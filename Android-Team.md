@@ -2,7 +2,7 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 
 ###Members
 * L.E. Davey - daveyle@
-* Ed Goldthorpe - goldthorpe.edward@gmail.com
+* Ed Goldthorpe - goldthea@
 * Adalyn Johnson - johnsoaa@
 * Noah Miller - millerna@
 * Tyler Rockwood - rockwotj@

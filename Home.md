@@ -56,6 +56,6 @@ This team is responsible for making sure that every aspect of Henry is thoroughl
 
 [Release Plan and Features](Release-and-Features)
 
-Project Process
+[Project Process](http://moodle.rose-hulman.edu/pluginfile.php/196476/mod_folder/content/0/ScrumPrimer.pdf)
 
 [Knowledge Acquisition](Knowledge-Acquisition)

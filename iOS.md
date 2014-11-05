@@ -54,6 +54,16 @@ Completed. Error checking: same.
 
 Inputs: task or milestone name, description, the due date is entered as an empty string for milestones
 
+#### Feature 2:
+
+View the deadline of a project and milestone. Status: Completed
+
+Sort the projects alphabetically and by due date. Status: Completed
+
+View total lines of code written for a milestone. Status: In Progress. Graphs display, but currently are not hooked up to any actual firebase data.
+
+
+
 #### Feature 3:
 
 Re-factor existing code, ingrate UI design, port to iPad.

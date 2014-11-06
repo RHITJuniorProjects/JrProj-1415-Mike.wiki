@@ -12,7 +12,7 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 Generally went pretty well. Will link report when ready.
 A couple of changes are clearly necessary.
 * People were confused by the lack of labels. From now on, any data pulled from firebase will be labeled.
-* People couldn't find the back button very fast, and some used the android back button, which closed the app. We have not decided what to do about this yet, but generally we need to make it more obvious.
+* People couldn't find the back button very fast, and some used the android back button, which closed the app. We have replaced the default icon in the action bar with a back arrow, and changed the color to make it more visible.
 
 ### [Link to the ninjamock page] (http://ninjamock.com/s/ibnhic)
 This is the universal User Interface mockup across all features in android.
@@ -37,7 +37,7 @@ Pie chart can be moved around and zoomed, causes graphical errors
 
 Data that uses parsels is not dynamic enough, will need to run through all of these later
 
-Alphabetical sorting doesn't work
+Alphabetical sorting is automatic, will need to change later to add the option of by date due sorting
 
-Bar chart is brittle, names don;t match up with bars.
+Bar chart is brittle, names don't match up with bars. Also will crash if there are no users assigned to a milestone.
 

@@ -26,4 +26,18 @@ This is the universal User Interface mockup across all features in android.
 ###[System Sequence Diagram] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/9f0ced349b9fc3452949c6557e07121f/SystemSequenceDiagram.pdf) <br>
 ###[Preliminary Design] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/0f641db391614999514fc3effab0e9ab/Preliminary_Design.pdf)<br>
 ###[Component Team Meeting Memo] (https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/5422164ad843f720eabc737b/e52f6b05971d8ca3cf593cb353600106/MEMORANDUM-Component.pdf) <br>                                
-###[Coding Standard] (https://trello-attachments.s3.amazonaws.com/52b06ac6863e4912040084f5/543adc7d8081dd633711b259/588b8cf1106f0a5391003121b25f05a5/Coding_Standard.pdf )<br>  
+###[Coding Standard] (https://trello-attachments.s3.amazonaws.com/52b06ac6863e4912040084f5/543adc7d8081dd633711b259/588b8cf1106f0a5391003121b25f05a5/Coding_Standard.pdf )<br>
+
+### Known issues
+This exists as a list of bugs/general issues, we cannot add issues directly to the github without e-mail spamming everybody in the class unnecessarily.
+
+Pie chart will display labels over title, makes them unreadable
+
+Pie chart can be moved around and zoomed, causes graphical errors 
+
+Data that uses parsels is not dynamic enough, will need to run through all of these later
+
+Sort just auto-sorts alphabetically, is not an option(yet)
+
+alphabetical sorting treats upper and lower case differently, i.e Yik Yak comes before iOS 8.
+

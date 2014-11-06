@@ -11,5 +11,6 @@ In this sprint we successfully ported our app from the phone to the tablet.  The
 [iOS Home Page] (iOS)
 
 Android-
+In this sprint we adjusted our application in many ways. Most specifically, we changed our fragment transitions and deleted the excess activities to provide better experience for our users. We wrote specific unit tests and corrected other design flaws. As well, we began integrating the color scheme and default foundation colors into our application.
 
 Web-

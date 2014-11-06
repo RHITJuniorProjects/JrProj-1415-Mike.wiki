@@ -20,6 +20,6 @@ For more details, check out our UI mockup [here](http://ninjamock.com/s/ibnhic)
 ###[API for retrieving lines of code and due dates from database](API)
 
 ## Automated Testing Plan
-* Go to different projects to make sure deadlines are displaying.  Use two different users.
-* Log in to 2 different users and navigate different levels of the project to make sure lines of code are being displayed correctly
+* Go to different projects to make sure deadlines are displaying.
+* Navigate different levels of the project to make sure lines of code are being displayed correctly
 * Make sure multiple users can sort their projects alphabetically

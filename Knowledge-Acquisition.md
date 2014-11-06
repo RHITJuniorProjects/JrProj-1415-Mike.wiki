@@ -10,6 +10,7 @@
 ##Android
 * [Installed Android for eclipse](http://developer.android.com/sdk/installing/installing-adt.html)
 * [Made test app for firebase integration](https://www.firebase.com/docs/android/quickstart.html)
+* [Learned how to use AChartEngine for pie and bar graphs](http://jaxenter.com/effort-free-graphs-on-android-with-achartengine-105649.html)
 
 ##iOS
 * Did [this tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/)

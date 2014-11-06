@@ -39,3 +39,5 @@ Data that uses parsels is not dynamic enough, will need to run through all of th
 
 Alphabetical sorting doesn't work
 
+Bar chart is brittle, names don;t match up with bars.
+

@@ -71,3 +71,5 @@ Re-factor existing code, ingrate UI design, port to iPad.
 [iPhone mock](http://ninjamock.com/s/stmeoy)
 
 [iPad mock](http://ninjamock.com/s/cmrrnk)
+
+[iOS Screenshots](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iPhone-Screenshots)

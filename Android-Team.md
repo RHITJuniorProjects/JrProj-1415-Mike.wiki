@@ -37,7 +37,5 @@ Pie chart can be moved around and zoomed, causes graphical errors
 
 Data that uses parsels is not dynamic enough, will need to run through all of these later
 
-Sort just auto-sorts alphabetically, is not an option(yet)
-
-alphabetical sorting treats upper and lower case differently, i.e Yik Yak comes before iOS 8.
+Alphabetical sorting doesn't work
 

@@ -19,4 +19,4 @@ In this sprint we adjusted our application in many ways. Most specifically, we c
 
 
 Web-
-In this sprint we added a homepage and fixed many bugs having to do with modifying parts of the database.
+In this sprint we added a homepage and fixed many bugs having to do with modifying parts of the database. We also cleaned up the Members page. We cleaned the user flow through the site, so it would seem more fluid to navigate.

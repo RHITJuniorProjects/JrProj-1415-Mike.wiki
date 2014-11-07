@@ -1,7 +1,7 @@
 # iOS bug report -- Sprint 4
 ### Donnie Waters - watersdr@rose-hulman.edu
 
-#### Everything done using the user: “test2@test.com” Password: “test”
+#### Everything done using the user: “test2@test.com”
 
 _Clicking on project causes app to crash_
 * this may be an issue with platform working on the firebase currently

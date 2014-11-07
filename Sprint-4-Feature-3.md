@@ -19,3 +19,4 @@ In this sprint we adjusted our application in many ways. Most specifically, we c
 
 
 Web-
+In this sprint we added a homepage and fixed many bugs having to do with modifying parts of the database.

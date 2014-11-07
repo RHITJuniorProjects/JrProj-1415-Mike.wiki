@@ -19,4 +19,6 @@ Instead of manually adding hook files, the initializer pulls them from the Inter
 
  [Detailed Initializer Specifications](Henry Initialization Executable)
 
+# Testing Plan
+
 Page maintained by [Platform Team](Platform).

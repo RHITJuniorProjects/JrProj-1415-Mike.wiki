@@ -41,3 +41,4 @@ Alphabetical sorting is automatic, will need to change later to add the option o
 
 Bar chart is brittle, names don't match up with bars. Also will crash if there are no users assigned to a milestone.
 
+Back icon in the actionbar stays even when in the projects page, when there is nothing to go back to. Not sure if this is even fixable.

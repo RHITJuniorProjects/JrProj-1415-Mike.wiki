@@ -21,4 +21,8 @@ Instead of manually adding hook files, the initializer pulls them from the Inter
 
 # Testing Plan
 
+The metrics test plan includes two levels.
+1. Test the metric server specifically for accuracy in calculations.  Start with a base skeleton JSON file, then patch that to the root so it makes a firebase that is predictable each time.  Then, add various projects and tasks directly using the util procedures, and test to make sure the correct metric values are showing up in all the correct places.  
+2. From this same framework, we can get a more holistic system test, including the commit hook, by simulating a user commit from the command line rather than just injecting data into firebase manually.  To this end, we would have a script that automatically generates commits with known values through the command line interface, to be sure that these are being stored in the correct format and are being figured into the metrics correctly.  
+
 Page maintained by [Platform Team](Platform).

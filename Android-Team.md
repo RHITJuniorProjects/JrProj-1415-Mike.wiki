@@ -32,10 +32,18 @@ This is the User Interface mockup across all features in android.
 ### Known issues
 This exists as a list of bugs/general issues, we cannot add issues directly to the github without e-mail spamming everybody in the class unnecessarily.
 
+#### quick fixes
+
 Pie chart will display labels over title, makes them unreadable
 
 Pie chart can be moved around and zoomed, causes graphical errors 
 
-Data that uses parsels is not dynamic enough, will need to run through all of these later
-
 Bar chart is brittle, names don't match up with bars. Also will crash if there are no users assigned to a milestone.
+
+####long term issues
+
+Data that uses parsels is not dynamic enough, will need to run through all of these later, convert to callbacks.
+
+Newest version of firebase breaks our code, will have to find out why and fix it.
+
+Currently there is no zoom/scrolling, anything off the screen is unreachable.

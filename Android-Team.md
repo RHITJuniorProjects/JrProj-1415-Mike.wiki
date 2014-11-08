@@ -34,10 +34,6 @@ This exists as a list of bugs/general issues, we cannot add issues directly to t
 
 #### quick fixes
 
-Pie chart will display labels over title, makes them unreadable
-
-Pie chart can be moved around and zoomed, causes graphical errors 
-
 Bar chart is brittle, names don't match up with bars. Also will crash if there are no users assigned to a milestone.
 
 ####long term issues
@@ -47,3 +43,5 @@ Data that uses parsels is not dynamic enough, will need to run through all of th
 Newest version of firebase breaks our code, will have to find out why and fix it.
 
 Currently there is no zoom/scrolling, anything off the screen is unreachable.
+
+Currently there is no chart for lines of code total under projects. Waiting on platform decision on how we should calculate those values.

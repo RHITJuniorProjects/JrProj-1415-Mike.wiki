@@ -12,10 +12,11 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 Generally went pretty well. Will link report when ready.
 A couple of changes are clearly necessary.
 * People were confused by the lack of labels. From now on, any data pulled from firebase will be labeled.
-* People couldn't find the back button very fast, and some used the android back button, which closed the app. We have replaced the default icon in the action bar with a back arrow, and changed the color to make it more visible.
+* People couldn't find the back button very fast, and some used the android back button, which closed the app. The new color scheme highlights the back button(contrasts).
+Note: originally we planned to place a back arrow over the android logo, however the function necessary was only compatible with 4.3 and up, so the idea was scrapped.
 
 ### [Link to the ninjamock page] (http://ninjamock.com/s/ibnhic)
-This is the universal User Interface mockup across all features in android.
+This is the User Interface mockup across all features in android.
 
 ###[Screen Shot 1] (https://trello-attachments.s3.amazonaws.com/545a68b28dd60a4b802ed836/800x1280/b667207be296777def0ad13014661d9f/Screenshot_2014-11-05-12-55-35.png)<br> 
 ###[Screen Shot 2] (https://trello-attachments.s3.amazonaws.com/545a68b28dd60a4b802ed836/800x1280/eb12f543f36556c20f37cf1bab1c5a19/Screenshot_2014-11-05-12-56-10.png)<br>

@@ -15,6 +15,12 @@ For more details, check out our UI mockup [here](http://ninjamock.com/s/ibnhic)
 ![iOS sorting capabilities](https://trello-attachments.s3.amazonaws.com/54221530bd5b63904a5ba915/750x1334/3935928d3ff6f1baad858dabf4c93fa8/iOS_Simulator_Screen_Shot_Nov_4%2C_2014%2C_11.18.11_PM.png)
 
 ## Platform
+The mock data in the database was updated to reflect the correct format of lines of code and due date at each level of a project. The API was updated to reflect the proper schema for each of these. The Git Hook was updated to collect both added lines of code and removed lines of code from the developer's Git status.
+
+The Trello card detailing the work the user stories is here: [Trello]()
+
+The relevant Wiki pages to this feature are here:
+
 ###[Collecting lines of code from git commit](Git Commit Message Hook)
 
 ###[API for retrieving lines of code and due dates from database](API)

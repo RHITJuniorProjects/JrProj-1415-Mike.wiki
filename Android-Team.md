@@ -34,7 +34,7 @@ This exists as a list of bugs/general issues, we cannot add issues directly to t
 
 #### quick fixes
 
-Bar chart is brittle, names don't match up with bars. Also will crash if there are no users assigned to a milestone.
+Bar chart is semi-brittle, names don't match up with bars.
 
 ####long term issues
 

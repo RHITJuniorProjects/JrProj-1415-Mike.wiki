@@ -17,7 +17,7 @@ For more details, check out our UI mockup [here](http://ninjamock.com/s/ibnhic)
 ## Platform
 The mock data in the database was updated to reflect the correct format of lines of code and due date at each level of a project. The API was updated to reflect the proper schema for each of these. The Git Hook was updated to collect both added lines of code and removed lines of code from the developer's Git status.
 
-The Trello card detailing the work the user stories is here: [Trello]()
+The Trellos card detailing the work the user stories are here: [Trello](https://trello.com/c/k0ap66iv/168-3-f2-as-a-user-i-want-both-added-lines-of-code-and-removed-lines-of-code-to-be-extracted-from-my-local-repository-and-sent-to-he) [Trello](https://trello.com/c/ZEc1uG9B/110-2-f2-user-story-4-1-3-as-a-user-i-want-to-see-the-time-deadline-of-the-project)
 
 The relevant Wiki pages to this feature are here:
 

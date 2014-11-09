@@ -13,8 +13,8 @@ Calculations Handled by the Metric Server
 # Henry Initializer
 Instead of manually adding hook files, the initializer pulls them from the Internet and puts them in the right locations
 * The initializer supports the help command [Trello](https://trello.com/c/qips4Ltd/169-5-f4-as-a-user-i-want-to-be-able-to-sync-existing-repositories-to-henry-with-an-easy-to-use-command-line-tool)
-* The initializer supports the version command [Trello](https://trello.com/c/qips4Ltd/169-5-f4-as-a-user-i-want-to-be-able-to-sync-existing-repositories-to-henry-with-an-easy-to-use-command-line-tool)
-* The initializer supports the init command [Trello](https://trello.com/c/qips4Ltd/169-5-f4-as-a-user-i-want-to-be-able-to-sync-existing-repositories-to-henry-with-an-easy-to-use-command-line-tool)
+* The initializer supports the version command [Trello](https://trello.com/c/qips4Ltd/169-5-f4-as-a-user-i-want-to-be-able-to-sync-existing-repositories-to-henry-with-an-easy-to-use-command-line-tool) (same as above)
+* The initializer supports the init command [Trello](https://trello.com/c/qips4Ltd/169-5-f4-as-a-user-i-want-to-be-able-to-sync-existing-repositories-to-henry-with-an-easy-to-use-command-line-tool) (same as above)
 * The initializer fails gracefully on exception [Trello](https://trello.com/c/xcdaAjO9/170-3-f4-as-a-user-i-want-the-henry-command-line-tool-to-fail-gracefully-with-helpful-error-messages-when-i-mess-up)
 * The initializer defaults to the previously submitted Milestone, Project or Status if one of these fields is ommitted [Trello](https://trello.com/c/snQaVclm/171-3-f4-as-a-user-i-want-henry-to-remember-and-default-to-the-last-project-that-i-committed-to-so-that-i-don-t-have-to-enter-it-eve)
 

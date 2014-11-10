@@ -6,11 +6,11 @@
 3 Story Points - [Trello Card] (https://trello.com/c/tMlqQSdZ/139-3-f1-user-story-8-1-7-as-a-project-manager-i-need-to-be-able-to-create-milestones)     
 ###Statuses
 
-**Platform:** Finished     
+**Platform:** (someone from team please give a status)    
 **Android:** Finished     
-**iOS:** Finished     
-**Web:** Finished     
-**QA:** Finished 
+**iOS:** (someone from team please give a status)      
+**Web:**(someone from team please give a status)      
+**QA:** (someone from team please give a status)   
 
 Project Activity Diagram
 <a href="http://tinypic.com?ref=2vinref" target="_blank"><img src="http://i61.tinypic.com/2vinref.jpg" border="0" alt="Image and video hosting by TinyPic"></a>

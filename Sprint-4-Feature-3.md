@@ -1,9 +1,9 @@
 ###Assigned features
 
 **Combining and improving UI designs**     
-5 Story Points - [Trello Card] (https://trello.com/c/bfEPcDvJ/97-2-f4-user-story-1-1-1-as-a-developer-or-team-manager-logging-in-for-the-first-time-i-want-a-prompt-to-log-in)     
+5 Story Points - [Trello Card] (https://trello.com/c/wTU5lH2W/162-5-f3-integration-combining-and-enhancing-ui-designs)     
 **General code re-factoring + improvements**      
-5 Story Points - [Trello Card] (https://trello.com/c/ogdwYPRX/153-2-f5-user-story-1-1-2-as-a-new-user-i-want-my-credentials-to-be-saved-after-i-log-in-the-first-time)     
+5 Story Points - [Trello Card] (https://trello.com/c/MN6vxVHZ/164-5-f3-refactor-existing-code)     
 ###Statuses
 
 **Platform:** (someone from team please give a status)     

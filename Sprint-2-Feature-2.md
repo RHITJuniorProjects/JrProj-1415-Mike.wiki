@@ -1,6 +1,16 @@
-## Status: _Doing_
+###[Trello Card](https://trello.com/c/9IyqBlmj/109-5-f2-user-story-4-1-2-as-a-user-i-want-to-be-able-to-see-a-list-of-milestones-sprints-for-my-project-team)
 
-[Trello](https://trello.com/c/9IyqBlmj)
+###Statuses
+
+Platform: Finished
+
+Android: Finished
+
+iOS: Finished
+
+Web: Finished
+
+QA:Finished
 
 ## Details
 

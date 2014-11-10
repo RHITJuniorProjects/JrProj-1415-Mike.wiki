@@ -1,14 +1,24 @@
-Sprint 3 Feature 2
+###Assigned features
+
+**F8 = view milestone status as a developer**     
+3 Story Points - [Trello Card] (https://trello.com/c/ahhhl69N/113-3-f8-user-story-4-2-3-as-a-developer-i-want-to-be-able-to-see-the-status-of-milestones-in-the-project)     
+**F9 = view project status as a project manager**      
+8 Story Points - [Trello Card] (https://trello.com/c/H5BdR2IB/123-8-f9-user-story-5-1-7-as-a-project-manager-i-need-to-see-a-summary-of-the-progress-of-the-project)     
+**F10 = Update the status on a feature as a developer**   
+3 Story Points - [Trello Card] (https://trello.com/c/5W5DxGo5/130-3-f10-user-story-7-1-1-as-a-developer-i-want-to-be-able-to-update-the-status-on-a-feature)     
+**F11 = update the status on a feature as a project manager**   
+2 Story Points - [Trello Card] (https://trello.com/c/YvHdfw63/132-2-f11-user-story-7-2-2-as-a-project-manager-i-want-to-be-able-to-update-the-status-on-a-feature)
+###Statuses
+
+**Platform:** Finished     
+**Android:** Finished     
+**iOS:** Finished     
+**Web:** Finished     
+**QA:** Finished 
 
 ### User Stories
 
-####(3) F8 - User Story 4-2-3 As a developer, I want to be able to see the status of milestones in the project.
 
-####(8) F9 - User Story 5-1-7 As a project manager, I need to see a summary of the progress of the project
-
-####(8) F9 - User Story 5-1-7 As a project manager, I need to see a summary of the progress of the project
-
-####(2) F11 - User Story 7-2-2 As a Project Manager, I want to be able to update the status on a feature.
 
 ### Mock-ups
 1. Web Mock-ups

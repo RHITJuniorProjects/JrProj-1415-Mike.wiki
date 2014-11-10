@@ -1,6 +1,16 @@
-**Status:** _Done_
+###[Trello Card](https://trello.com/c/RT8bPMFg/112-5-f3-user-story-4-2-2-as-a-user-i-want-to-be-able-to-see-a-list-of-tasks-for-my-sprint)
 
-[Trello](https://trello.com/c/RT8bPMFg/112-3-f3-user-story-4-2-2-as-a-user-i-want-to-be-able-to-see-a-list-of-tasks-for-my-sprint)
+###Statuses
+
+Platform: Finished
+
+Android: Finished
+
+iOS: Finished
+
+Web: Finished
+
+QA:Finished
 
 ### Details
 * [Feature Mock](http://ninjamock.com/s/ffulfv)

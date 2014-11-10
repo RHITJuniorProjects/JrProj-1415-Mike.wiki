@@ -1,5 +1,20 @@
-Henry Sprint 4 Feature 2
+###Assigned features
 
+**Displaying the deadline of projects**     
+2 Story Points - [Trello Card] (https://trello.com/c/ZEc1uG9B/110-2-f2-user-story-4-1-3-as-a-user-i-want-to-see-the-time-deadline-of-the-project)     
+**Sort projects alphabetically**      
+2 Story Points - [Trello Card] (https://trello.com/c/lhtEfFTu/103-2-f2-user-story-2-2-3-as-a-user-i-want-to-be-able-to-sort-my-project-teams-alphabetically)     
+**Viewing various lines of code(added and total, compared to others) charts**   
+3 Story Points - [Trello Card] (https://trello.com/c/5g3jnFls/111-3-f2-user-story-4-2-1-as-a-user-i-want-to-be-able-to-see-my-total-lines-of-code-for-a-milestone)     
+**Pulling lines of code added and deleted from git**   
+3 Story Points - [Trello Card] (https://trello.com/c/k0ap66iv/168-3-f2-as-a-user-i-want-both-added-lines-of-code-and-removed-lines-of-code-to-be-extracted-from-my-local-repository-and-sent-to-he)
+###Statuses
+
+**Platform:** (someone from team please give a status)     
+**Android:** Almost finished, some last minute bar chart label issues     
+**iOS:** (someone from team please give a status)     
+**Web:** (someone from team please give a status)     
+**QA:** (someone from team please give a status) 
 ##Overview
 The goal of this feature is to get the metrics to display on the milestones and projects. The main metric in focus is the lines of code. The next goal is sorting capabilities and the ability to sort projects by name and due date. The final goal is to get due dates to display for projects and milestones.
 

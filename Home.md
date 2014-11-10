@@ -28,12 +28,12 @@ This team is responsible for the front-end website. The website is for viewing p
 
 ### [iOS](iOS)
 This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.
-* Mason Schneider - schneimd@
-* Kevin Trizna - triznajk@
+* (Team Lead) Mason Schneider - schneimd@
+* (Team Manager) Kevin Trizna - triznajk@
 * Sam Browder - browdess@
-* Andrew Yuk - yukaj@
-* Tyler Duffy - duffytj@
-* Carter Grove - grovecj@
+* (Lead Developer) Andrew Yuk - yukaj@
+* (Scrum Captain) Tyler Duffy - duffytj@
+* (VP of Client Interactions)Carter Grove - grovecj@
 
 ### [Android](Android Team)
 This team is responsible for the Android application. This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.

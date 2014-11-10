@@ -1,5 +1,18 @@
-Re-factor existing code, ingrate UI design, port to iPad (iOS only). 
+###Assigned features
 
+**Combining and improving UI designs**     
+5 Story Points - [Trello Card] (https://trello.com/c/bfEPcDvJ/97-2-f4-user-story-1-1-1-as-a-developer-or-team-manager-logging-in-for-the-first-time-i-want-a-prompt-to-log-in)     
+**General code re-factoring + improvements**      
+5 Story Points - [Trello Card] (https://trello.com/c/ogdwYPRX/153-2-f5-user-story-1-1-2-as-a-new-user-i-want-my-credentials-to-be-saved-after-i-log-in-the-first-time)     
+###Statuses
+
+**Platform:** (someone from team please give a status)     
+**Android:** Finished     
+**iOS:** (someone from team please give a status)     
+**Web:** (someone from team please give a status)     
+**QA:** (someone from team please give a status)
+
+ 
 iOS-
 
 In this sprint we successfully ported our app from the phone to the tablet.  There is more formatting to be done but for the most part it is complete.  We have re-examined our and done re-factoring.  We have met with other component teams and decided on a color scheme, default foundation colors.

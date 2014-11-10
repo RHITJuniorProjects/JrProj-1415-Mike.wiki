@@ -1,3 +1,5 @@
+###Assigned features
+
 ####F4 = prompt for login - [Trello Card] (https://trello.com/c/bfEPcDvJ/97-2-f4-user-story-1-1-1-as-a-developer-or-team-manager-logging-in-for-the-first-time-i-want-a-prompt-to-log-in)
 ####F5 = saving credentials - [Trello Card] (https://trello.com/c/ogdwYPRX/153-2-f5-user-story-1-1-2-as-a-new-user-i-want-my-credentials-to-be-saved-after-i-log-in-the-first-time)
 ####F6 = auto-login - [Trello Card] (https://trello.com/c/Z6GKLaTK/154-2-f6-user-story-1-2-1-as-a-developer-or-team-manager-logging-in-i-want-to-be-logged-in-automatically-when-i-start-up-the-app)

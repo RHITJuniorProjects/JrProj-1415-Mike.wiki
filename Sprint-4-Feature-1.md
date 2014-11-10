@@ -11,6 +11,7 @@
 **iOS:** Finished     
 **Web:** Finished     
 **QA:** Finished 
+
 Project Activity Diagram
 <a href="http://tinypic.com?ref=2vinref" target="_blank"><img src="http://i61.tinypic.com/2vinref.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 Milestone Activity Diagram

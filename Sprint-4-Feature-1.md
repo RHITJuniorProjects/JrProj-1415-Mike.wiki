@@ -1,4 +1,16 @@
-## Adding projects, milestones, and tasks
+###Assigned features
+
+**Create a project as a project manager**     
+3 Story Points - [Trello Card] (https://trello.com/c/XWB018JR/137-3-f1-user-story-8-1-5-as-a-project-manager-i-want-to-be-able-to-make-a-new-project)     
+**Create a milestone as a project manager**      
+3 Story Points - [Trello Card] (https://trello.com/c/tMlqQSdZ/139-3-f1-user-story-8-1-7-as-a-project-manager-i-need-to-be-able-to-create-milestones)     
+###Statuses
+
+**Platform:** Finished     
+**Android:** Finished     
+**iOS:** Finished     
+**Web:** Finished     
+**QA:** Finished 
 Project Activity Diagram
 <a href="http://tinypic.com?ref=2vinref" target="_blank"><img src="http://i61.tinypic.com/2vinref.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 Milestone Activity Diagram

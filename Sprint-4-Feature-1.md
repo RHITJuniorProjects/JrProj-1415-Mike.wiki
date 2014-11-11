@@ -18,11 +18,11 @@ Milestone Activity Diagram
 <a href="http://tinypic.com?ref=95u8ns" target="_blank"><img src="http://i61.tinypic.com/95u8ns.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ## Required data
-Projects - project name, description, members (with ID pairing lead info)
+Projects - project name, due date, description, members (with ID pairing lead info)
 
-Milestones - milestone name, description
+Milestones - milestone name, due date, description
 
-Tasks - task name, description, category, original hour estimate
+Tasks - task name, description, due date, category, original hour estimate
 
 ## Mocks
 [iOS](http://ninjamock.com/s/edfrbb)

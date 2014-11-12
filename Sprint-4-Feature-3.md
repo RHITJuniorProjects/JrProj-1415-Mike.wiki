@@ -8,7 +8,7 @@
 
 **Platform:** (someone from team please give a status)     
 **Android:** Finished     
-**iOS:** (someone from team please give a status)     
+**iOS:** Did a lot of re-factoring but did not get to visual improvements    
 **Web:** (someone from team please give a status)     
 **QA:** (someone from team please give a status)
 

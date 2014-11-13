@@ -12,7 +12,7 @@
 
 **Platform:** (someone from team please give a status)     
 **Android:** Almost finished, some last minute bar chart label issues     
-**iOS:** (someone from team please give a status)     
+**iOS:** Sorting is complete, pie charts are complete, viewing due dates is complete. All done!    
 **Web:** (someone from team please give a status)     
 **QA:** (someone from team please give a status) 
 ##Overview

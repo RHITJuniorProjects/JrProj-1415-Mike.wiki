@@ -8,7 +8,7 @@
 
 **Platform:** (someone from team please give a status)    
 **Android:** Finished     
-**iOS:** (someone from team please give a status)      
+**iOS:** Finished      
 **Web:**(someone from team please give a status)      
 **QA:** (someone from team please give a status)   
 

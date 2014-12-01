@@ -38,7 +38,7 @@ Create Henry initializer shell executable
 
 # Winter Term
 
-## [Sprint 5 - Feature 1](Sprint_5_Feature_1)
+## [Sprint 5 - Feature 1](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-1)
 [Trello](https://trello.com/c/wSe0GseH/114-2-user-story-4-2-4-as-a-developer-i-want-my-tasks-that-need-to-be-completed-for-this-milestone-to-be-flagged)
 ###[Link to code]()
 ## [Sprint 5 - Feature 2](Sprint_5_Feature_2)

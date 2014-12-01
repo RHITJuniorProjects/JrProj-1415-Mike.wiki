@@ -33,3 +33,13 @@ Re-Factoring existing code, integrating UI design, port to iPad (iOS only)
 Improve the Metrics Server
 
 Create Henry initializer shell executable
+
+
+
+# Winter Term
+
+## [Sprint 5 - Feature 1](https://trello.com/c/wSe0GseH/114-2-user-story-4-2-4-as-a-developer-i-want-my-tasks-that-need-to-be-completed-for-this-milestone-to-be-flagged)
+###[Link to code]()
+## [Sprint 5 - Feature 2](https://trello.com/c/LEFY9f35/117-8-user-story-5-1-1-velocity-burn-down-chart)
+###[Link to code]()
+

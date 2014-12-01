@@ -38,8 +38,16 @@ Create Henry initializer shell executable
 
 # Winter Term
 
-## [Sprint 5 - Feature 1](https://trello.com/c/wSe0GseH/114-2-user-story-4-2-4-as-a-developer-i-want-my-tasks-that-need-to-be-completed-for-this-milestone-to-be-flagged)
+## [Sprint 5 - Feature 1](Sprint_5_Feature_1)
+[Trello](https://trello.com/c/wSe0GseH/114-2-user-story-4-2-4-as-a-developer-i-want-my-tasks-that-need-to-be-completed-for-this-milestone-to-be-flagged)
 ###[Link to code]()
-## [Sprint 5 - Feature 2](https://trello.com/c/LEFY9f35/117-8-user-story-5-1-1-velocity-burn-down-chart)
+## [Sprint 5 - Feature 2](Sprint_5_Feature_2)
+[Trello](https://trello.com/c/LEFY9f35/117-8-user-story-5-1-1-velocity-burn-down-chart)
 ###[Link to code]()
+
+## [Sprint 5 - Feature 3](Sprint_5_Feature_3)
+[Trello Card](https://trello.com/c/5OLa7P4a/122-8-sprint-5-feature-3-as-a-project-manager-i-expect-to-be-able-to-see-everyone-s-progress-and-individual-metrics)
+
+## [Sprint 5 - Feature 4](Sprint_5_Feature_3)
+[Trello Card](https://trello.com/c/uHqEzZ4I/167-2-sprint-5-feature-4-as-a-user-i-want-to-be-able-to-specify-custom-categories-for-tasks)
 

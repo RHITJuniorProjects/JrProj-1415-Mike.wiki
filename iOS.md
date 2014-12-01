@@ -74,3 +74,9 @@ Re-factor existing code, ingrate UI design, port to iPad.
 [iPad mock](http://ninjamock.com/s/cmrrnk)
 
 [iOS Screenshots](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iPhone-Screenshots)
+
+## Winter Features
+
+### [Sprint 5 Feature 3](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint_5_Feature_3)
+
+### [Sprint 5 Feature 4](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint_5_Feature_4)

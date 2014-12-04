@@ -3,6 +3,7 @@
 * [Zach Hull](mailto:hullzr@rose-hulman.edu)
 * [Asher Morgan](mailto:morganac@rose-hulman.edu)
 * [William Mader](mailto:maderwc@rose-hulman.edu)
+* [Cort Pugh](mailto:pughck@rose-hulman.edu)
 
 ## Code Review Checklist
 #### Structure

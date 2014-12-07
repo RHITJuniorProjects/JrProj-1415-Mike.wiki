@@ -5,4 +5,4 @@
 [Mock-up](http://ninjamock.com/s/juqqqy)
 
 ## Web
-[Mock Up - Web](http://ninjamock.com/s/ytcgox)
+[Mock Up](http://ninjamock.com/s/ytcgox)

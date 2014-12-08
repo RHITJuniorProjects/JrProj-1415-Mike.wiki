@@ -1,6 +1,20 @@
-This feature is to flag tasks that are assigned to a user within the current milestone.
+# Task Flagging
+## Description
+A task that is assigned to the current logged in user and is for the milestone for which the task list is being viewed, should be flagged in some way to indicate to the user that this task needs to be completed.
 
-The icon we will use to flag the task is [this](https://github.com/opoloo/androidicons/blob/master/assets/red_light/hdpi/ic_action_flag.png).
+Optionally, some sort of different mark should be used to indicate that a task that meets the above criteria has been completed.
+
+Collectively, the UI teams decided that the following symbols will be used. 
+### Incomplete Task
+![Incomplete Task](https://github.com/opoloo/androidicons/blob/master/assets/red_light/hdpi/ic_action_flag.png)
+
+### Complete Task
+![Completed Task](https://github.com/opoloo/androidicons/blob/master/assets/green_light/hdpi/ic_action_achievement.png)
+
+Both of these images are open source and distributed under a [Creative Commons Atrribute-ShareAlike License.](http://creativecommons.org/licenses/by-sa/4.0/).
+These images come from a set called "Android Developer Icons" and created by [Opoloo](http://www.opoloo.com/).
+These images are copyright Opoloo. They can be found [here.](https://github.com/opoloo/androidicons)
+
 
 [Web Mock](http://ninjamock.com/s/ytcgox)
 

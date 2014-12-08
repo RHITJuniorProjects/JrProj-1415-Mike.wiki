@@ -51,5 +51,11 @@ Create Henry initializer shell executable
 ## [Sprint 5 - Feature 4](Sprint_5_Feature_4)
 [Trello Card](https://trello.com/c/uHqEzZ4I/167-2-sprint-5-feature-4-as-a-user-i-want-to-be-able-to-specify-custom-categories-for-tasks)
 
+## [Sprint 5 - Feature 5](Sprint_5_Feature_5)
+[Trello Card](https://trello.com/c/F1opG3XV/173-2-sprint-5-feature-5-as-a-user-i-want-to-easily-view-all-of-the-members-for-my-project)
+
+## [Sprint 5 - Feature 6](Sprint_5_Feature_6)
+[Trello Card](https://trello.com/c/MDhBNAaE/176-5-sprint-5-feature-6-as-a-user-i-want-to-view-profile-pages-of-other-members-to-view-what-teams-they-are-on)
+
 ## [Sprint 5 - Platform Features](Sprint 5 Platform Features)
 

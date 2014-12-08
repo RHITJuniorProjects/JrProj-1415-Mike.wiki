@@ -19,7 +19,7 @@ Note: originally we planned to place a back arrow over the android logo, however
 This is the User Interface mockup across all features in android.
 #### [Sprint 5 feature 3 ninjamock](http://ninjamock.com/s/rxjens)
 #### [Sprint 5 feature 1 ninjamock](http://ninjamock.com/s/nczomk)
-#### [Sprint 5 feature 2 ninjamock](http://ninjamock.com/s/nczomk)
+#### [Sprint 5 feature 2 ninjamock](http://ninjamock.com/s/qtudix)
 
 ###[Screen Shot 1] (https://trello-attachments.s3.amazonaws.com/545a68b28dd60a4b802ed836/800x1280/b667207be296777def0ad13014661d9f/Screenshot_2014-11-05-12-55-35.png)<br> 
 ###[Screen Shot 2] (https://trello-attachments.s3.amazonaws.com/545a68b28dd60a4b802ed836/800x1280/eb12f543f36556c20f37cf1bab1c5a19/Screenshot_2014-11-05-12-56-10.png)<br>

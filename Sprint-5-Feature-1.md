@@ -8,3 +8,11 @@ The website will have a link to "My Tasks" on the "My Projects" page to make it 
 ### Android
 
 [Mock-up](http://ninjamock.com/s/nczomk)
+
+### Automated Testing Plan
+
+* Sign in as a user that has tasks assigned
+* Make sure that all of the assigned tasks are being displayed in the correct location
+* Assign a new task to that user
+* Make sure the new task shows up where it is supposed to
+* Repeat process with a new user starting with no tasks assigned

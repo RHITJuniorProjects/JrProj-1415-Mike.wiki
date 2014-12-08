@@ -45,11 +45,12 @@ This team is responsible for the Android application. This team is responsible f
 * Austin Willis - willisaj@
 
 ### [QA](QA Team)
-This team is responsible for making sure that every aspect of Henry is thoroughly tested and proper. This can include unit tests, automated testing scripts, reviewing code for good practices, etc.
+This team is responsible for making sure that every aspect of Henry is thoroughly tested and proper. This can include automated testing scripts, reviewing code for good practices, automating unit tests, etc.
 * Donnie Waters - watersdr@
 * Zach Hull - hullzr@
 * Bill Mader - maderwc@
 * Asher Morgan - morganac@
+* Cort Pugh - pughck@
 
 ## Contents of Wiki
 [System Architecture](System Architecture)

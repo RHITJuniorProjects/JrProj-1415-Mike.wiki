@@ -5,4 +5,4 @@ The website will have a link to "My Tasks" on the "My Projects" page to make it 
 
 ### Android
 
-[Mock-up](http://ninjamock.com/s/juqqqy)
+[Mock-up](http://ninjamock.com/s/nczomk)

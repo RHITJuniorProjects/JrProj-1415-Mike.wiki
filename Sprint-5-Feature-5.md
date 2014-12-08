@@ -3,3 +3,8 @@ As a user, I want to easily view all of the members for my project.
 ##Web
 
 [Mockup](http://ninjamock.com/s/ytcgox) (pages 2 and 3)
+
+## Automated Testing Plan
+* Sign into a user on a project w/ multiple members
+* Navigate to project detail page
+* Find list of project members and make sure they are displayed correctly

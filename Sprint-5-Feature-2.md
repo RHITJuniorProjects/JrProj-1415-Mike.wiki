@@ -2,6 +2,8 @@ This feature is to flag tasks that are assigned to a user within the current mil
 
 The icon we will use to flag the task is [this](https://github.com/opoloo/androidicons/blob/master/assets/red_light/hdpi/ic_action_flag.png).
 
+[Web Mock](http://ninjamock.com/s/ytcgox)
+
 ### Automated Testing Plan
 * Sign in to a user who has tasks assigned to them
 * Navigate to a Milestone that has tasks which the user is assigned to

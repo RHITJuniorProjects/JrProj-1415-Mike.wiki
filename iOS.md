@@ -1,6 +1,6 @@
 ## Members
 * Mason Schneider - schneimd@
-* Kevin Trizna - triznajk@
+* Kevin Trizna - triznakj@
 * Sam Browder - browdess@
 * Andrew Yuk - yukaj@
 * Tyler Duffy - duffytj@

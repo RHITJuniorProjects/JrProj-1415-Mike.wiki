@@ -1,7 +1,10 @@
 As a user, I want to view profile pages of other members to see what teams they are on.
+
+NOTE: As of the client meeting on 12/8/14, this feature has been temporarily suspended. In lieu of viewing profile pages, there will instead be a link to e-mail a member on the project team. 
+
 ##iOS
 
-Mockup coming soon!
+[Mockup](http://ninjamock.com/s/dfthev)
 
 ##Android
 

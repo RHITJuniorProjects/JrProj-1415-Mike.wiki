@@ -3,6 +3,7 @@
 ## iOS
 
 **Status:** Complete
+
 We pull from the list of categories within the project and display them as options in the task detail.
 
 ## Web

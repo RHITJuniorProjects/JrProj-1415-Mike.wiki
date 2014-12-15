@@ -2,7 +2,9 @@
 
 ## iOS
 
+**Status:** Complete
 [Mock-up](http://ninjamock.com/s/juqqqy)
+Members of a project are seen in a table in the project detail area.
 
 ## Android
 

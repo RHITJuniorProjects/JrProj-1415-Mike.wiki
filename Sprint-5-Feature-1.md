@@ -12,6 +12,7 @@ The website will have a link to "My Tasks" on the "My Projects" page to make it 
 ## iOS
 The app will have a button on the homepage to direct users to a list of all tasks assigned to them.
 Flags for completion are implemented on all tasks page and normal tasks page. 
+
 [Mock-up](http://ninjamock.com/s/stmeoy)
 
 ### Automated Testing Plan

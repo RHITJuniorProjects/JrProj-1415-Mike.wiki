@@ -41,9 +41,4 @@ Bar chart is semi-brittle, names don't match up with bars.
 
 ####long term issues
 
-Data that uses parsels is not dynamic enough, will need to run through all of these later, convert to callbacks.
-*Update, almost all data is now using callbacks.
-
-Currently there is no zoom/scrolling, anything off the screen is unreachable.
-
 Currently there is no chart for lines of code total under projects. Waiting on platform decision on how we should calculate those values.

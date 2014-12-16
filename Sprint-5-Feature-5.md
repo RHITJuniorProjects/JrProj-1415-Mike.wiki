@@ -8,6 +8,8 @@ As a user, I want to easily view all of the members for my project.
 
 [Mockup](http://ninjamock.com/s/ibnhic)
 
+Status: Completed, with the additional ability to e-mail users directly.
+
 ##Web
 
 [Mockup](http://ninjamock.com/s/ytcgox) (pages 2 and 3)

@@ -83,3 +83,5 @@ Re-factor existing code, ingrate UI design, port to iPad.
 ### [Sprint 5 Feature 4](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint_5_Feature_4)
 ### [Sprint 5 Feature 5](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-5)
 ### [Sprint 5 Feature 6](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-6)
+
+### [Sprint 6 Hamburger](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Hamburger-Feature)

@@ -21,9 +21,6 @@ These images are copyright Opoloo. They can be found [here.](https://github.com/
 [Android Mock](http://ninjamock.com/s/qtudix)
 
 ### Automated Testing Plan
-* Sign in to a user who has tasks assigned to them
-* Navigate to a Milestone that has tasks which the user is assigned to
-* Make sure all tasks assigned to the user are flagged
-* Make sure all tasks the user isn't assigned to are not flagged
-* Assign the user to a new task
-* Make sure that new task is assigned to the user
+* Sign in to a user who has tasks that are completed and not completed
+* Make sure task that is completed has correct flag
+* Make sure task that isn't completed has correct flag

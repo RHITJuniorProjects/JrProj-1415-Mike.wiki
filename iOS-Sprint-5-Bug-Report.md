@@ -1,0 +1,1 @@
+[Link to PDF in Documents Folder](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/QA/Bug%20Reports/Sprint%205/iOS%20Sprint%205%20Bug%20Report.pdf)

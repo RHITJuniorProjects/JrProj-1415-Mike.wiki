@@ -31,3 +31,6 @@ This page serves as a reference to find information on components of the Henry S
 
 ### Sprint 4 Feature 4
 * [Metric Calculation Sever continued] (Sprint-4-Feature-4)
+
+### Sprint 5 Features
+*[https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint%205%20Platform%20Features]

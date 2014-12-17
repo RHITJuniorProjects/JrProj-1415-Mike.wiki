@@ -7,6 +7,8 @@
 We pull from the list of categories within the project and display them as options in the task detail.
 
 ## Web
+**Status:** Complete
+
 [Mock Up](http://ninjamock.com/s/vytqya)
 
 ## Automated Testing Plan

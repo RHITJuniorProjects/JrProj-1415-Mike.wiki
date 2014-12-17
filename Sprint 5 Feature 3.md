@@ -12,6 +12,7 @@ Members of a project are seen in a table in the project detail area.
 [Mock-up](http://ninjamock.com/s/rxjens)
 
 ## Web
+**Status:** Complete
 [Mock Up](http://ninjamock.com/s/pfxbfl)
 
 ## Automated Testing Plan

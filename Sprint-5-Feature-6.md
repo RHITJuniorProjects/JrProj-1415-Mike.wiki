@@ -11,7 +11,7 @@ NOTE: As of the client meeting on 12/8/14, this feature has been temporarily sus
 [Mockup](http://ninjamock.com/s/ibnhic)
 
 ##Web
-
+**Status:** Complete
 [Mockup](http://ninjamock.com/s/ytcgox) (page 1)
 
 ## Automated Testing Plan

@@ -16,7 +16,13 @@ These images come from a set called "Android Developer Icons" and created by [Op
 These images are copyright Opoloo. They can be found [here.](https://github.com/opoloo/androidicons)
 
 
+# Web
+
+**Status:** Complete
+
 [Web Mock](http://ninjamock.com/s/ytcgox)
+
+# Android
 
 [Android Mock](http://ninjamock.com/s/qtudix)
 

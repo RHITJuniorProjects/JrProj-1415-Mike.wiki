@@ -12,6 +12,8 @@ Status: Completed, with the additional ability to e-mail users directly.
 
 ##Web
 
+**Status:** Complete
+
 [Mockup](http://ninjamock.com/s/ytcgox) (pages 2 and 3)
 
 ## Automated Testing Plan

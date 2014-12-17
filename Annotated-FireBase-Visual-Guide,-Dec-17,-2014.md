@@ -1,1 +1,3 @@
-[IMG]http://i58.tinypic.com/wrhmoj.png[/IMG]
+
+
+![Annotated FireBase Visual Guide, Oct 23, 2014](http://i58.tinypic.com/wrhmoj.png)

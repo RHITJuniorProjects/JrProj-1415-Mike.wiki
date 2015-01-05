@@ -5,6 +5,6 @@ Creating a burn-down chart viewable for each milestone. Communicate with Mike to
 Incomplete.
 
 ##Automated Testing Plan
-Make sure a burn-down chart is present
-Make sure the contents accurately reflect whats on the database
-Test with more than one project and user
+Make sure a burn-down chart is present<br>
+Make sure the contents accurately reflect whats on the database<br>
+Test with more than one project and user<br>

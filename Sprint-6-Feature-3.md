@@ -1,4 +1,5 @@
-Sprint 6 Feature 3 As a team lead I should be able to remove team members from my project.
+Status: <i>In progress</i>
+Sprint 6 Feature 3 General refactoring, code improvements, and GUI improvements.
 
 # Android
 # IOS

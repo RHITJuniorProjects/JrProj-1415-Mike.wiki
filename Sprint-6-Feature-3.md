@@ -2,7 +2,7 @@ Status: <i>In progress</i><br>
 Sprint 6 Feature 3 General refactoring, code improvements, and GUI improvements.
 
 # Android
-Android is fixing the following bugs:
+Android is fixing the following issues:
 <ul>
 <li>Rotating the device breaks the app</li>
 <li>After selecting "Show All My Tasks," clicking the title of the task list will break the application. Also, after selecting "Show All My Tasks" from a detail fragment, the user will not be able to return to the previous page.</li>

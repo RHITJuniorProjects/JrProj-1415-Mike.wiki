@@ -1,9 +1,10 @@
 ## iPhone
-[Mockup]()
+**Status: Completed**
 
-We plan to place key items of the menu as direct tabs but we will have a "Profile" page where a user can sign out and see relevant personal info.
+We placed navigation buttons for Profile, Projects, Tasks, and Metrics on the home page.
 
 ## iPad
-[Mockup]()
 
-We plan to have a home navigation that allows navigation to a detail view controller for projects and other view controllers for other features.
+**Status: Completed**
+
+No changes needed. No hamburger menu to remove.

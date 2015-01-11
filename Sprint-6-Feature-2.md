@@ -4,6 +4,10 @@ Create longitudinal line charts for each of the metrics, comparing a user's valu
 
 [Mock up](http://ninjamock.com/s/greoqv) 
 
+## Android
+
+[Mock up](http://ninjamock.com/s/greoqv) 
+
 
 ##Automated Testing Plan
 Make sure there is a longitudinal line chart for each metric recorded<br>

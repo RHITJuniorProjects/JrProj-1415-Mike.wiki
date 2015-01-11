@@ -6,7 +6,7 @@ Create longitudinal line charts for each of the metrics, comparing a user's valu
 
 ## Android
 
-[Mock up](http://ninjamock.com/s/greoqv) 
+[Mock up](http://ninjamock.com/s/lebphe) 
 
 
 ##Automated Testing Plan

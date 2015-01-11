@@ -30,8 +30,7 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID/backlog/taskID|category, description, name|None| Returns tasks in the project's backlog | Implemented
 /projects/projectID/commits|commitID|None| Returns a list of project commit IDs | Implemented
 /projects/projectID/custom_categories/|None| category_name | Returns a list of custom categories | Implemented
-/projects/projectID/custom_categories/category_name|True| None | The key of this field is the name of the custom category | Implemented
-
+/projects/projectID/custom_categories/category_name| True | None | The key of this field is the name of the custom category | Implemented
 /projects/projectID/members|{simpleLogin:ID : role}|None | Returns a list of users on the project | Implemented
 /projects/projectID/milestones | None | MilestoneID | List of Milestones by ID | Implemented
 /projects/projectID/milestones/milestoneID | added_lines_of_code, description, due_date, estimated_hours, hours_percent, name, task_percent, tasks_completed, total_hours, total_lines_of_code, total_tasks, removed_lines_of_code | tasks | information about a milestone, as well as a list of tasks | Implemented

@@ -8,6 +8,10 @@ Incomplete.
 We are assuming that the burn down chart will be placed within the already existing drop down menu for analytics, so the only mock we need is how the chart will look, provided below.
 http://i1380.photobucket.com/albums/ah191/Edward_Alexander_Goldthorpe/New_zps8859af56.jpg
 
+##iOS
+The burn down chart appears in the milestone detail view once you select burn down on the graph selector.
+The current data is not the best but it is properly getting firebase data.
+ 
 ##Web
 
 **Status:** complete

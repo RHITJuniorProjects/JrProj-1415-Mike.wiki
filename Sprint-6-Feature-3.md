@@ -9,6 +9,7 @@ Android is fixing the following issues:
 </ul>
 # IOS
 # Web
+Web has fixed some redirection issues and broken buttons on the Projects page, and also made an initial home page that will also be the about page. It is designed to be a hero graphic.
 
 # Automated Testing Plan
 Exploratory testing to make sure the refactored code still functions correctly<br>

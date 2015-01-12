@@ -9,6 +9,9 @@ We are assuming that the burn down chart will be placed within the already exist
 http://i1380.photobucket.com/albums/ah191/Edward_Alexander_Goldthorpe/New_zps8859af56.jpg
 
 ##Web
+
+**Status:** complete
+
 The burn down charts appear below the list of tasks for each milestone once it is selected, with the date timestamp as x-axis and hours as y-axis.
 
 ##Automated Testing Plan

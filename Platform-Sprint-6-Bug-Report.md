@@ -1,0 +1,1 @@
+[Link to PDF in Documents Folder](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/QA/Bug%20Reports/Sprint%206/Platform%20Sprint%206%20Bug%20Report.pdf)

@@ -4,10 +4,12 @@ Creating a burn-down chart viewable for each milestone. Mike communicated with u
 ##Status
 Incomplete.
 
-##mockups
+##Mockups
 We are assuming that the burn down chart will be placed within the already existing drop down menu for analytics, so the only mock we need is how the chart will look, provided below.
 http://i1380.photobucket.com/albums/ah191/Edward_Alexander_Goldthorpe/New_zps8859af56.jpg
 
+##Web
+The burn down charts appear below the list of tasks for each milestone once it is selected, with the date timestamp as x-axis and hours as y-axis.
 
 ##Automated Testing Plan
 Make sure a burn-down chart is present<br>

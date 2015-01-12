@@ -19,6 +19,7 @@ This page serves as a reference to find information on components of the Henry S
 * [Metric Calculation Server](Metric Calculation Server)
 * [Git Commit Message Hook](Git Commit Message Hook)
 * [Henry Initialization Executable](Henry Initialization Executable)
+* [Gameficaiton](Gamefication)
 
 ## Features
 ### Feature 12

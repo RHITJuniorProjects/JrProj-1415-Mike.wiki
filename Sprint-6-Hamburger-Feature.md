@@ -3,6 +3,8 @@
 
 We placed navigation buttons for Profile, Projects, Tasks, and Metrics on the home page.
 
+![](http://i.imgur.com/lUTxrUu.png)
+
 ## iPad
 
 **Status: Completed**

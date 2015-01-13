@@ -63,6 +63,7 @@ Create Henry initializer shell executable
 [Trello Card](https://trello.com/c/dvfWEc4O/131-5-sprint-6-feature-1-as-a-project-manager-i-want-to-be-able-to-edit-milestones)
 
 ## [Sprint 6 - Feature 2](Sprint 6 Feature 2)
+[Trello Card](https://trello.com/c/ozF6OK0W/202-sprint-6-feature-2-create-longitudinal-line-charts-for-each-of-the-metrics-comparing-a-user-s-value-for-each-milestone-ex-a-line)
 
 ## [Sprint 6 - iOS Custom](Sprint 6 Hamburger Feature)
 [Trello Card](https://trello.com/c/tbytAbog/201-sprint-6-remove-hamburger-and-use-tabs)

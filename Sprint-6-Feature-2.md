@@ -9,6 +9,15 @@ Create longitudinal line charts for each of the metrics, comparing a user's valu
 ## Android
 
 [Mock up](http://ninjamock.com/s/lebphe) 
+Add additional longitudinal graphs.
+
+## Android
+Android added two graphs: Total Lines of Code added by Milestone, and Accuracy of Estimates by Milestone.
+
+Total Lines of code displays the total lines of code as the y-coordinate, and the milestone when sorted by date, gives the x-coordinate.
+
+
+Accuracy of Estimates displays for each user for each milestone, the actual time taken - the estimated time / the estimated time. There will be multiple lines, one for each developer. The data is created by summing the actual time taken for all tasks in a milestone assigned to a user, subtracting the sum of the estimated time for all tasks in a milestone assigned to a user and dividing by the sum of the estimated time. This gives the y-coordinate on the graph, and the milestone when sorted by date, gives the x-coordinate.
 
 
 ##Automated Testing Plan

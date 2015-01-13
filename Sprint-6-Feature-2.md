@@ -11,7 +11,6 @@ Create longitudinal line charts for each of the metrics, comparing a user's valu
 [Mock up](http://ninjamock.com/s/lebphe) 
 Add additional longitudinal graphs.
 
-## Android
 Android added two graphs: Total Lines of Code added by Milestone, and Accuracy of Estimates by Milestone.
 
 Total Lines of code displays the total lines of code as the y-coordinate, and the milestone when sorted by date, gives the x-coordinate.

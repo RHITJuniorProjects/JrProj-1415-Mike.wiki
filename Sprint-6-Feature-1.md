@@ -6,7 +6,8 @@ We are assuming that the burn down chart will be placed within the already exist
 http://i1380.photobucket.com/albums/ah191/Edward_Alexander_Goldthorpe/New_zps8859af56.jpg
 
 ##Android
-**Status:** Still needs to pull data
+**Status:** Still needs to pull data.
+
 The burn down chart is there.
 
 

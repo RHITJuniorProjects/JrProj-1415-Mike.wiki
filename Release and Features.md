@@ -60,7 +60,7 @@ Create Henry initializer shell executable
 ## [Sprint 5 - Platform Features](Sprint 5 Platform Features)
 
 ## [Sprint 6 - Feature 1](Sprint 6 Feature 1)
-[Trello Card](https://trello.com/c/dvfWEc4O/131-5-sprint-6-feature-1-as-a-project-manager-i-want-to-be-able-to-edit-milestones)
+[Trello Card](https://trello.com/c/UI0lK8pI/203-sprint-6-feature-1-creating-a-burn-down-chart-viewable-for-each-milestone-communicate-with-mike-to-find-out-exactly-what-he-wants)
 
 ## [Sprint 6 - Feature 2](Sprint 6 Feature 2)
 [Trello Card](https://trello.com/c/ozF6OK0W/202-sprint-6-feature-2-create-longitudinal-line-charts-for-each-of-the-metrics-comparing-a-user-s-value-for-each-milestone-ex-a-line)

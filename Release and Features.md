@@ -67,3 +67,5 @@ Create Henry initializer shell executable
 
 ## [Sprint 6 - iOS Custom](Sprint 6 Hamburger Feature)
 [Trello Card](https://trello.com/c/tbytAbog/201-sprint-6-remove-hamburger-and-use-tabs)
+
+## [Sprint 6 - Platform Features](Sprint 6 Platform Features)

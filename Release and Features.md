@@ -69,3 +69,6 @@ Create Henry initializer shell executable
 [Trello Card](https://trello.com/c/tbytAbog/201-sprint-6-remove-hamburger-and-use-tabs)
 
 ## [Sprint 6 - Platform Features](Sprint 6 Platform Features)
+
+## [Sprint 7 - Feature 2](Sprint 7 Feature 2)
+[Trello Card](https://trello.com/c/daWbcDwl/210-3-as-a-pm-i-want-to-be-able-to-assign-game-points-to-a-task-when-i-create-it-or-to-a-task-that-has-been-created-already-bounties)

@@ -70,5 +70,8 @@ Create Henry initializer shell executable
 
 ## [Sprint 6 - Platform Features](Sprint 6 Platform Features)
 
+## [Sprint 7 - Feature 1](Sprint 7 feature 1)
+[Trello Card](https://trello.com/c/QCqNz4Iq/206-2-as-a-user-i-want-to-be-able-to-view-how-many-points-i-have-on-my-mobile-device-ipad-or-tablet-and-on-my-web-account)
+
 ## [Sprint 7 - Feature 2](Sprint 7 Feature 2)
 [Trello Card](https://trello.com/c/daWbcDwl/210-3-as-a-pm-i-want-to-be-able-to-assign-game-points-to-a-task-when-i-create-it-or-to-a-task-that-has-been-created-already-bounties)

@@ -10,6 +10,6 @@ Project Managers should be able to assign game points to a task when creating it
 [mock up](http://ninjamock.com/s/pfxbfl)
 
 ## Automated Testing Plan
-As a project manager, create a new task and attempt to assign game points to it.
-Try to assign game points to an already completed task.
-Try to assign game points to a task as a non-project manager
+As a project manager, create a new task and attempt to assign game points to it.<br>
+Try to assign game points to an already completed task.<br>
+Try to assign game points to a task as a non-project manager<br>

@@ -8,6 +8,7 @@ Project Managers should be able to assign game points to a task when creating it
 
 ## Web
 [mock up](http://ninjamock.com/s/pfxbfl)
+**Status:** In progress
 
 ##iOS
 **Status:** In progress

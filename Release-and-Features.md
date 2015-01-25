@@ -75,3 +75,6 @@ Create Henry initializer shell executable
 
 ## [Sprint 7 - Feature 2](Sprint 7 Feature 2)
 [Trello Card](https://trello.com/c/daWbcDwl/210-3-as-a-pm-i-want-to-be-able-to-assign-game-points-to-a-task-when-i-create-it-or-to-a-task-that-has-been-created-already-bounties)
+
+## [Sprint 7 - Feature 3](Sprint 7 Feature 3)
+[Trello Card](https://trello.com/c/TUqfnHd8/213-3-as-a-user-i-want-to-be-able-to-turn-gamification-on-off-web-only)

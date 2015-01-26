@@ -4,7 +4,7 @@ Users should be able to view their points.
 
 ## Android
 
-**Status:** In progress
+**Status:** Complete
 
 ## Web
 

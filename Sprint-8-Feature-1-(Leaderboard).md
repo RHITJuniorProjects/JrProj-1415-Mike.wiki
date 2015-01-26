@@ -2,6 +2,8 @@
 
 Users should be able to view a leaderboard of highest point earners.
 
+[Trello Card](https://trello.com/c/AlsddBcw/208-5-sprint-8-feature-1-as-a-user-i-want-to-be-able-to-view-the-leader-board)
+
 ## Android
 
 **Status**: Incomplete

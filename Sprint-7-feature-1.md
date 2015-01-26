@@ -8,7 +8,8 @@ Users should be able to view their points.
 
 ## Web
 
-**Status** In progress
+**Status** Complete
+
 
 ##iOS
 **Status:** COMPLETE

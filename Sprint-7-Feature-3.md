@@ -4,4 +4,4 @@ This feature will allow the user to be able to turn all gamification settings of
 ## Web
 **Status:** Finished (almost)!
 <br>
-Need to spot in database to store user preference
+Need a spot in the database to store user preference

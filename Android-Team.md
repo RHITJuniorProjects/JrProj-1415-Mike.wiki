@@ -37,8 +37,13 @@ This exists as a list of bugs/general issues, we cannot add issues directly to t
 
 #### quick fixes
 
-Bar chart is semi-brittle, names don't match up with bars.
+We currently pull dummy data for the burndown information.
+
+Custom task status categories are untested, however are not likely going to work.
 
 ####long term issues
 
 Currently there is no chart for lines of code total under projects. Waiting on platform decision on how we should calculate those values.
+
+All charts are synchronous, we need to decide how to update them on every change.
+

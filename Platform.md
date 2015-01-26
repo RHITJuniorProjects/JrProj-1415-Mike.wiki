@@ -33,7 +33,6 @@ This page serves as a reference to find information on components of the Henry S
 ### Sprint 4 Feature 4
 * [Metric Calculation Sever continued] (Sprint-4-Feature-4)
 
-### Sprint 5 Features
-* [Sprint 5 Platform Features] (Sprint 5 Platform Features)
+### [Sprint 5 Platform Features] (Sprint 5 Platform Features)
 
 ### [Sprint 7 Platform Features] (Sprint 7 Platform Features)

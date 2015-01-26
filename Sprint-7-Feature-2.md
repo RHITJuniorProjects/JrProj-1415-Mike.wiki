@@ -4,7 +4,7 @@ Project Managers should be able to assign game points to a task when creating it
 
 ## Android
 
-**Status:** In progress
+**Status:** In progress </br>
 [Mock Up](http://ninjamock.com/s/lebphe)
 
 ## Web

@@ -81,4 +81,4 @@ Create Henry initializer shell executable
 
 ## [Sprint 7 - Platform Features](Sprint 7 Platform Features)
 
-## [Sprint 8 - Feature 1 (Leaderboard)])https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))
+## [Sprint 8 - Feature 1 (Leaderboard)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))

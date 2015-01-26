@@ -3,9 +3,11 @@ This feature will allow the user to be able to turn all gamification settings of
 **Status:** In progress
 ## Web
 **Status:** Finished 
-Gamification On
-<a href="http://tinypic.com?ref=9pmfjo" target="_blank"><img src="http://i61.tinypic.com/9pmfjo.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-Gamification Off
-<a href="http://tinypic.com?ref=6emzdh" target="_blank"><img src="http://i62.tinypic.com/6emzdh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+[Gamification On](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#2)
+[Gamification On](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#3)
+
+[Gamification Off](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#4)
+[Gamification Off](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#1)
+
 <br>
 Need a spot in the database to store user preference

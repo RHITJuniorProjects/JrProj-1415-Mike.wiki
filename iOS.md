@@ -86,3 +86,5 @@ Re-factor existing code, ingrate UI design, port to iPad.
 
 ### [Sprint 6 Hamburger](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Hamburger-Feature)
 ### [Spring 6 Linecharts](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Linechart)
+
+### [Sprint 7 Display Points](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-feature-1)

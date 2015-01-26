@@ -3,10 +3,13 @@ This feature will allow the user to be able to turn all gamification settings of
 **Status:** In progress
 ## Web
 **Status:** Finished 
+
 [Gamification On](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#2)
+
 [Gamification On](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#3)
 
 [Gamification Off](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#4)
+
 [Gamification Off](http://imgur.com/lGizK4T,SSTNcKD,91Cqqnv,fTeUlfO,jKZ5Afi#1)
 
 <br>

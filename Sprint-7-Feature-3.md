@@ -3,4 +3,5 @@ This feature will allow the user to be able to turn all gamification settings of
 **Status:** In progress
 ## Web
 **Status:** Finished (almost)!
+\n
 Need to spot in database to store user preference

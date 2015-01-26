@@ -20,3 +20,7 @@ After adding points
 ![](http://i.imgur.com/CBCax4x.png)
 
 ## Automated Testing Plan
+* Go to profile page of user with no points
+* Make sure it says "Total points: 0"
+* Go to profile page of user with known amount of points
+* Make sure that number is displayed

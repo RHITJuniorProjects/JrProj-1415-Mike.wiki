@@ -89,4 +89,4 @@ Re-factor existing code, ingrate UI design, port to iPad.
 
 ### [Sprint 7 Display Points](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-feature-1)
 
-### [Sprint 8 Feature 1 (Leader Board]
+### [Sprint 8 Feature 1 (Leader Board)]

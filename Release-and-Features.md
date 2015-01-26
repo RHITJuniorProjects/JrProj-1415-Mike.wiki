@@ -80,3 +80,5 @@ Create Henry initializer shell executable
 [Trello Card](https://trello.com/c/TUqfnHd8/213-3-as-a-user-i-want-to-be-able-to-turn-gamification-on-off-web-only)
 
 ## [Sprint 7 - Platform Features](Sprint 7 Platform Features)
+
+## [Sprint 8 - Feature 1 (Leaderboard)])https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))

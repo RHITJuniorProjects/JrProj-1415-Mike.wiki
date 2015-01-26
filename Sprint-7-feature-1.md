@@ -9,6 +9,7 @@ Users should be able to view their points.
 ## Web
 
 **Status** Complete
+[ Displaying Bounty Points For the Project](http://imgur.com/g5iJXUx,QbI0fQI,e2SEyFN,tH0siUB#3)
 
 
 ##iOS

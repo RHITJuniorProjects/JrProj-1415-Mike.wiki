@@ -16,7 +16,9 @@ Project Managers should be able to assign game points to a task when creating it
 Editing Points on a current task
 
 ##iOS
-**Status:** Complete
+**Status:** Complete. 
+
+
 
 ## Automated Testing Plan
 As a project manager, create a new task and attempt to assign game points to it.<br>

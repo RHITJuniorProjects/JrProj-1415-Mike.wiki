@@ -88,5 +88,6 @@ Re-factor existing code, ingrate UI design, port to iPad.
 ### [Spring 6 Linecharts](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Linechart)
 
 ### [Sprint 7 Display Points](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-feature-1)
+### [Sprint 7 Feature 2](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-Feature-2)
 
 ### [Sprint 8 Feature 1 (Leader Board)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))

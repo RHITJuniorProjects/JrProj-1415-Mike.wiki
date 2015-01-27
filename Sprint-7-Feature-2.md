@@ -20,7 +20,7 @@ Project Managers should be able to assign game points to a task when creating it
 
 ##iOS
 **Status:** Complete. 
-
+[Screenshot](http://i.imgur.com/YmVbsxQ.png)
 
 
 ## Automated Testing Plan

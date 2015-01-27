@@ -83,4 +83,6 @@ Create Henry initializer shell executable
 
 ## [Sprint 8 - Feature 1 (Leaderboard)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))
 
+## [Sprint 8 - Feature 2] (https://trello.com/c/aFVP2ldn/231-sprint-8-feature-2-as-a-user-i-want-to-be-able-to-create-bounties-based-off-of-various-metrics)
+
 [Trello Card](https://trello.com/c/AlsddBcw/208-5-sprint-8-feature-1-as-a-user-i-want-to-be-able-to-view-the-leader-board)

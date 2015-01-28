@@ -14,3 +14,10 @@ This feature will allow the user to be able to turn all gamification settings of
 
 <br>
 Need a spot in the database to store user preference
+
+## Feature Test Plan
+* Log in under the test6 account.
+* Check to see that the points are displaying.
+* Click the user preference button.
+* Flip the switch to switch off gamefication.
+* Check to see that the points have disappeared.

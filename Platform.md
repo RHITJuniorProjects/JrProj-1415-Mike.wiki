@@ -36,3 +36,5 @@ This page serves as a reference to find information on components of the Henry S
 ### [Sprint 5 Platform Features] (Sprint 5 Platform Features)
 
 ### [Sprint 7 Platform Features] (Sprint 7 Platform Features)
+
+### [Sprint 8 Platform Features] (Sprint 8 Platform Features)

@@ -13,7 +13,7 @@ The different environments used and authentication is explained [here](Database)
 
 [Users](Users Table Rules)
 
-###By type
+###By Type
 
 [Write rules](Write Rules)
 

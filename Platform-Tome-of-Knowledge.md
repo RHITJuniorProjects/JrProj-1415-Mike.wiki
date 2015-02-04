@@ -1,6 +1,6 @@
 # Data Structure 
 The Firebase JSON structure is explained [here](API)
-
+The different environments used and authentication is explained [here](Database)
 # Metric Server
 
 # Firebase Rules

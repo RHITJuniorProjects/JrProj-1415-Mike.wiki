@@ -3,9 +3,9 @@
 # Firebase Rules
 [General](temp)
 ###By Table
-    [Commit](temp)
-    [Projects](temp)
-    [Users](temp)
+1[Commit](temp)
+2[Projects](temp)
+3[Users](temp)
 ###By type
-    [Write rules](temp)
-    [Validation rules](temp)
+1[Write rules](temp)
+2[Validation rules](temp)

@@ -1,17 +1,17 @@
 # Metric Server
 
 # Firebase Rules
-[General](temp)
+[General](General)
 ###By Table
 
-[Commit](temp)
+[Commit](Commit Table Rules)
 
-[Projects](temp)
+[Projects](Project Table Rules)
 
-[Users](temp)
+[Users](Users Table Rules)
 
 ###By type
 
-[Write rules](temp)
+[Write rules](Write Rules)
 
-[Validation rules](temp)
+[Validation rules](Validation Rules)

@@ -1,7 +1,7 @@
 # Metric Server
 
 # Firebase Rules
-[General](General)
+[General](Firebase Security Rules Overview)
 ###By Table
 
 [Commit](Commit Table Rules)

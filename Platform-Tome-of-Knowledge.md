@@ -1,3 +1,6 @@
+# Data Structure 
+The Firebase JSON structure is explained [here](API)
+
 # Metric Server
 
 # Firebase Rules
@@ -15,3 +18,5 @@
 [Write rules](Write Rules)
 
 [Validation rules](Validation Rules)
+
+# Command Line Interface

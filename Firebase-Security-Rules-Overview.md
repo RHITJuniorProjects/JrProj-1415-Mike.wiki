@@ -4,9 +4,7 @@ Firebase security rules have two main components - validation rules and authenti
 Validation rules ensure that the data written to that location is what is expected(type/value/length/etc)
 The validation rules have the key of ".validate" and the value of the validation rule.
 
-Authentication rules decide who is allowed to write to that location.
-
-The Metric Server is validated with a [security token ] (https://www.firebase.com/docs/web/guide/login/custom.html) and is allowed to write anywhere
+Write rules decide who is allowed to write to that location and have the key of ".write".
 
 The firebase security rules are written as a JSON object, with several available javascript functions from [the Firebase security API](https://www.firebase.com/docs/security/api/)
 

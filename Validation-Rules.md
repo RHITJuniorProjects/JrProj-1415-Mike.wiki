@@ -25,7 +25,7 @@ This type of validation takes validation a step further, and ensures that data f
 
 Examples include:
 
-*"due_date":{".validate":"newData.isString() && (newData.val().matches(/No Due Date/) || newData.val().matches(/^(19|20)[0-9][0-9][ -\\/. ] (0[1-9]|1[012]) [ -\\/. ] (0[1-9]|[12][0-9]|3[01])$/))"
+*"due_date":{".validate":"newData.isString() && (newData.val().matches(/No Due Date/) || newData.val().matches(/^(19|20)[0-9][0-9][ -\\/. ] + (0[1-9]|1[012]) [ -\\/. ] + (0[1-9]|[12][0-9]|3[01])$/))"
 }
 *"$loginId":{ ".validate":"newData.isString() && newData.val().matches(/Lead|Developer|Client|QA|Other/)"}
 

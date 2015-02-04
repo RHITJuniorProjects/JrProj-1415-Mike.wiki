@@ -1,4 +1,7 @@
 # Validation Rules
+
+Validation is the process of ensuring that the data is clean and valid. Types of it include:
+
 * Generic Type Validation
 * Advanced Type Validation
 * Existence Validation
@@ -47,3 +50,5 @@ Examples include:
 * "$projectID":{ ".validate":"newData.hasChildren(['name','due_date','description','members']) || data.hasChildren(['name','due_date','description','members'])}
 *"$taskID":{ ".validate":"newData.hasChildren(['category','description','name'])"}
 
+##Assignment Validation
+This type of validation is actually a [write rule](Write Rules) which will only grant you writing privileges if you are assigned to the thing you are trying to write to.

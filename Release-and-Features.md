@@ -88,3 +88,5 @@ Create Henry initializer shell executable
 ## [Sprint 8 - Feature 2] (Sprint 8 Feature 2)
 
 [Trello Card](https://trello.com/c/aFVP2ldn/231-sprint-8-feature-2-as-a-user-i-want-to-be-able-to-create-bounties-based-off-of-various-metrics)
+
+## [Sprint 8 - Usability Lab](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Usability-Lab)

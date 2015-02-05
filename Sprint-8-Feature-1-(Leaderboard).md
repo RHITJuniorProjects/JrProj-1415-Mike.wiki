@@ -23,3 +23,6 @@ http://ninjamock.com/s/jgehvy
 [Mock](http://ninjamock.com/s/ibnhic)
 
 ## Automated Testing Plan
+* Go to leaderboard page and make sure Users are sorted by their points
+* Make a users points go up such that he/she surpasses that person above them on the leaderboard
+* Make sure the change is reflected on the leaderboard page

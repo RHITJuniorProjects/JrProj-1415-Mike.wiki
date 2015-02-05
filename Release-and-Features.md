@@ -90,3 +90,7 @@ Create Henry initializer shell executable
 [Trello Card](https://trello.com/c/aFVP2ldn/231-sprint-8-feature-2-as-a-user-i-want-to-be-able-to-create-bounties-based-off-of-various-metrics)
 
 ## [Sprint 8 - Usability Lab](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Usability-Lab)
+
+## [Sprint 8 - Automated Testing Guide](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Automated-Testing-Guide)
+
+## [Sprint 8 - Jenkins Configuration and Workflow](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Jenkins-Configuration-and-Workflow)

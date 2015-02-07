@@ -10,19 +10,19 @@ The firebase security rules are written as a JSON object, with several available
 
 The structure of the rule JSON object is as follows:
 
- "Field_Name":{    
- ".validate": "validation rule here",   
- ".write" : "write rule here",   
- "Any_Child_Node":{   
- ".validate": "validation rule here",  
- ".write" : "write rule here",  
+    "Field_Name":{    
+      ".validate": "validation rule here",   
+      ".write" : "write rule here",   
+      "Any_Child_Node":{   
+        ".validate": "validation rule here",  
+        ".write" : "write rule here",  
       }  
-}  
+    }  
 If you want to apply a rule to every child and those children have Unique IDS, you can define the name with a $. Once you define a name with a $, you can reference in rules written in its children.
 
-"Field_Name":{  
- "$UniqueID":{  
- ".validate": "validation rule here",  
- ".write" : "write rule here",  
-}  
-}
+    "Field_Name":{  
+      "$UniqueID":{  
+        ".validate": "validation rule here",  
+        ".write" : "write rule here",  
+      }  
+    }

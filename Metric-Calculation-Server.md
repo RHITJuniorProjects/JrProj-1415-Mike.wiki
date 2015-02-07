@@ -3,7 +3,7 @@ This document provides a brief description of Henry's metrics collection.
 [Trello](https://trello.com/c/x32Icige/127-8-f16-user-story-6-1-1-as-a-developer-i-want-to-be-able-to-see-all-of-my-personal-analytics-and-those-analytics-associated-with-)
 
 ## Basics
-Henry utilizes a node.js script to collect and update metrics data when a commit is made.
+Henry utilizes two node.js scripts to collect and update metrics data when a commit is made.
 The commit is expected to have the format defined [here](Commit Message Format).
 The code for the Metrics server lives in [/Code/Platform/Metrics/](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/Platform/Metrics).
 
@@ -15,7 +15,7 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 * any update in status for the associated task
 
 
-**Updated for the user who made the commit**
+**Updated for the user who made the commit in user listener script**
 * total lines of code in the associated task, milestone, and project
 * total added lines of code on the associated task, milestone, and project
 * total removed lines of code on the associated task, milestone, and project
@@ -28,7 +28,7 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 * any points acquired for the (completed) task
 * points acquired for the task, milestone, project, and user
 
-**Updated for the project associated with the commit**
+**Updated for the project associated with the commit in project listener script**
 * total lines of code on the task, milestone, and project
 * total removed lines of code on the task, milestone, and project
 * total added lines of code on the task, milestone, and project

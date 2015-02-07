@@ -5,6 +5,7 @@ The different environments used and authentication is explained [here](Database)
 [General](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Metric-Calculation-Server)
 #### Changing Listeners
 [Commit and Project](Changing the Commit and Project Listener) 
+
 [User](Changing the User Listener)
 
 # Firebase Rules

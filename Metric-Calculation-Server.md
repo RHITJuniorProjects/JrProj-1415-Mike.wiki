@@ -11,49 +11,30 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 **Acquired from commit:**
 * lines of code in this commit (acquired from the underlying git commit)
 * hours spent on this commit
-* any update in estimated hours for the respective task
-* any update in status for the respective task
+* any update in estimated hours for the associated task
+* any update in status for the associated task
 
 
 **Updated for the user who made the commit**
-* total lines of code in the associated project
-* total lines of code in the associated milestone
-* total added lines of code on the project
-* total added lines of code on the associated milestone
-* total removed lines of code on the project
-* total removed lines of code on the associated milestone
-* total hours spent on the associated project
-* total hours spent on the associated milestone
-* hours percent on the project
-* loc percent on the project
-* removed loc percent on the project
-* addded loc percent on the project
+* total lines of code in the associated task, milestone, and project
+* total added lines of code on the associated task, milestone, and project
+* total removed lines of code on the associated task, milestone, and project
+* total hours spent on the associated task, milestone, and project
+* hours percent contribution on the milestone and project
+* loc percent contribution on the milestone and project
+* removed loc percent contribution on the milestone and project
+* added loc percent contribution on the milestone and project
 * hours percent on the milestone
-* loc percent on the milestone
-* removed loc percent on the milestone
-* addded loc percent on the milestone
-* added loc for the task
-* removed loc for the task
-* loc for the task
-* hours for the task
 * any points acquired for the (completed) task
-* points acquired for the milestone
-* points acquired for the project
-* points acquired for the user across all projects
+* points acquired for the task, milestone, project, and user
 
 **Updated for the project associated with the commit**
-* total lines of code on the project
-* total lines of code on the associated milestone
-* total removed lines of code on the project
-* total removed lines of code on the associated milestone
-* total added lines of code on the project
-* total added lines of code on the associated milestone
-* total hours spent on the project
-* total hours spent on the milestone
-* percent of estimated hours completed on the project
-* percent of estimated hours completed on the milestone
-* updated estimated hours on the milestone
-* updated estimated hours on the project
+* total lines of code on the task, milestone, and project
+* total removed lines of code on the task, milestone, and project
+* total added lines of code on the task, milestone, and project
+* total hours spent on the task, milestone, and project
+* percent of estimated hours completed on the milestone and project
+* updated estimated hours on the milestone and project
 * changes in status on the task
 * percent of completed tasks on the milestone
 * percent of completed milestones on the project

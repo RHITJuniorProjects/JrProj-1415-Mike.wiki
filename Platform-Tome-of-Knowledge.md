@@ -27,4 +27,7 @@ The different environments used and authentication is explained [here](Database)
 # Command Line Interface
 
 [Freezing as EXE for Windows](Freezing as EXE for Windows)
+
 [SVN Server Hook](SVN Server Hook)
+
+[Packaging the Windows Installer](Packaging the Windows Installer)

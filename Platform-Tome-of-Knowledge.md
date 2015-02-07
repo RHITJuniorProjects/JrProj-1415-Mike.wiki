@@ -2,6 +2,7 @@
 The Firebase JSON structure is explained [here](API)   
 The different environments used and authentication is explained [here](Database)
 # Metric Server
+[General](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Metric-Calculation-Server)
 
 # Firebase Rules
 [General](Firebase Security Rules Overview)

@@ -25,3 +25,5 @@ The different environments used and authentication is explained [here](Database)
 [Validation rules](Validation Rules)
 
 # Command Line Interface
+
+[Freezing as EXE for Windows](Freezing as EXE for Windows)

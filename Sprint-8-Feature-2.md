@@ -10,7 +10,9 @@
 [Mock Up](http://ninjamock.com/s/lebphe)
 
 ##iOS
-**Status:** Incomplete
+**Status:** Complete
+
+[Screen Shot](http://i.imgur.com/21CYna6.png)
 
 ##Automated Testing Plan
 * Navigate to a project user is PM of

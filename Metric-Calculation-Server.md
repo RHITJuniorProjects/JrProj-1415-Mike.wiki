@@ -28,7 +28,7 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 * any points acquired for the (completed) task
 * points acquired for the task, milestone, project, and user
 
-**Updated for the project associated with the commit in [project listener script](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Code/Platform/Metrics/1_CommitListener.js) **
+**Updated for the project associated with the commit in [project listener script](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Code/Platform/Metrics/1_CommitListener.js)**
 * total lines of code on the task, milestone, and project
 * total removed lines of code on the task, milestone, and project
 * total added lines of code on the task, milestone, and project

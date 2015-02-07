@@ -31,3 +31,5 @@ The different environments used and authentication is explained [here](Database)
 [SVN Server Hook](SVN Server Hook)
 
 [Packaging the Windows Installer](Packaging the Windows Installer)
+
+[Mac Installer](Mac Installer)

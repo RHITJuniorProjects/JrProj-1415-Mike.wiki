@@ -31,10 +31,15 @@ _Identify uncompleted task assigned to you_— You can see this from the homepag
 
 **Experimental Plan/Procedure:**
 1.	Sign consent form
+
 2.	Explain the purpose of Henry overall
+
 3.	Explain what the iOS app is for
+
 4.	Provide tasks from a script to the user
+
 5.	Monitor time and taps for the tasks
+
 6.	Take an exit survey to see user feedback
 
 **Result and Improvements:**

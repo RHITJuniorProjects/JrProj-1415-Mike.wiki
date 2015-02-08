@@ -7,4 +7,4 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 
 ## iOS
 
-**Status:** Completed survey, creating slideshow
+**Status:** Completed survey, creating report

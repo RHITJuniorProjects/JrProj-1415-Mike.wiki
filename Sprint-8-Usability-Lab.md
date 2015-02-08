@@ -9,6 +9,8 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 
 **Status:** Completed survey, creating report
 
+Link to exported data: [Usability Lab](https://drive.google.com/file/d/0B0OjUwCouO28RHNadldxNWxfVTQ/view?usp=sharing)
+
 Explicit Responses to Moodle Prompts:
 
 **List of Tasks/Features to Test:**

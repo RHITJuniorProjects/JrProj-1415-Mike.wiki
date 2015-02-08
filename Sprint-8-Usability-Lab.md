@@ -10,25 +10,26 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 **Status:** Completed survey, creating report
 
 Explicit Responses to Moodle Prompts:
-List of Tasks/Features to Test:
 
-View Lines of Code – You can view lines of code on our pie charts feature that serves as part of the metrics for a milestone/task. ID Principles: Affordance, Consistency, Logical Design
+**List of Tasks/Features to Test:**
 
-View members on project— You can view the names of each member on a project by clicking a button on the project details page. ID Principles: Affordance, Consistency, Logical Design
+_View Lines of Code_ – You can view lines of code on our pie charts feature that serves as part of the metrics for a milestone/task. ID Principles: Affordance, Consistency, Logical Design
 
-View burndown chart— You can view the burndown chart off of the project details page. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_View members on project_— You can view the names of each member on a project by clicking a button on the project details page. ID Principles: Affordance, Consistency, Logical Design
 
-View your points— You can view this from your profile page. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_View burndown chart_— You can view the burndown chart off of the project details page. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
-View the leaderboard— You can view this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_View your points_— You can view this from your profile page. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
-View tasks assigned to you— You can see this from the homepage as well. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_View the leaderboard_— You can view this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
-Identify completed task assigned to you— You can see this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_View tasks assigned to you_— You can see this from the homepage as well. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
-Identify uncompleted task assigned to you— You can see this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
+_Identify completed task assigned to you_— You can see this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
-Experimental Plan/Procedure:
+_Identify uncompleted task assigned to you_— You can see this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
+
+**Experimental Plan/Procedure:**
 1.	Sign consent form
 2.	Explain the purpose of Henry overall
 3.	Explain what the iOS app is for
@@ -36,7 +37,7 @@ Experimental Plan/Procedure:
 5.	Monitor time and taps for the tasks
 6.	Take an exit survey to see user feedback
 
-Result and Improvements:
+**Result and Improvements:**
 
 The major result from the usability lab was the difficulty that users had in finding lines of code for a particular developer. Most users tried to click on the developer’s name under the “View Members” section of the project details page to view their lines of code. However, clicking on a name in this list opens up an email to that developer. We plan to improve this by adding an explicit “Email” button for this functionality instead of it following from clicking on a name. This will clear up some visibility and affordance issues that lead to confused users.
 

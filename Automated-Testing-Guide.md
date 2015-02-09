@@ -1,1 +1,45 @@
-Transfer document here when completed
+#Automated UI Testing Instructions:
+
+##Sikuli Setup:
+
+We automated our UI testing using a program called Sikuli. Sikuli is a program that uses image recognition to identify and control GUI components within your program. You can download Sikuli here. It should have a simple install process. To get familiar with using Sikuli we suggest following the a few of the tutorials here. 
+
+The code for the tests that we have written over the course of product development can be found on the project github account here.
+
+##Web Setup:
+
+To run tests for the web application, all you need to do is open the website in the browser of your choice (and possibly the firebase website for the application). The web address for the testing website is https://henry-test.firebaseapp.com/ and the firebase website is https://henry-test.firebaseio.com/. Most tests should have instructions on how the website and firebase should be configured before running the tests written as comments in the code.
+
+** **Important** ** The tests in the github repository were written for a Google Chrome browser with non-default themes. This may affect some of the tests. Also, tests are very dependent on network latency. A slow connection and slow loading times may cause the program to falsely fail. If this becomes a frequent occurrence, you may need to add a wait(x) statement in between steps (where x is the number of seconds you want to wait) in order to give the network time to load the data.
+
+##Android Setup:
+
+In order to run the tests for the Android app, an emulator is used to run the app which can then be accessed by Sikuli. This is done using an Android SDK plugin for eclipse. To download and install this, you can go to http://developer.android.com/sdk/installing/installing-adt.html, and download and configure the SDK.
+
+From this you should create an emulator with the following specifications:
+* Device: Nexus 4 (4.7”, 768x1280: xhdpi)
+* Target: Android 5.0 – API Level 21
+* CPU/ABI: ARM(armeabi-v7a)
+* Keyboard: checked
+* Skin: Skin with dynamic hardware control
+* Front Camera: None
+* Back Camera None
+* Memory Options: RAM:768 VM Heap: 64
+* Internal Storage: 200
+
+The app’s code can be downloaded from the android section of the github repository here. Import the code into eclipse and run it using the emulator before running the Sikuli script. 
+
+##iOS Setup:
+
+To run tests for the iOS app, you must be using a Mac machine or run Sikuli on a non-Mac machine and have it interact with the VM that can simulate the iOS app. In order to actually run the tests, open the project using Xcode and click run to launch Xcode’s iPhone emulator. This will then allow you to run the scripts. Writing the scripts in Sikuli is then identical to writing them for any other application that you are testing as explained in the tutorials.
+
+** **Note** ** It is possible that you will need to add “wait()” statements in the code in order to give everything time to load so that the script can properly test the app.
+
+
+##Platform Metrics Script Testing:
+ 
+The metrics testing framework for the platform team is located in the GitHub repository here. Currently there are several tests as well as util.py and test_base.py that are used in the tests. Additional functions can be added to the util.py file and additional metrics tests can be created and added to this folder as needed. When creating a new test, be sure to follow the format of the current tests in terms of imports and class declaration.
+ 
+In order to run the tests, open GitBash* and ssh to csse@henry-node-server.csse.rose-hulman.edu using the password ‘platform’ to connect. Once connected to the server, go to JrProj-1415-Mike (‘cd JrProj-1415-Mike’) and run the command ‘git pull’ to update the repository. Once the repository is up to date, go to the SystemTest folder (‘cd Code/Platform/SystemTest’). At this point, in order to run the tests, type ‘python -m unittest discover’ and press Enter. This will run all of the tests and provide details of any failures. These tests are run on the henry-qa firebase (https://henry-qa.firebaseio.com) which can be inspected to gather additional information if failures do occur. Once the tests have been run, type ‘exit’ and press Enter to terminate the connection with the server.
+ 
+*to install GitBash, go to http://git-scm.com/downloads and download the latest version.

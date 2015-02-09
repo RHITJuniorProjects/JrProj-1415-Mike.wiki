@@ -61,6 +61,7 @@ _Identify completed task assigned to you_— You can see this from the homepage.
 _Identify uncompleted task assigned to you_— You can see this from the homepage. ID Principles: Affordance, Consistency, Logical Design, Visibility
 
 **Experimental Plan/Procedure:**
+
 1.	Sign consent form
 
 2.	Explain the purpose of Henry overall
@@ -72,6 +73,8 @@ _Identify uncompleted task assigned to you_— You can see this from the homepag
 5.	Monitor time and taps for the tasks
 
 6.	Take an exit survey to see user feedback
+
+[Script](https://docs.google.com/document/d/1vRZrDZXaAlnkl0lNZY7qBjkENDivmxG0kvh_DGC-IOY/edit?usp=sharing)
 
 **Result and Improvements:**
 

@@ -99,3 +99,10 @@ _Find Chart_ - Test that with the charts in two different places are easy to dis
 _Find all my tasks_ - View all of your assigned tasks, again this is to test the action bar.
 
 _Log out_ - How easy it is to find the logout button in the overflow menu
+
+
+Result and Improvements:
+
+The major improvements need to happen in the action bar. Users had a tough time figuring out the tasks involving the action bar, with the action bar's contents changing depending on the view you're on. We need to either remove those action in the action bar and put them in the welcome screen or make the changes more obvious to the user. 
+
+Another issue we had was with users finding the member's view. Users really did not know what the switch was for, and it was kind of a last option to try for them. To fix that, we should show the members some how so that they can see that there are two 'states' to the buttons.

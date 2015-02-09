@@ -94,3 +94,9 @@ Create Henry initializer shell executable
 ## [Sprint 8 - Automated Testing Guide](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Automated-Testing-Guide)
 
 ## [Sprint 8 - Jenkins Configuration and Workflow](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Jenkins-Configuration-and-Workflow)
+
+## [Sprint 8 - Platform Feature Implementation Tutorial](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Change-Request-Tutorial)
+
+## [Sprint 8 - Platform Refactoring](Sprint 8 - Platform Refactoring)
+
+[Trello Card](https://trello.com/c/TwRUt7i4/225-platform-refactoring)

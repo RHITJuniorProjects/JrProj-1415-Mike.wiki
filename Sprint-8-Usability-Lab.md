@@ -19,11 +19,9 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 
 **Results**
 
-width of buttons
+Several suggestions were made by multiple users. The first was that all modals should consistently and clearly display the "x" for closing each modal, as some users may not otherwise know how to dispel it. Another improvement concerned some confusion as to what "Gamification" was with regard to the User Preferences, which would have been much more of a mystery had it not been the only setting present.
 
-x on modals
-
-gamification description
+As for appearance, one comment pointed out that the login page buttons ("Register", "Login", and "About") looked too wide for their intended purpose. The last suggestion was to clarify the difference between the top and side navigation bars containing nearly identical buttons, only some of which are actually operational. Sometimes the sidebar does not appear, so it was proposed that it be visible either all the time, or never.
 
 
 ## iOS

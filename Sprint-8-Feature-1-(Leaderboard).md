@@ -6,7 +6,7 @@ Users should be able to view a leaderboard of highest point earners.
 
 ## Android
 
-**Status**: Incomplete
+**Status**: Complete
 
 http://ninjamock.com/s/ibnhic
 

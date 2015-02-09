@@ -5,6 +5,8 @@
 
 Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1smZ8UNHN1UUtEVnhjbkE/view)
 
+**List of Tasks to Test**
+
 **Experimental Procedure**
 
 1. The user signs the consent form.
@@ -14,6 +16,13 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 5. The monitor records the time taken for each task, including the observations.
 6. After all the tasks are completed, the user is then let out of the room and given the survey.
 7. A small discussion is had with the user and the narrator concerning the suggestions made to clarify them.
+
+**Results**
+
+width of buttons
+x on modals
+gamification description
+
 
 ## iOS
 

@@ -7,6 +7,16 @@ Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1s
 
 **List of Tasks to Test**
 
+Login and out of the site- Ensure this is quick and easy to do, as it is one of the most common actions taken on the site
+
+View members of a project- A new feature we implemented, which partly led to the discovery of the inconsistent modal-close buttons
+
+Change assignee of a task- A more complicated task which tested ease of navigation through the site
+
+Turn on and off gamification- Revealed some confusion about what gamification actually was, leading to suggestions for improvement
+
+View tasks you're assigned to- A relatively simple task, which also highlighted the redundancy of having the top and side bars at the same time
+
 **Experimental Procedure**
 
 1. The user signs the consent form.

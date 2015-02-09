@@ -20,7 +20,8 @@ http://ninjamock.com/s/jgehvy
 
 **Status**: Complete
 
-[Mock](http://ninjamock.com/s/ibnhic)
+![Screenshot](http://i.imgur.com/l6cdLKt.png)
+
 
 ## Automated Testing Plan
 * Go to leaderboard page and make sure Users are sorted by their points

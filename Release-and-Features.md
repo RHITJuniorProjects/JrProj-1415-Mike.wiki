@@ -100,3 +100,9 @@ Create Henry initializer shell executable
 ## [Sprint 8 - Platform Refactoring](Sprint 8 - Platform Refactoring)
 
 [Trello Card](https://trello.com/c/TwRUt7i4/225-platform-refactoring)
+
+
+## [Sprint 9 - Android Refactoring](Android-refactoring)
+
+[Trello card](https://trello.com/c/NdZpzwFF/235-android-refactoring)
+

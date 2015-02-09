@@ -3,7 +3,7 @@
 ## Web 
 **Status**: Completed 5 users, writing report on wiki
 
-Link to exported data: [Usability Lab](https://drive.google.com/file/d/0BxxTCe1smZ8UNHN1UUtEVnhjbkE/view)
+Link to exported data: [Usability Lab]()
 
 **List of Tasks to Test**
 
@@ -81,3 +81,23 @@ _Identify uncompleted task assigned to you_— You can see this from the homepag
 The major result from the usability lab was the difficulty that users had in finding lines of code for a particular developer. Most users tried to click on the developer’s name under the “View Members” section of the project details page to view their lines of code. However, clicking on a name in this list opens up an email to that developer. We plan to improve this by adding an explicit “Email” button for this functionality instead of it following from clicking on a name. This will clear up some visibility and affordance issues that lead to confused users.
 
 The segmented control also needs to be a little clearer as to which segment is selected between Lines of Code and the Pie Chart. We will improve this by adding a label below the segmented control that denotes which is currently selected a little more clearly.
+
+## Android
+
+**Status:** Completed report
+
+Link to report data: [Usability Lab](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Documents/Android/Android%20Usability)
+
+**List of Tasks/Features to Test:**
+
+_Sign In_ – Sign into the app, looking for clarity of labels and ease of login template.
+
+_View Bounty_ - Find a specific bounty, view it and report on it's data. Tests our navigation and ease of finding specific data.
+
+_Send Email_ - See how the users interact with the switch that was put in the UI, and if it's intention is clear that you can see users from it.
+
+_Find Chart_ - Test that with the charts in two different places are easy to distinguish between and the changing action bar can be interpreted by users.
+
+_Find all my tasks_ - View all of your assigned tasks, again this is to test the action bar.
+
+_Log out_ - How easy it is to find the logout button in the overflow menu

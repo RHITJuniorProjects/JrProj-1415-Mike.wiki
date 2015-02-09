@@ -146,4 +146,61 @@ def setCurrentHourEstimate(ref,hours,uID,pID,mID,tID):
 
 ### The results
 Everything is now implemented in Linux. You can see the standard use case in the image below:
+
 ![](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Platform/wiki_images/henry_edit.png)
+
+### Porting to Windows
+Windows is a major pain. The code is much more rigid as several things seem to cause errors randomly, specifically in the firebase library. Anyways, this change is fairly straight forward. All of the code that was added to the Unix files is added to the files with one exception. Since the windows commit files are compiled to EXEs, we can no longer parse them with a regex to extract the project ID. Instead we need to extract it from the commit-msg bash script which is stored as plain text.
+
+The commit-msg file looks like this:
+```
+#!/usr/bin/env bash
+.git/hooks/henry/commit.exe $1 "-JYcg488tAYS5rJJT4Kh"
+```
+
+So to extract the ID, the `getProjectID` function is now:
+```
+def readProjectID():
+    try:
+        with open('.git/hooks/commit-msg','r') as f:
+            return f.read().strip().split(' ')[-1][1:-1]
+    except:
+        return None
+```
+
+### Compiling to EXE
+Now that we have functioning python code for Windows, we use the python library cx_Freeze to convert python and it's dependencies into an exe and some dlls with an interpreter bundled inside. This means that our users don't need to have any or the firebase libraries (or even python) installed. The following code is a fairly standard template to invoke cx_Freeze. It is stored as `setup.py`.
+```
+import sys
+import requests
+from cx_Freeze import setup, Executable
+
+include_files = [ "cacert.pem" ]
+
+build_exe_options = {"include_files":[(requests.certs.where(),'cacert.pem')]}
+
+setup(  name = "henry",
+        version = "0.1.5",
+        description = "Super great windows support",
+        options = { "build_exe": build_exe_options },
+        executables = [Executable("henry.py")])
+```
+
+To use this setup file to compile `henry.py` to an exe, we use the command `python setup.py build`. This sends the output to `./build/exe.win32-2.7`. What is in that folder _is_ Henry. It is the program that will be installed on the end-user's computer.
+
+### Packaging the EXE into the installer
+Now that we have runnable code, we need a way to get it onto the end-users computer. They _could_ copy those 10 or so odd files into their Program Files directory and then set the environment variables themselves. But that's probably too complicated, our target audience is Rose freshmen after all. Instead we use the WiX tool chain to package the program into an installer
+
+WiX requires a configuration. The Henry configuration file lives in /Code/Platform/Installer/WindowsMSI/Henry_Installer.wxs. Take all of the files from the output of the previous step and put them into a folder with this .wxs file. Now, assuming that you have WiX installed and have access to the WiX executables `candle.exe` and `light.exe`, you can use the following commands to package the installer:
+```
+candle.exe Henry_Installer.wxs
+light.exe Henry_Installer.wixobj
+```
+
+In reality, it will probably look more like
+```
+/c/Program\ Files\ \(x86\)/WiX\ Toolset\ v3.9/bin/candle.exe Henry_Installer.wxs
+/c/Program\ Files\ \(x86\)/WiX\ Toolset\ v3.9/bin/light.exe Henry_Installer.wixobj
+```
+
+The output will be a Windows Installer file, Henry_Installer.msi. Congrats! You're done!

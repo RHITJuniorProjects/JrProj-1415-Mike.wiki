@@ -3,8 +3,6 @@
 ## Web 
 **Status**: Completed 5 users, writing report on wiki
 
-Link to exported data: [Usability Lab]()
-
 **List of Tasks to Test**
 
 Login and out of the site- Ensure this is quick and easy to do, as it is one of the most common actions taken on the site
@@ -37,8 +35,6 @@ As for appearance, one comment pointed out that the login page buttons ("Registe
 ## iOS
 
 **Status:** Completed survey, creating report
-
-Link to exported data: [Usability Lab](https://drive.google.com/file/d/0B0OjUwCouO28VmlUMmlGZlVPY2c/view?usp=sharing)
 
 Explicit Responses to Moodle Prompts:
 

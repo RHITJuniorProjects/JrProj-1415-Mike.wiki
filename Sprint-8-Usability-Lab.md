@@ -111,6 +111,8 @@ _Log out_ - How easy it is to find the logout button in the overflow menu
 7. A small discussion is had with the user and the narrator concerning the suggestions made to clarify them.
 
 [Script](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Android/Android%20Usability/Henry%20Android%20Application%20Consent%20Form.pdf?raw=true)
+
+
 **Result and Improvements:**
 
 The major improvements need to happen in the action bar. Users had a tough time figuring out the tasks involving the action bar, with the action bar's contents changing depending on the view you're on. We need to either remove those action in the action bar and put them in the welcome screen or make the changes more obvious to the user. 

@@ -1,8 +1,14 @@
-##  **Preliminary Design and Explaintion**
+##  **Preliminary Design and Explanation**
 
 Web site link -> https://henry-test.firebaseapp.com/
 
 **Web Team** - Mark Hein, Jordan LaShomb, Daniel Hason, Michael Royappa, Christopher Lambert and David Robinson. 
+
+**Deployment Documentation**
+
+The first step is to pull the code from Git.
+
+The second step in the process is to run the deployment script called /Code/Web/deploy.sh. This script will build the pages, then deploy them to the firebase specified in /Code/Web/firebase.json.
 
 ## Winter Features
 ### [Sprint 5 Feature 1] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-1)
@@ -20,7 +26,7 @@ Web site link -> https://henry-test.firebaseapp.com/
 ### [Sprint 8 Feature 2 (Create Bounties)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-2)
 ### [Sprint 8 Refactoring]()
 
-**Home page/basic layout**
+**Fall Term: Initial Home Page and Basic Layout**
 
 We have a top bar which has navigation links to the four pages - home, teams, milestones and tasks. Also on the top bar there is a search bar which does nothing at this time.  The home page right now is plain and just has the name of the product on the page.  
 

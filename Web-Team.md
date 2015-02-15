@@ -31,8 +31,9 @@ firebase.json:
 
 }
 
-Now to deploy the website, run the shell script called deploy.sh
-`./deploy.sh`
+Now to deploy the website, run the command
+
+`path/to/Web/$ firebase deploy`
 
 ## Winter Features
 ### [Sprint 5 Feature 1] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-1)

@@ -22,9 +22,13 @@ with the terminal, in the Web directory, type
 in the firebase.json file, enter the firebase name for your henry database at the firebase key
 
 firebase.json:
+
 `{
+
     "firebase":"my-firebase-name"
+
     ....
+
 }`
 
 Now to deploy the website, run the shell script called deploy.sh

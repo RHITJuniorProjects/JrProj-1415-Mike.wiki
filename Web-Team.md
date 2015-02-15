@@ -25,9 +25,9 @@ firebase.json:
 
 {
 
-    `"firebase":"my-firebase-name"`
+    "firebase":"my-firebase-name"
 
-    `....`
+    ....
 
 }
 

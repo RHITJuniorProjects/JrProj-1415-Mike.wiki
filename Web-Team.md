@@ -24,7 +24,7 @@ The second step in the process is to run the deployment script called /Code/Web/
 
 ### [Sprint 8 Feature 1 (Leader Board)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))
 ### [Sprint 8 Feature 2 (Create Bounties)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-2)
-### [Sprint 8 Refactoring]()
+### [Sprint 8 Usability Lab](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Usability-Lab)
 
 **Fall Term: Initial Home Page and Basic Layout**
 

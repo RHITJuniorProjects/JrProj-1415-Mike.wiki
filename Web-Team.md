@@ -5,10 +5,30 @@ Web site link -> https://henry-test.firebaseapp.com/
 **Web Team** - Mark Hein, Jordan LaShomb, Daniel Hason, Michael Royappa, Christopher Lambert and David Robinson. 
 
 **Deployment Documentation**
+The first step is to clone the henry repository from github.
 
-The first step is to pull the code from Git.
+`git clone https://github.com/RHITJuniorProjects/JrProj-1415-Mike.git`
 
-The second step in the process is to run the deployment script called /Code/Web/deploy.sh. This script will build the pages, then deploy them to the firebase specified in /Code/Web/firebase.json.
+To deploy the website to firebase, you need to install the firebase node module.
+
+To begin, [install nodejs] (http://nodejs.org/download)
+
+Nodejs should comes with npm (Node Package Manager)
+
+with the terminal, in the Web directory, type
+
+`path/to/web$ npm install firebase`
+
+in the firebase.json file, enter the firebase name for your henry database at the firebase key
+
+firebase.json:
+`{
+    "firebase":"my-firebase-name"
+    ....
+}`
+
+Now to deploy the website, run the shell script called deploy.sh
+`./deploy.sh`
 
 ## Winter Features
 ### [Sprint 5 Feature 1] (https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-1)

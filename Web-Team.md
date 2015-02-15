@@ -13,9 +13,6 @@ Web site link -> https://henry-test.firebaseapp.com/
 ### [Sprint 5 Feature 5](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-5)
 ### [Sprint 5 Feature 6](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-5-Feature-6)
 
-### [Sprint 6 Hamburger](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Hamburger-Feature)
-### [Spring 6 Linecharts](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-6-Linechart)
-
 ### [Sprint 7 Display Points](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-feature-1)
 ### [Sprint 7 Feature 2](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-7-Feature-2)
 

@@ -10,7 +10,7 @@ status: unknown
 
 Change text color on Project view slider button as users could not see text
 
-status: removed from this sprint
+status: removed from this sprint(decided we needed to change too much to be viable this sprint)
 
 Bounties need to be the same type as iOS (need to communicate & use the same design)
 

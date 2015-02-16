@@ -17,3 +17,19 @@ This file is responsible for interacting with SVN. At the moment, it contains on
 
 #### henry_svn_hook
 This is where the actual code lies. It is responsible for parsing the commit message to extract the appropriate fields. It ensures that all the required fields are present and then writes them to the database. If some fields are missing, it raises an Exception that rejects the commit.
+
+
+## Usage
+I set up an SVN server for testing purposes on henry-node-server.csse.rose-hulman.edu. You can view the SVN repos in `/var/svn/repos`. At the time of writing, only one repository exists on the server `test_repo1`.
+
+You can connect to `test_repo1` with the following URL:
+```
+svn+ssh://csse@henry-node-server.csse.rose-hulman.edu/var/svn/repos/test_repo1/
+```
+
+Note that in the above URL, the user is `csse`. The password is `platform`.
+
+An example valid commit message showing all of the required fields is below.
+```
+SVN commit demo [hours:1] [project:Henry - Platform] [milestone:Sprint 9] [task:Refactor Windows Initializer] [status:Closed] [email:ajmichael0@gmail.com]
+```

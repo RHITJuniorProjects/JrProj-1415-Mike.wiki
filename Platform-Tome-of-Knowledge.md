@@ -38,3 +38,4 @@ The different environments used and authentication is explained [here](Database)
 
 [Henry Initializer](Henry Initializer)
 
+[Git Commit Hook](Git Commit Message Hook)

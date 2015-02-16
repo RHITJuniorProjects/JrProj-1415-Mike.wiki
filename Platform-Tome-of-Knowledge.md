@@ -36,3 +36,5 @@ The different environments used and authentication is explained [here](Database)
 
 [Mac Installer](Mac Installer)
 
+[Henry Initializer](Henry Initializer)
+

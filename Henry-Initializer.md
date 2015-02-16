@@ -21,3 +21,6 @@ The `henry init` command only allows a user to connect a repository to a project
 
 ### Implementation
 The Henry initializer is a Python program that relies on a third party Firebase REST api wrapper. On Unix systems it is very easy to install the necessary dependencies. We have provided install scripts that do so. On Windows, however, it is much more complicated and fairly error prone. So instead we freeze the Python file as a Windows executable. Instructions for that are detailed [here](Freezing as EXE for Windows).
+
+
+More details can be found [here](Henry Initialization Executable).

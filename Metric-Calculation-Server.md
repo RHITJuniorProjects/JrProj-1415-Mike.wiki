@@ -38,5 +38,6 @@ The code for the Metrics server lives in [/Code/Platform/Metrics/](https://githu
 * changes in status on the task
 * percent of completed tasks on the milestone
 * percent of completed milestones on the project
+* burndown data for any change in the project
 
 Page maintained by [Platform Team](Platform).

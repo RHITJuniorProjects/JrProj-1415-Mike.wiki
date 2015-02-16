@@ -17,3 +17,7 @@ This command downloads the Git commit hook from our class's GitHub repository. I
 
 #### Detecting User
 The `henry init` command only allows a user to connect a repository to a project of which they are a member. But you may have noticed that the initializer does not prompt the user to enter their email address. This information is extracted from Git via a subprocess within the initializer. Specifically, it executes the command `git config --global user.email`.
+
+
+### Implementation
+The Henry initializer is a Python program that relies on a third party Firebase REST api wrapper. On Unix systems it is very easy to install the necessary dependencies. We have provided install scripts that do so. On Windows, however, it is much more complicated and fairly error prone. So instead we freeze the Python file as a Windows executable. Instructions for that are detailed [here](Freezing as EXE for Windows).

@@ -27,7 +27,6 @@ This team is responsible for the front-end website. The website is for viewing p
 * Chris Lambert - lamberce@
 
 ### [iOS](iOS)
-Deployment Documentation: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing
 This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.
 * Mason Schneider - schneimd@
 * Kevin Trizna - triznajk@
@@ -35,6 +34,7 @@ This team is responsible for the iOS application. On phones, this will be used t
 * Andrew Yuk - yukaj@
 * Tyler Duffy - duffytj@
 * Carter Grove - grovecj@
+Deployment Documentation: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing
 
 ### [Android](Android Team)
 This team is responsible for the Android application. This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.

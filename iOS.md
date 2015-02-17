@@ -96,3 +96,4 @@ Re-factor existing code, ingrate UI design, port to iPad.
 ### [Sprint 8 Feature 1 (Leader Board)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-1-(Leaderboard))
 ### [Sprint 8 Feature 2 (Create Bounties)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-2)
 ### [Spring 8 Refactoring](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-iOS-refactoring)
+*** [Sprint 9: Refactoring](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/IOS-Sprint-9:-Refactoring)

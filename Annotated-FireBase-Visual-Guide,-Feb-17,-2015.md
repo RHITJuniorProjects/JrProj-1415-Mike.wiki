@@ -1,1 +1,1 @@
-woot
+![Annotated FireBase Visual Guide, Oct 29, 2014](http://i62.tinypic.com/1zd81ds.png)

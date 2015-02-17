@@ -1,6 +1,6 @@
 #Jenkins Configuration Instructions and Setup:
 
-Jenkins is a continuous integration tool used to automate regression tests to be ran however the user wants to configure.  It can even be used to build an app and run the apps unit tests whenever a change is pushed to a GitHub repository.  Here are the details for how we set up Jenkins to work with Henry for the Android and iOS applications.
+Jenkins is a continuous integration tool used to automate regression tests to be ran however the user wants to configure.  It can even be used to build an app and run the apps unit tests whenever a change is pushed to a GitHub repository.  Here are the details for how we set up Jenkins to work with Henry for the Android and iOS applications.  Jenkins hasn't been configured for the web application as we have simply not been able to figure out how to get it working.
 
 ##Android:
 

@@ -16,5 +16,6 @@
 * Did [this tutorial](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/)
 * Learned about model view controller
 * Made a connection to firebase and added an item
+* [Learn how to develop Henry](https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing)
 
 ##QA

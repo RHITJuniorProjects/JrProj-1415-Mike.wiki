@@ -28,7 +28,7 @@ From this you should create an emulator with the following specifications:
 * Internal Storage: 200
 
 
-****Writing Sikuli Scripts for Android
+####Writing Sikuli Scripts for Android
 * First Open eclipse and run the project with the above specifications for the emulator
 * Log in as a user
 * With both Sikuli and the app open, navigate to the specified feature, write your sikuli commands (mostly click(Screenshot image of clicked button here)
@@ -45,6 +45,19 @@ The app’s code can be downloaded from the android section of the github reposi
 ##iOS Setup:
 
 To run tests for the iOS app, you must be using a Mac machine or run Sikuli on a non-Mac machine and have it interact with the VM that can simulate the iOS app. In order to actually run the tests, open the project using Xcode and click run to launch Xcode’s iPhone emulator. This will then allow you to run the scripts. Writing the scripts in Sikuli is then identical to writing them for any other application that you are testing as explained in the tutorials.
+
+####Writing Sikuli Scripts for iOS
+* Open Mac VM
+* pull app code from github and open in xcode
+* run the code on the emulator
+* Log in as a user (I usually start scripts already logged in to save time)
+* open Sikuli on your windows machine (haven't been able to get Sikuli to run on any Mac)
+* With both Sikuli and the app open, navigate to the specified feature, write your sikuli commands (mostly click(Screenshot image of clicked button here)
+* When you arrive to the specified feature use<br> 
+if exists(picture of feature here):<br>
+         print("\<Feature name\> worked.")<br>
+else:<br>
+         print("ERROR: \<Feature Name\> failed.")<br>
 
 ** **Note** ** It is possible that you will need to add “wait()” statements in the code in order to give everything time to load so that the script can properly test the app.
 

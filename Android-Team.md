@@ -8,6 +8,8 @@ The **Android Team** is dedicated to developing the Android-side of the Henry Ap
 * Tyler Rockwood - rockwotj@
 * Austin Willis - willisaj@
 
+###[Build Document](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/master/Documents/Android/AndroidDeploymentDocumentation.pdf?raw=true)
+
 ###First Usability test(11/3/2014), 5 users
 Generally went pretty well. Will link report when ready.
 A couple of changes are clearly necessary.

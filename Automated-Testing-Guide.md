@@ -38,6 +38,8 @@ if exists(picture of feature here):<br>
 else:<br>
          print("It failed.")<br>
 
+**Note** you may need to add wait(# of seconds) commands to allow the emulator to catch up.
+
 The app’s code can be downloaded from the android section of the github repository here. Import the code into eclipse and run it using the emulator before running the Sikuli script. 
 
 ##iOS Setup:

@@ -1,3 +1,6 @@
+##Deployment Documentation
+Link to google doc: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing
+
 ## Members
 * Mason Schneider - schneimd@
 * Kevin Trizna - triznakj@

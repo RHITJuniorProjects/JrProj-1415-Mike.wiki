@@ -27,6 +27,17 @@ From this you should create an emulator with the following specifications:
 * Memory Options: RAM:768 VM Heap: 64
 * Internal Storage: 200
 
+
+****Writing Sikuli Scripts for Android
+* First Open eclipse and run the project with the above specifications for the emulator
+* Log in as a user
+* With both Sikuli and the app open, navigate to the specified feature, write your sikuli commands (mostly click(Screenshot image of clicked button here)
+* When you arrive to the specified feature use 
+if exists(picture of feature here):
+         print("It worked.")
+else:
+         print("It failed.")
+
 The app’s code can be downloaded from the android section of the github repository here. Import the code into eclipse and run it using the emulator before running the Sikuli script. 
 
 ##iOS Setup:

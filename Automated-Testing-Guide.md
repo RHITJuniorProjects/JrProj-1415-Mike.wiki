@@ -2,9 +2,9 @@
 
 ##Sikuli Setup:
 
-We automated our UI testing using a program called Sikuli. Sikuli is a program that uses image recognition to identify and control GUI components within your program. You can download Sikuli here. It should have a simple install process. To get familiar with using Sikuli we suggest following the a few of the tutorials here. 
+We automated our UI testing using a program called Sikuli. Sikuli is a program that uses image recognition to identify and control GUI components within your program. You can download Sikuli [here](http://www.sikuli.org/download.html). It should have a simple install process. To get familiar with using Sikuli we suggest following the a few of the tutorials [here](http://doc.sikuli.org/tutorials/). 
 
-The code for the tests that we have written over the course of product development can be found on the project github account here.
+The code for the tests that we have written over the course of product development can be found on the project github account [here](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/QA).
 
 ##Web Setup:
 

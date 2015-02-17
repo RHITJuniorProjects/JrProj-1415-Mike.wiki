@@ -32,11 +32,11 @@ From this you should create an emulator with the following specifications:
 * First Open eclipse and run the project with the above specifications for the emulator
 * Log in as a user
 * With both Sikuli and the app open, navigate to the specified feature, write your sikuli commands (mostly click(Screenshot image of clicked button here)
-* When you arrive to the specified feature use 
-if exists(picture of feature here):
-         print("It worked.")
-else:
-         print("It failed.")
+* When you arrive to the specified feature use<br> 
+if exists(picture of feature here):<br>
+         print("It worked.")<br>
+else:<br>
+         print("It failed.")<br>
 
 The app’s code can be downloaded from the android section of the github repository here. Import the code into eclipse and run it using the emulator before running the Sikuli script. 
 

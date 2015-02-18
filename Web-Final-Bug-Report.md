@@ -13,3 +13,9 @@
 *	Gamification settings reset when the My Projects or Main Page button is clicked.
 
 I was viewing the website in Chrome so I’m not sure if these are browser-specific issues or not.
+
+Post Refactoring Sprint Report:
+*       You can check your projects (or lack there of) when not logged in.
+*       Gamification settings do not persist after logging out and logging back on.
+*       Gamification settings reset when any page is refreshed.
+*       In the project statistics graphs, the x-axis names overlap the key.

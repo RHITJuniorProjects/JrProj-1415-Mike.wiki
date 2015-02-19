@@ -6,6 +6,10 @@ We automated our UI testing using a program called Sikuli. Sikuli is a program t
 
 The code for the tests that we have written over the course of product development can be found on the project github account [here](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/tree/master/Code/QA).
 
+##Code Review Procedure
+
+The usual procedure that we follow for doing code reviews and just testing in general is to wait until the monday night that the sprint was due.  Teams are supposed to have their stuff done before then so that we have time to test but that usually doesn't happen.  So for the code reviews, we go through all of the code that the component team has written for that sprint and check it against our code review checklist that we have.  Essentially just checking the code to make sure their using good practices (no magic numbers, etc.).  After we have completed code reviews and automated testing, we always do exploratory testing on the app to just make sure everything is functioning how it should.  Throughout the testing process we keep a running list of any bugs that we encounter.  When we're finished we turn that list into a more detailed bug report with details on how we produced each bug so that we can go back and replicate them to see what is happening.  Once the document is completed we post it onto the Wiki and notify the respective component team.
+
 ##Web Setup:
 
 To run tests for the web application, all you need to do is open the website in the browser of your choice (and possibly the firebase website for the application). The web address for the testing website is https://henry-test.firebaseapp.com/ and the firebase website is https://henry-test.firebaseio.com/. Most tests should have instructions on how the website and firebase should be configured before running the tests written as comments in the code.

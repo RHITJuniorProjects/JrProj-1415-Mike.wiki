@@ -23,6 +23,11 @@ This page serves as a reference to find information on components of the Henry S
 * [Gameficaiton](Gamefication)
 
 ## Features
+### Sprint 10
+* [Database modification](Database modification, sprint 10)
+* [Rules modification](Rules modification, sprint 10)
+* [Script modification](Script modification, sprint 10)
+
 ### Feature 12
 * [SSD for committing](SSD for committing)
 * [Git Commit Message Hook](Git Commit Message Hook)

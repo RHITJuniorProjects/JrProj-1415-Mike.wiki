@@ -106,3 +106,11 @@ Create Henry initializer shell executable
 
 [Trello card](https://trello.com/c/NdZpzwFF/235-android-refactoring)
 
+## [Sprint 10 - Feature 1](Sprint 10 Feature 1)
+[Trello card](https://trello.com/c/TO3TOwZN/239-f1-a-store-for-buying-trophies-using-bounty-points)
+
+## [Sprint 10 - Feature 2](Sprint 10 Feature 2)
+[Trello card](https://trello.com/c/brKbHAjM/240-f2-the-ability-to-view-other-members-trophies)
+
+## [Sprint 10 - Android Refactoring](Sprint 10 Android Refactoring)
+[Trello card](https://trello.com/c/cQE2Iz3D/241-f3-android-refactoring)

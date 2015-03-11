@@ -1,0 +1,3 @@
+# Modifications
+There is a new tree at the top level of the firebase called trophies. Here each trophy is stored under a unique firebase ID. For now the trophies are made up of a name, cost, description and image (which is stored under its URL). 
+In the users table there is a list of trophies that each user has which contains the unique ID and name of the earned trophy. (simplelogin:100 has been modified for your reference.) as well as available points as well as total points. total_points should be used when ranking people in the leader board and available_points should be used, and modified as necessary, to purchase trophies.

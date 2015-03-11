@@ -8,8 +8,10 @@ All changes made in the UI, with the exception of additional users, should only 
 Path|Fields|Substructures|Description|Status
 ---|---|---|---|---
 /default_categories/ | None | category_name | Returns a list of default categories | Implemented
+/trophies/ | None | cost, name, description | Returns a list of trophies | Implemented
 /users/ | None | simplelogin:ID | Returns a list of user IDs | Implemented
 /users/simplelogin:ID | email, name| projects, commits | User specific information | Implemented
+/users/trophies | None | trophyID | Returns a list of the user's trophies IDs | Implemented
 /projects | None | projectID | Returns a list of projects | Implemented 
 /projects/projectID | added_lines_of_code, description, due_date, hours_percent, milestone_percent, milestones_completed, name, task_percent, tasks_completed, total_estimated_hours, total_hours, total_lines_of_code, total_milestones, total_tasks, removed_lines_of_code | backlog, commits, members, milestones | Project specific information | Implemented
 /commits/ | None| ProjectID | Returns a list of all projectIDs that have been committed to | Implemented

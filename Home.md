@@ -28,12 +28,9 @@ This team is responsible for the front-end website. The website is for viewing p
 
 ### [iOS](iOS)
 This team is responsible for the iOS application. On phones, this will be used to look at individual analytics and add/update tasks. On tablets, this will be used by project managers to make on the fly, medium level changes to projects.
-* Mason Schneider - schneimd@
-* Kevin Trizna - triznajk@
-* Sam Browder - browdess@
-* Andrew Yuk - yukaj@
-* Tyler Duffy - duffytj@
-* Carter Grove - grovecj@
+* Mark Van Aken - [vanakema@](mailto:vanakema@rose-hulman.edu)
+* Alexis Fink - [finkac@](mailto:finkac@rose-hulman.edu)
+* Melissa Thai - [thaimp@](mailto:thaimp@rose-hulman.edu)
 * Deployment Documentation: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing
 
 ### [Android](Android Team)

@@ -97,3 +97,9 @@ Re-factor existing code, ingrate UI design, port to iPad.
 ### [Sprint 8 Feature 2 (Create Bounties)](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-Feature-2)
 ### [Spring 8 Refactoring](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/Sprint-8-iOS-refactoring)
 ### [Sprint 9: Refactoring](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/IOS-Sprint-9:-Refactoring)
+
+## Spring Features
+### Sprint 10
+* [Feature 1: Trophy Store](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-1)
+* [Feature 2: Profile with Trophies](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-2)
+* [Feature 3: Leaderboard of Trophies](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-3)

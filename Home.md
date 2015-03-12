@@ -52,6 +52,7 @@ This team is responsible for making sure that every aspect of Henry is thoroughl
 * Bill Mader - maderwc@
 * Asher Morgan - morganac@
 * Cort Pugh - pughck@
+* Jiaqi Liu - liuj1@
 
 ## Contents of Wiki
 [System Architecture](System Architecture)

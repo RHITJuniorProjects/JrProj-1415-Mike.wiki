@@ -4,6 +4,7 @@
 * [Asher Morgan](mailto:morganac@rose-hulman.edu)
 * [William Mader](mailto:maderwc@rose-hulman.edu)
 * [Cort Pugh](mailto:pughck@rose-hulman.edu)
+* [Jiaqi Liu](mailto:liuj1@rose-hulman.edu)
 
 ## Code Review Checklist
 #### Structure

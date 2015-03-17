@@ -4,9 +4,9 @@
 **Status:** Incomplete
 
 ## Android 
-**Status:** Incomplete
-
-[Mock Up](http://ninjamock.com/s/lebphe)
+**Status:** Complete
+From the welcome screen, users can easily navigate to the profile page. At the profile page a user will see his profile at the top of the list and below a list of projects that he is working on. Each project opens a drop down list of member profiles where the user can view his teammate's trophies and status. <br>
+[Mock Up](http://ninjamock.com/Designer/Workplace/1041786/TrophyProfiles)
 
 ##iOS
 **Status:** Incomplete

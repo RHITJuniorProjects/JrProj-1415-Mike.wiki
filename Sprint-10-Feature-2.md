@@ -1,5 +1,5 @@
 # Feature Description
-<br>The ability for a user to view teammate's profiles where he/she can see a teammate's total bounty points and trophies.<br>
+<br>The ability for a user to view teammate's profiles where he/she can see a teammate's total bounty points and the trophies that teammate owns.<br>
 
 ## Web 
 **Status:** Incomplete

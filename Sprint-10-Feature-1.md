@@ -5,7 +5,7 @@
 **Status:** Incomplete
 
 ## Android 
-**Status:** Incomplete
+**Status:** Complete
 
 [Mock Up](http://ninjamock.com/s/lebphe)
 

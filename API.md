@@ -3,7 +3,9 @@ This document is the developer's "application developer interface" for the Henry
 
 ## Where you should write data
 Metrics: Make a commit! The listener will then propagate the changes throughout the firebase.
+
 Modifications to a project: (Examples: creating a new task, adding a member to the project, creating a new bounty) At the lowest level possible. For this information use the tables below.
+
 Users: You can create a new user or change their name, email or trophies. All the "projects" stuff is metrics data, and so is read only.
 
 ## Top Level

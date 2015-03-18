@@ -31,7 +31,6 @@ Path|Fields|Substructures|Description|Status
 /users/simplelogin:ID/projects/projectID/milestones/milestoneID | added_lines_of_code, added_loc_percent, hours_percent, loc_percent, total_hours, total_lines_of_code, removed_lines_of_code, removed_loc_percent | tasks | individual metrics for this milestone | Implemented
 /users/simplelogin:ID/projects/projectID/milestones/milestoneID/tasks | none | taskID | list of tasks the user is assigned for this milestone/project | Implemented
 /users/simplelogin:ID/projects/projectID/milestones/milestoneID/tasks/taskID | total_hours, total_lines_of_code | none| individual metrics for this task | Implemented
-
 /projects/projectID/backlog | None | taskID | Contains all tasks not currently assigned to a milestone | Implemented
 /projects/projectID/backlog/taskID|category, description, name|None| Returns tasks in the project's backlog | Implemented
 /projects/projectID/commits|commitID|None| Returns a list of project commit IDs | Implemented

@@ -2,7 +2,7 @@
 <br>The ability for a user to view teammate's profiles where he/she can see a teammate's total bounty points and the trophies that teammate currently owns.<br>
 
 ## Web 
-**Status:** Incomplete
+**Status:** Incomplete <br>
 From the "My Projects" screen, users can now view a user's trophies after selecting them from the list of a project's members. The trophies appear below the user's projects on the profile page.
 Displaying the bounty points still needs to be implemented.
 

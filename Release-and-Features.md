@@ -114,3 +114,6 @@ Create Henry initializer shell executable
 
 ## [Sprint 10 - Android Refactoring](Sprint 10 Android Refactoring)
 [Trello card](https://trello.com/c/cQE2Iz3D/241-f3-android-refactoring)
+
+## [Sprint 11 - Android Feature 2](Android Sprint 11 Feature 2)
+[Trello card](https://trello.com/c/jMq2hoqo/249-sprint-11-feature-2-android-create-taskreference-chartreference-trophyreference)

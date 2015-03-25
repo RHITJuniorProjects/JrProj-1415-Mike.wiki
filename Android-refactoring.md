@@ -19,3 +19,29 @@ status: Completed
 User needs to be highlighted as iOS has in the leader board
 
 status: completed
+
+## Notes on Android Refactoring
+
+* Follow Android Naming Conventions for private fields (mField)
+
+* Take special notes of the Callbacks interfaces used in many of our UI classes
+
+* No hardcoded Strings. Any hardcoded string should be moved to strings.xml or made a static variable
+
+* Firebase URLs should be stored in a single place and not be constructed using on the fly string concatenation.
+
+* Private inner classes for listeners should be removed or moved next to private methods where they're used.
+
+* Methods should be created for setting complex labels rather than String concatenation within the code.
+
+* Any commented out code should be removed
+
+* UI setup in our UI classes should be broken up into smaller methods rather than being a giant block of code
+
+* Remove ‘TODO Auto-generate Method Stub’ comments wherever they are found
+
+* Many of our Firebase EventListeners have near idential onChildAdded and onChildChanged methods that require lots of string comparison
+
+* Methods for getting chart data from an object should be cleaned up and possibly moved.
+
+* Methods should not be ordered in a hodge podge way. Getters and setters, for instance, should all be together.

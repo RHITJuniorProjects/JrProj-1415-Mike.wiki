@@ -1,4 +1,7 @@
 # Feature Description
-**The purpose of this feature is to create Login and Leaderboard reference objects to assist with the cross platform Design of Henry, and to also begin refactoring Login and Leaderboard related classes**
+**The purpose of this feature is to refactor the Project, Milestone and User functionality. 
+Each class will have a reference class acting as a controller from the Mode-View-Controller design pattern. Also, each class will implement the command pattern.**
 
 **Status:** Incomplete
+
+No mockups

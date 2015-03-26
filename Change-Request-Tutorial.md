@@ -191,7 +191,7 @@ To use this setup file to compile `henry.py` to an exe, we use the command `pyth
 ### Packaging the EXE into the installer
 Now that we have runnable code, we need a way to get it onto the end-users computer. They _could_ copy those 10 or so odd files into their Program Files directory and then set the environment variables themselves. But that's probably too complicated, our target audience is Rose freshmen after all. Instead we use the WiX tool chain to package the program into an installer
 
-WiX requires a configuration. The Henry configuration file lives in /Code/Platform/Installer/WindowsMSI/Henry_Installer.wxs.** Take all of the files from the output of the previous step and put them into a folder with this .wxs file.** Now, assuming that you have WiX installed and have access to the WiX executables `candle.exe` and `light.exe`, you can use the following commands to package the installer:
+WiX requires a configuration. The Henry configuration file lives in /Code/Platform/Installer/WindowsMSI/Henry_Installer.wxs. **Take all of the files from the output of the previous step and put them into a folder with this .wxs file.** Now, assuming that you have WiX installed and have access to the WiX executables `candle.exe` and `light.exe`, you can use the following commands to package the installer:
 ```
 candle.exe Henry_Installer.wxs
 light.exe Henry_Installer.wixobj

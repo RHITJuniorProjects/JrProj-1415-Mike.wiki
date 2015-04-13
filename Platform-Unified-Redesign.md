@@ -1,4 +1,4 @@
-<b>Redesign<b><br>
+<b>Redesign Summary<b><br>
 The redesign was intended to unify the internal design of three user-interface platforms as to make future development and code improvement easier.
 
 # [Unified UML Diagram] (https://trello-attachments.s3.amazonaws.com/552b2fecff9f6a4e323776f7/1302x699/a328f9de224f3cc1488c523fde49b212/Unified_UML_Diagram.PNG)

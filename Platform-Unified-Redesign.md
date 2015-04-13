@@ -7,6 +7,7 @@ The redesign was intended to unify the internal design of three user-interface p
 ## [Old iOS UML Diagram]()
 ## [Old Web UML Diagram](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/552b2fecff9f6a4e323776f7/7ce2d759f0313bca5679dc6f2dc39c9f/Old_Web_UML_Diagram.pdf)
 ## [Old Web Documentation](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/552b2fecff9f6a4e323776f7/26705409b2fdf2f9a7b980a5c8200b4c/Web_Code_Structure_Redesign.pdf)
+## [Platform UML Diagram](https://trello-attachments.s3.amazonaws.com/552b2fecff9f6a4e323776f7/520x600/a8cf8c60f43c5b7b0086a9076e924d22/HenryOverall.png)
 
 ### Design Change Examples
 Android Example: Duplicated functionality was replaced with a ChangeNotifier

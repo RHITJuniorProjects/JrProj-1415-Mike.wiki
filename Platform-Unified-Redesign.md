@@ -1,7 +1,13 @@
-<b>Design change examples<b>
+<b>Redesign<b><br>
+The redesign was intended to unify the internal design of three user-interface platforms as to make future development and code improvement easier.
+
+# [Unified UML Diagram] (https://trello-attachments.s3.amazonaws.com/552b2fecff9f6a4e323776f7/1302x699/a328f9de224f3cc1488c523fde49b212/Unified_UML_Diagram.PNG)
+
+## [Old Android UML Diagram](https://trello-attachments.s3.amazonaws.com/552b2fecff9f6a4e323776f7/1383x655/faf4eb0bd40d710d28d9894a6ddfddb4/Old_Android_UML_Diagram.PNG)
+## [Old iOS UML Diagram]()
+## [Old Web UML Diagram]()
 
 ### Design Change Examples
-
 Android Example: Duplicated functionality was replaced with a ChangeNotifier
 ### [Android Old](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/iOS-Sprint11/Code/Android/android-studio/app/src/main/java/rhit/jrProj/henry/ProfileActivity.java)
 ### [Android New](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/blob/1fde9c1b88a7c989212653174cb11edb3290f2fe/Code/Android/android-studio/app/src/main/java/rhit/jrProj/henry/ProfileActivity.java)

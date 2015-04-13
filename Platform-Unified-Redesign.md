@@ -5,7 +5,7 @@ The redesign was intended to unify the internal design of three user-interface p
 
 ## [Old Android UML Diagram](https://trello-attachments.s3.amazonaws.com/552b2fecff9f6a4e323776f7/1383x655/faf4eb0bd40d710d28d9894a6ddfddb4/Old_Android_UML_Diagram.PNG)
 ## [Old iOS UML Diagram]()
-## [Old Web UML Diagram]()
+## [Old Web UML Diagram](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/552b2fecff9f6a4e323776f7/7ce2d759f0313bca5679dc6f2dc39c9f/Old_Web_UML_Diagram.pdf)
 ## [Old Web Documentation](https://trello-attachments.s3.amazonaws.com/541048d67cf9091d1d71780d/552b2fecff9f6a4e323776f7/26705409b2fdf2f9a7b980a5c8200b4c/Web_Code_Structure_Redesign.pdf)
 
 ### Design Change Examples

@@ -120,3 +120,6 @@ Create Henry initializer shell executable
 
 ## [Sprint 11 - Web Refactoring](Sprint 11 Web Refactoring)
 [Trello card](https://trello.com/c/81Ol0QJe/254-sprint-11-feature-1-web-refactor-design)
+
+## [Sprint 12 - Feature 4](Sprint 12 Feature 4)
+[Trello card](https://trello.com/c/l5IwiSQb/264-3-sprint-12-feature-4-leaderboard-displays-an-image-of-the-top-trophy-next-to-each-leader-s-name)

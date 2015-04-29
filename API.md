@@ -13,7 +13,7 @@ Users: You can create a new user or change their name, email or trophies. All th
 Path|Fields|Substructures|Description|Status
 ---|---|---|---|---
 /default_categories/ | None | category_name | Returns a list of default categories | Implemented
-/trophies/ | None | cost, name, description | Returns a list of trophies. Not currently modifiable. | Implemented
+/trophies/ | None | cost, name, description, image | Returns a list of trophies. Not currently modifiable. If you wish to add a custom trophy, do it at the project level (custom_trophies). | Implemented
 /users/ | None | simplelogin:ID | Returns a list of user IDs, under which is information about that user | Implemented
 /users/simplelogin:ID | email, name| projects, commits | User specific information | Implemented
 /users/trophies | None | trophyID | Returns a list of the user's trophies IDs | Implemented
@@ -38,6 +38,8 @@ Path|Fields|Substructures|Description|Status
 /projects/projectID/commits|commitID|None| Returns a list of project commit IDs | Implemented
 /projects/projectID/custom_categories/|None| category_name | Returns a list of custom categories | Implemented
 /projects/projectID/custom_categories/category_name| True | None | The key of this field is the name of the custom category | Implemented
+/projects/projectID/custom_trophies/|None|trophy_name|Returns a list of custom trophies. | Implemented
+/projects/projectID/custom_trophies/trophy_name|name, description, image, cost|None|A collection information about the trophy. Note that image should be a URL.| Implemented
 /projects/projectID/members|{simpleLogin:ID : role}|None | Returns a list of users on the project | Implemented
 /projects/projectID/milestones | None | MilestoneID | List of Milestones by ID | Implemented
 /projects/projectID/milestones/milestoneID | added_lines_of_code, description, due_date, estimated_hours, hours_percent, name, task_percent, tasks_completed, total_hours, total_lines_of_code, total_tasks, removed_lines_of_code | tasks | information about a milestone, as well as a list of tasks | Implemented

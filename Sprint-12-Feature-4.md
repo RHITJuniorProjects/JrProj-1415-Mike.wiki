@@ -7,4 +7,4 @@
 **Status:** Incomplete <br>
 
 ##iOS
-**Status:** Incomplete
+**Status:** Complete

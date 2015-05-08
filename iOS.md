@@ -1,13 +1,20 @@
-##Deployment Documentation
+###Deployment Documentation
 Link to google doc: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpzX1N42Lw7v6HtWn_FGGo/edit?usp=sharing
 
-## Members
-* Mason Schneider - schneimd@
-* Kevin Trizna - triznakj@
-* Sam Browder - browdess@
-* Andrew Yuk - yukaj@
-* Tyler Duffy - duffytj@
-* Carter Grove - grovecj@
+### Members
+## Present
+* Andrew Davidson - davidsac@rose-hulman.edu
+* Mark Van Aken - vanakema@rose-hulman.edu
+* Melissa Thai - thaimp@rose-hulman.edu
+*Alexis Fink - finkac@rose-hulman.edu
+
+## Past
+* Mason Schneider - schneimd@rose-hulman.edu
+* Kevin Trizna - triznakj@rose-hulman.edu
+* Sam Browder - browdess@rose-hulman.edu
+* Andrew Yuk - yukaj@rose-hulman.edu
+* Tyler Duffy - duffytj@rose-hulman.edu
+* Carter Grove - grovecj@rose-hulman.edu
 
 [Master UI Mock for Dev](http://ninjamock.com/s/milbuz)
 

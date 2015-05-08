@@ -103,3 +103,8 @@ Re-factor existing code, ingrate UI design, port to iPad.
 * [Feature 1: Trophy Store](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-1)
 * [Feature 2: Profile with Trophies](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-2)
 * [Feature 3: Leaderboard of Trophies](https://github.com/RHITJuniorProjects/JrProj-1415-Mike/wiki/iOS-Sprint-10-Feature-3)
+
+### Sprint 11
+
+
+### Sprint 12

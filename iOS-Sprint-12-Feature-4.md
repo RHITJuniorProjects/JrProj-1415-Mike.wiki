@@ -1,0 +1,1 @@
+In this sprint we were able to include trophy images on the leaderboard page.

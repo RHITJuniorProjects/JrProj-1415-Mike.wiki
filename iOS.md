@@ -9,12 +9,12 @@ Link to google doc: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpz
 * [Alexis Fink] (mailto:finkac@rose-hulman.edu) 
 
 ## Past
-* [Mason Schneider] (mailto:schneimd@rose-hulman.edu)  schneimd@rose-hulman.edu
-* [Kevin Trizna] (mailto:triznakj@rose-hulman.edu)  @rose-hulman.edu
-* [Sam Browder] (mailto:browdess@rose-hulman.edu)  @rose-hulman.edu
-* [Andrew Yuk] (mailto:yukaj@rose-hulman.edu)  @rose-hulman.edu
-* [Tyler Duffy] (mailto:duffytj@rose-hulman.edu)  @rose-hulman.edu
-* [Carter Grove] (mailto:grovecj@rose-hulman.edu)  @rose-hulman.edu
+* [Mason Schneider] (mailto:schneimd@rose-hulman.edu)
+* [Kevin Trizna] (mailto:triznakj@rose-hulman.edu)
+* [Sam Browder] (mailto:browdess@rose-hulman.edu)
+* [Andrew Yuk] (mailto:yukaj@rose-hulman.edu)
+* [Tyler Duffy] (mailto:duffytj@rose-hulman.edu)
+* [Carter Grove] (mailto:grovecj@rose-hulman.edu)
 
 [Master UI Mock for Dev](http://ninjamock.com/s/milbuz)
 

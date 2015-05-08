@@ -6,7 +6,7 @@ Link to google doc: https://docs.google.com/document/d/1HA-RnXn5cp8PTXqJ9nHCyYpz
 * Andrew Davidson - davidsac@rose-hulman.edu
 * Mark Van Aken - vanakema@rose-hulman.edu
 * Melissa Thai - thaimp@rose-hulman.edu
-*Alexis Fink - finkac@rose-hulman.edu
+* Alexis Fink - finkac@rose-hulman.edu
 
 ## Past
 * Mason Schneider - schneimd@rose-hulman.edu
